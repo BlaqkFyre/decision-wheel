@@ -412,3 +412,15 @@ Moved from the research queue to the new Scholars section (data/scholars.js). Co
 - Tov: born 15 Sep 1941, Amsterdam; Hebrew University; DSS editor-in-chief 1990/91–2009; Israel Prize 2009. https://en.wikipedia.org/wiki/Emanuel_Tov . NIAS gives 1944 (https://nias.knaw.nl/fellow/tov-e); 1941 used (fuller biography).
 - Pfoh: CONICET researcher at IICS, Pontifical Catholic University of Argentina; Lic. Historia UNLP, doctorate UBA 2011. https://bicyt.conicet.gov.ar/fichas/persona/en/9583 . Personal faith not stated (the Catholic university is his workplace, not evidence of his faith).
 - None of the three holds views on the wheel's 18 topics.
+
+## Added person: Eitan Bar (28 Nov 2026)
+Luke asked to add Eitan Bar. Not in PEOPLE before; not in the research queue. Professing Christian (Israeli Jewish follower of Jesus) whose views on hell and atonement are outside traditional evangelical teaching. Sources are mostly his own site (eitan.bar), so each placement has 1–2 of his own articles; no independent second source yet.
+- Bio: b. 1984 Tel Aviv; co-founded ONE FOR ISRAEL, left 2022. https://eitan.bar/about-dr-eitan-bar/ , https://eitan.bar/?p=4238
+- Rapture: Post-trib *(inferred)*. Book Left Behind Deconstructed; 1 Thess 4 = going out to meet the coming king. https://eitan.bar/articles/rapture-theory-debunked-caught-up-in-the-clouds-1-thessalonians-4-13-18/
+- Revelation: Preterist *(inferred)*; Antichrist: Historical *(inferred)* (Beast = Rome, 666 = Nero). https://eitan.bar/articles/how-should-the-book-of-revelation-be-read/ (Mar 2025), https://eitan.bar/articles/revelation/ (May 2023)
+- Israel & the Church: Progressive *(inferred)* (one olive tree, Israel distinct with a future). https://eitan.bar/articles/romans-11-olive-tree-israels-rejection-of-christ-is-not-final/ (Sep 2025)
+- Final judgment: Universalism (closest option): hell is "purification, sanctification, reeducation, and transformation"; rejects ECT. https://eitan.bar/articles/eternal-conscious-torment/ (Jan 2025). The survey article https://eitan.bar/articles/the-doctrine-of-hell-in-modern-christianity/ (Oct 2024) compares the Jewish view to "Universalist and Purgatorial" views but states no verdict.
+- Election: Arminian *(inferred)*. https://eitan.bar/articles/romans-9-unconditional-election-predestination/ (Dec 2023), https://eitan.bar/articles/acts-13-48-calvinism-predestination/ (Jan 2024)
+- Atonement: Victory & restoration. https://eitan.bar/articles/penal-substitutionary-atonement-critical/ (Apr 2024), https://eitan.bar/articles/divine-abuse-model-of-atonement/
+- Tried, not usable: Goodreads book page (empty response). Not found: millennium, Daniel's 70th week, gifts, baptism, women in ministry.
+- Next time: "What does 'All Israel will be saved' mean?" and "What is replacement theology" articles; an independent source (review or interview).

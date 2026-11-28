@@ -103,7 +103,7 @@ const CHURCHES=[
   src:[["DTS doctrinal statement","https://www.dts.edu/about/doctrinal-statement/"],["Wikipedia: Dispensationalism","https://en.wikipedia.org/wiki/Dispensationalism"]]},
  {id:"messianic",n:"Messianic Jewish",about:"Jewish believers in Jesus (Yeshua) who keep Jewish identity and practice, in congregations that usually lead worship in a synagogue style.",
   b:[[3,0,"Usually keeps Israel distinct, with a future for the Jewish people."],[0,0,"Often premillennial."],[11,0,"Believer's immersion."]],
-  br:[],people:[["Jonathan Cahn","m","Leads Beth Israel Worship Center, Wayne, New Jersey."],["Amir Tsarfati","p","Israeli believer; Behold Israel ministry (Bible teaching, not a congregation)."]],
+  br:[],people:[["Jonathan Cahn","m","Leads Beth Israel Worship Center, Wayne, New Jersey."],["Amir Tsarfati","p","Israeli believer; Behold Israel ministry (Bible teaching, not a congregation)."],["Eitan Bar","l","Israeli Jewish believer; co-founded ONE FOR ISRAEL, left in 2022 and now critiques parts of the movement."]],
   al:["Christian Zionist ministries","Zion's Hope (pre-wrath)"],
   src:[["Wikipedia: Messianic Judaism","https://en.wikipedia.org/wiki/Messianic_Judaism"]]},
  {id:"nondenom",n:"Non-denominational & independent",about:"Churches and teachers not tied to a denomination. Beliefs vary widely; many are evangelical and baptistic.",
