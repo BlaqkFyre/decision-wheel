@@ -348,12 +348,12 @@ button.addbtn{margin-left:auto;border-radius:10px;padding:8px 12px}
 <div class="hint" id="hint">Hover or tap a topic for details · thicker teal spokes = stronger conviction.</div>
 <div id="s"></div>
 <div id="tip"></div>
-<script src="data/topics.js?v=20261128a"></script>
-<script src="data/people.js?v=20261128a"></script>
-<script src="data/research.js?v=20261128a"></script>
-<script src="data/reading.js?v=20261128a"></script>
-<script src="data/churches.js?v=20261128a"></script>
-<script src="data/scholars.js?v=20261128a"></script>
+<script src="data/topics.js?v=20261128b"></script>
+<script src="data/people.js?v=20261128b"></script>
+<script src="data/research.js?v=20261128b"></script>
+<script src="data/reading.js?v=20261128b"></script>
+<script src="data/churches.js?v=20261128b"></script>
+<script src="data/scholars.js?v=20261128b"></script>
 <script>
 // Data (topics, people, research, reading list, churches) lives in data/*.js, loaded just above.
 if(typeof TOPICS==="undefined"||typeof PEOPLE==="undefined"||typeof RESEARCH==="undefined"||typeof READ==="undefined"||typeof CHURCHES==="undefined"){document.body.insertAdjacentHTML("afterbegin",'<p style="padding:16px;font:16px system-ui">The Decision Wheel data files (data/*.js) did not load. Keep the data folder next to index.html, then reload.</p>');throw new Error("Decision Wheel: data files missing")}
@@ -954,7 +954,7 @@ let bioSet=(()=>{const v=lsGet("decisionwheel_bioset");return v==="sch"?"sch":"p
 function schSwitch(tab){return `<div class="tabs" style="margin-top:0"><button class="mini${bioSet==="people"?" on":""}" data-bs="people">People in the wheel</button><button class="mini${bioSet==="sch"?" on":""}" data-bs="sch">Scholars &amp; academics (${SCH.length})</button></div>`}
 const schSrc=t=>{const m=String(t).match(/^(.*?)(\s*\((?:[^()]*;\s*)?HF2\))$/);return esc(t).replace(/HF2/,'<span class="hf2" title="Held in Luke\'s History Files 2 collection">HF2</span>')};
 function schCard(S,i,mob){const sub=`${esc(S.life)} · ${esc(S.roles)}`;
-  const list=(arr)=>arr.map(([t,src])=>`<div class="schp">• ${esc(t)}${src?` <span class="tmut schs">${schSrc(src)}</span>`:""}</div>`).join("");
+  const list=(arr)=>(Array.isArray(arr)?arr:[[String(arr),""]]).map(([t,src])=>`<div class="schp">• ${esc(t)}${src?` <span class="tmut schs">${schSrc(src)}</span>`:""}</div>`).join("");
   const body=`<div class="ro"><b>Known for</b><div>${esc(S.known)}</div></div>
     <div class="ro"><b>Faith &amp; affiliation</b><div><span class="tag schf">${esc(S.faith)}</span></div><div>${esc(S.faithNote)}</div></div>
     ${S.spec?`<div class="ro bspec"><b>Speciality</b><div>${esc(S.spec)}</div></div>`:""}
@@ -1005,7 +1005,7 @@ function tabBios(vis){const vs=vSwitch("bio",bioSimple);
   vis.forEach(P=>{const B=BIO[P.name]||{},L=labels(P),k=PEOPLE.indexOf(P),F=fam(P);
     const held=TOPICS.map((T,i)=>{const c=choice(P,i);return c==null?null:`<span class="tag pp${inf(P,i)?" inf":""}" data-pp="view" data-v="${i},${c}">${esc(TSHORT[i])}: ${esc(T.opts[c].s)}</span>`}).filter(Boolean);
     const sub=`${esc(B.life||(P.user?"Survey user":""))} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")} · ${esc(F.n)}${P.church?" · "+esc(P.church):""}`;
-    const list=(arr)=>arr.map(([t,u])=>`<div>• ${esc(t)}${u?` <a href="${esc(u)}" target="_blank" rel="noopener" class="blink us">source</a>`:""}</div>`).join("");
+    const list=(arr)=>(Array.isArray(arr)?arr:[[String(arr),""]]).map(([t,u])=>`<div>• ${esc(t)}${u?` <a href="${esc(u)}" target="_blank" rel="noopener" class="blink us">source</a>`:""}</div>`).join("");
     const chs=churchesOf(P);
     const body=`${B.known?`<div class="ro"><b>Known for</b><div>${esc(B.known)}</div></div>`:""}
       ${chs.length?`<div class="ro"><b>Churches &amp; groups</b><div>${chs.map(x=>`<button class="tag chlink" data-goto="church:${x.ci}" title="${esc(x.note||"")}">${esc(CHURCHES[x.ci].n)}${x.br?" › "+esc(x.br):""} <span class="rtag cs${x.s}">${CH_STATUS[x.s]}</span></button>`).join("")}</div></div>`:""}
