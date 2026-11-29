@@ -424,3 +424,14 @@ Luke asked to add Eitan Bar. Not in PEOPLE before; not in the research queue. Pr
 - Atonement: Victory & restoration. https://eitan.bar/articles/penal-substitutionary-atonement-critical/ (Apr 2024), https://eitan.bar/articles/divine-abuse-model-of-atonement/
 - Tried, not usable: Goodreads book page (empty response). Not found: millennium, Daniel's 70th week, gifts, baptism, women in ministry.
 - Next time: "What does 'All Israel will be saved' mean?" and "What is replacement theology" articles; an independent source (review or interview).
+
+## Added person: David Guzik (from Luke's research queue, 29 Nov 2026)
+Luke added "David guzik" on his phone (confirmed via Open Library: Enduring Word Study Bible). Not in PEOPLE before. Professing evangelical Christian (Calvary Chapel).
+- Bio: BA UC Santa Barbara 1991; MDiv Calvary Chapel University 2021; 7+ years directing Calvary Chapel Bible College Germany; lead pastor Calvary Chapel Santa Barbara 2010–17; now full time on Enduring Word. https://enduringword.com/about/david-guzik/ , https://calvarychapelmagazine.org/articles/david-guzik . Birth year not found.
+- Millennium Premil; Revelation Futurist (inferred): https://enduringword.com/bible-commentary/revelation-20/
+- Rapture Pre-trib; Israel Distinct; Daniel's 70th Still future; Antichrist Future individual: https://sermonindex.net/pdf-text/pdf/d/david-guzik--the-truth-of-the-pre-tribulation-rapture-2.pdf ; https://enduringword.com/bible-commentary/1-thessalonians-4
+- Gifts Continuationist; Baptism Believer's (calls infant baptism "unbiblical"): https://enduringword.com/bible-commentary/1-corinthians-12
+- Women Complementarian; Atonement Penal substitution: https://enduringword.com/bible-commentary/1-timothy-2
+- Not placed: Election (https://enduringword.com/bible-commentary/romans-9 holds sovereignty and responsibility together, no label); Eternal security (https://enduringword.com/bible-commentary/hebrews-6 "a question with two answers").
+- Tried, not usable: "Was the pre-tribulation rapture invented only 200 years ago" Q&A and "A word to women pastors" (video only, no transcript).
+- Next time: Revelation intro (interpretive approach), Genesis 1 (creation), Luke 16 / Revelation 20:11-15 (judgment), 1 Corinthians 11 (Lord's Supper).
