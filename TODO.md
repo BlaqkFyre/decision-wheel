@@ -34,6 +34,7 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 
 ## Survey responses
 - [x] Added Ben's emailed survey answers (26 Dec 2026)
+- [x] Visitors whose answers are published see themselves once on their own device, not twice (26 Dec 2026)
 
 ## Bios
 - [x] Mobile layout: tap-to-open pills on phones, cards on wider screens (style to be adjusted later)

@@ -65,7 +65,7 @@ Claude: keep this prompt up to date if the repo location, live link or key files
 - Bios and Churches have a People / Scholars switch (`bioSet`, remembered per device); scholar cards come from `tabScholars()` and `tabScholarAff()`.
 - Target people quick picks live in `QPICKS` ([key, label, () => people]); `qActive()` lights a pick when all its people are shown, and clicking a lit pick removes them.
 - Person drop-downs use `personOpts(selected, skip, label)` (groups by `SEL_GROUPS` / `selGroup()`, A–Z) and `meFirst()` for user-only lists. Use them for any new person drop-down.
-- Roles: admin (Luke) unlocks per device with a passphrase. Visitors edit only their own answers. Added people (`ADDED`, the "＋ Add a person" research queue) are saved in `dw-saved.added`.
+- Roles: admin (Luke) unlocks per device with a passphrase. Visitors edit only their own answers. When a visitor's answers are also published, `publishedMe()` hides the published copy on their own device only (the link is kept as `pub` in their browser copy). Added people (`ADDED`, the "＋ Add a person" research queue) are saved in `dw-saved.added`.
 
 ## Adding or updating a person
 - These all live in `data/people.js` and `data/research.js` (sources) and `data/churches.js`. Add the `PEOPLE` entry (with `V(...)` for all 18 topics), `BIO`, `BOOKS`, `ERA_OF` if not H+M, and sources (`LINKS`/`VER`, e.g. via `R3` or a `*_SRC` block such as `GREGG_SRC`/`GREGG_VER`). Log everything in `RESEARCH_LOG.md` and `CHANGELOG.md`.

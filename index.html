@@ -424,8 +424,15 @@ async function initRoles(){
   applyAdded();
   rolesReady=true;if(isAdmin)await initLinked();rerender()}
 function loadMine(){try{const u=JSON.parse(lsGet(MINE_KEY)||"null");if(!u||!u.name)return;u.self=false;
+  const E=publishedMe(u);if(E){PEOPLE.splice(PEOPLE.indexOf(E),1);u.name=E.name}
   u.name=uniqueName(u.name,null);applyUsers([u]);const P=PEOPLE.find(p=>p.user&&!p.self&&p.name===u.name);
-  if(P){P.mine=true;P.on=true;P.saved=u.saved||0}}catch(e){}}
+  if(P){P.mine=true;P.on=true;P.saved=u.saved||0;
+    if(E){P.pub=E.name;if(owner===E)owner=P;if(target===E)target=P;if(cwOther===E)cwOther=P;if(u.pub!==E.name){u.pub=E.name;lsSet(MINE_KEY,JSON.stringify(u))}}}}catch(e){}}
+// once a visitor's emailed answers are published, their own device shows only their own editable copy (not "Ben" and "Ben (you)").
+// It counts as the same person if the name matches and it was matched before, or the answers or church are the same.
+function publishedMe(u){const low=x=>String(x||"").trim().toLowerCase(),n=low(String(u.name).replace(/ \(you( \d+)?\)$/,"")),E=PEOPLE.find(p=>p.user&&!p.self&&low(p.name)===n);if(!E)return null;
+  const same=TOPICS.every((T,i)=>{const x=(u.answers||{})[T.name],y=E.v[i]&&E.v[i].c;return (x==null?null:x)===(y==null?null:y)});
+  return u.pub===E.name||same||(low(u.church)&&low(u.church)===low(E.church))?E:null}
 // a visitor's name must never match someone already in the app (so they can't overwrite them)
 function uniqueName(n,me){n=String(n||"").trim().slice(0,60)||"Me";let x=n,i=2;
   while(PEOPLE.find(p=>p!==me&&p.name.toLowerCase()===x.toLowerCase()))x=n+(i===2?" (you)":` (you ${i-1})`),i++;return x}
@@ -445,7 +452,7 @@ function cleanRecord(u){const T=TOPICS,str=(x,n)=>String(x==null?"":x).replace(/
 function bundle(){const b={version:1,people:serializeUsers(),deleted:DELETED};if(ADMIN_CFG)b.admin=ADMIN_CFG;if(ADDED.length)b.added=ADDED;return b}
 function storageOK(){try{localStorage.setItem("dw_t","1");localStorage.removeItem("dw_t");return true}catch(e){return false}}
 function saveUsers(...changed){const now=Date.now();changed.forEach(P=>{if(P&&canEdit(P))P.saved=now});
-  if(!isAdmin){const P=PEOPLE.find(p=>p.mine);if(P){const r=serializeOne(P);lsSet(MINE_KEY,JSON.stringify(r))}setStatus();return}
+  if(!isAdmin){const P=PEOPLE.find(p=>p.mine);if(P){const r=serializeOne(P);if(P.pub)r.pub=P.pub;lsSet(MINE_KEY,JSON.stringify(r))}setStatus();return}
   try{localStorage.setItem(STORE,JSON.stringify(serializeUsers()));localStorage.setItem(TOMB,JSON.stringify(DELETED))}catch(e){}
   writeLinked();markUnsaved();setStatus()}
 function serializeOne(P){const m=P.mine;P.mine=false;const r=serializeUsers().find(x=>x.name===P.name&&!x.self);P.mine=m;return r}
