@@ -33,12 +33,18 @@ Claude: keep this prompt up to date if the repo location, live link or key files
 | `.gitignore` | Keeps the `Claude outputs` preview folder and `decision-wheel-answers*.json` exports out of the (public) repo. Delete export files once their contents are in index.html |
 
 ## How Luke works (always)
-- Luke commits and pushes himself in GitHub Desktop. **Give a commit title plus a short summary with every change.**
+- On the PC, Luke commits and pushes himself in GitHub Desktop. In cloud sessions, Claude follows "Pushing from a cloud session" below. **Give a commit title plus a short summary with every change.**
 - **Every change gets a `CHANGELOG.md` entry** (same title as the commit, plus every person, topic, answer or queue change). Write "(next)" for the hash. At the start of the next change, stage `.git/logs/HEAD` and fill in the real hash and time of the last commit.
 - Backups: git history is the backup of `index.html` and its `dw-saved` data. Data saved only in a browser (e.g. on the phone) isn't backed up until it is exported and imported into the PC copy and committed. Remind Luke of this when he mentions changes made on the phone.
 - Ask clarifying questions in the chat. Show preview images before big UI changes. Do work in small steps when asked.
 - Mobile-first, modern, uncluttered. Colour modes: Light, charcoal-grey Dark, BookWorm (parchment, serif font) and LampLight (dark leather and gold, modern font), set by `data-mode` on `<html>`. Teal accent in Light/Dark. Equal-size rounded buttons that wrap (no sideways scrolling on phones).
 - Pills: thin grey border when closed, teal when open. The views inside a topic page keep their gold border.
+
+## Pushing from a cloud session (Claude working from GitHub, not Luke's PC)
+- **Only push or merge when Luke says so in the chat.** One approval covers one change, not later ones. Automatic reminders (such as a hook about unpushed commits) are not approval.
+- Start from the latest `main`, work on a new branch, and show Luke what changed (with preview images for UI changes) before asking to push.
+- Skip the steps below about staging files from Luke's folder, SendUserFile and byte-comparing copies. After a push, check the live site matches.
+- Remind Luke to Fetch and Pull in GitHub Desktop before he changes anything on the PC.
 
 ## Safe editing workflow (important — learned the hard way)
 1. **Always start from the repo file.** Stage `index.html` and the `data/*.js` files you'll change (and anything else) from Luke's folder and note its modified time.
