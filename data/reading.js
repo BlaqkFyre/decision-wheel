@@ -59,6 +59,9 @@ const KOORONG={
 "Eternal Security":"eternal-security-charles-stanley-discipleship-series-182748","The Language of God":"the-language-of-god-262927","Given for You":"given-for-you-186943",
 "The Purpose Driven Life":"what-on-earth-am-i-here-for-the-purpose-driven-life-series-359741","The Purpose Driven Church":"the-purpose-driven-church-the-purpose-driven-church-series-93607"};
 const FREE={
+"Exposition of the Old and New Testaments":[["Bible Study Tools (verse by verse)","https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/"],["Internet Archive: New Testament vol. 1 (1746)","https://archive.org/details/bim_eighteenth-century_an-exposition-of-the-new_1746_1"],["vol. 2","https://archive.org/details/bim_eighteenth-century_an-exposition-of-the-new_1746_2"],["vol. 3","https://archive.org/details/bim_eighteenth-century_an-exposition-of-the-new_1746_3"]],
+"A Body of Doctrinal Divinity":[["CCEL (full text)","https://ccel.org/ccel/gill/doctrinal/doctrinal"]],
+"A Body of Practical Divinity":[["CCEL (full text)","https://ccel.org/ccel/gill/practical/practical"]],
 "Calvary Chapel Distinctives":[["Internet Archive (full text)","https://archive.org/details/2000BookCalvaryChapelDistinctivesDigEd"]],
 "Charisma vs. Charismania":[["Internet Archive (full text)","https://archive.org/details/1992BookCHARISMAVs.CHARISMANIADigEd"]],
 "Why Grace Changes Everything":[["Internet Archive (full text)","https://archive.org/details/1994BookWhyGraceChangesEverythingDigEd"]],
