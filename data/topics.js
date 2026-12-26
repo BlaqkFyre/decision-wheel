@@ -14,7 +14,8 @@ const TOPICS=[
  {name:"Reading Revelation",q:"How do Revelation's prophecies map onto history?",pick:0,opts:[
    {s:"Futurist",n:"Futurist",d:"Most of Revelation (ch. 4–22) is still to come."},
    {s:"Preterist",n:"Preterist",d:"Much was fulfilled in the first century (AD 70); Christ's return is still future."},
-   {s:"Idealist",n:"Idealist",d:"Timeless symbols of the conflict between God and evil."}]},
+   {s:"Idealist",n:"Idealist",d:"Timeless symbols of the conflict between God and evil."},
+   {s:"Historicist",n:"Historicist",d:"A map of church history, unfolding from the apostles to Christ's return."}]},
  {name:"Israel & the Church",q:"How do Israel and the Church relate in God's plan?",pick:0,also:[1],opts:[
    {s:"Distinct",n:"Distinct (Dispensational)",d:"Separate peoples; God's promises to Israel are fulfilled to Israel."},
    {s:"Progressive",n:"Progressive dispensational",d:"Distinct but closely joined in one unfolding kingdom plan."},
@@ -78,7 +79,7 @@ const TOPICS=[
 const TSHORT=["Millennium","Rapture","Revelation","Israel","Dan. 70th","Antichrist","Judgment","After death","New creation","Election","Gifts","Baptism","Missions","Security","Creation","Women","Supper","Atonement"];
 const AXES=[
  {g:"End times",l:"Future earthly kingdom",r:"Present / spiritual kingdom",t:{0:[0,1,.8]}},
- {g:"End times",l:"Prophecy still future",r:"Prophecy already fulfilled",t:{2:[0,1,.7],4:[0,1],5:[0,1,.6]}},
+ {g:"End times",l:"Prophecy still future",r:"Prophecy already fulfilled",t:{2:[0,1,.7,.6],4:[0,1],5:[0,1,.6]}},
  {g:"End times",l:"Israel distinct",r:"One people of God",t:{3:[0,.5,1]}},
  {g:"End times",l:"Rescued before tribulation",r:"Endures tribulation",t:{1:[0,.5,1]}},
  {g:"Afterlife & new creation",l:"Traditional afterlife",r:"Revised afterlife",t:{6:[0,.75,1],7:[0,1]}},
@@ -111,14 +112,16 @@ const TINFO=[
       who:"No major denomination; held by some independent teachers (Marvin Rosenthal and Robert Van Kampen for pre-wrath; Gleason Archer for mid-trib)."},
      {for:["Matt 24:29-31","2 Thess 2:1-8","1 Cor 15:52","Rev 20:4-5","1 Thess 4:17"],against:["1 Thess 5:9","Rev 3:10"],
       who:"Historic premillennialists (George Eldon Ladd, Robert Gundry); also every amillennial and postmillennial church, which expects one return: Catholic, Orthodox, Lutheran, Reformed, Anglican."}]},
- {about:"How much of Revelation is about the future, about the first century, or about timeless spiritual realities. (A fourth approach, historicism, reads it as church history; it was common among the Reformers.)",
-  contro:[["Preterism depends heavily on dating Revelation before AD 70; most scholars follow Irenaeus' later date (c. AD 95).",["A", "H"]],["'Full preterism', which says the Second Coming and resurrection already happened in AD 70, is rejected as heresy by nearly all churches; partial preterism is accepted as orthodox.",["H", "M"]],["'Newspaper exegesis' — matching Revelation to current events — has a long record of failed predictions.",["H", "M"]]],
+ {about:"How much of Revelation is about the future, about the first century, or about timeless spiritual realities. Historicism, which reads it as a map of church history, was the usual Protestant view from the Reformation into the 19th century but is rare today.",
+  contro:[["Preterism depends heavily on dating Revelation before AD 70; most scholars follow Irenaeus' later date (c. AD 95).",["A", "H"]],["'Full preterism', which says the Second Coming and resurrection already happened in AD 70, is rejected as heresy by nearly all churches; partial preterism is accepted as orthodox.",["H", "M"]],["'Newspaper exegesis' — matching Revelation to current events — has a long record of failed predictions.",["H", "M"]],["Historicist readings have been revised as events moved on, and some set dates that failed: William Miller's 1844 date led to the 'Great Disappointment'.",["A", "H"]]],
   o:[{for:["Rev 1:19","Rev 4:1","Rev 19:11-21","Dan 9:27","Matt 24:21"],against:["Rev 1:1","Rev 1:3","Rev 22:10","Matt 24:34"],
       who:"Dispensational and most premillennial evangelicals: Calvary Chapel, Brethren, many Baptist and Pentecostal churches."},
      {for:["Matt 24:34","Matt 16:28","Rev 1:1","Rev 1:3","Rev 22:10","Luke 21:20-24"],against:["Rev 20:11-15","Acts 1:11","2 Pet 3:10-13"],
       who:"Some Presbyterian and Reformed teachers (R.C. Sproul, Kenneth Gentry, Gary DeMar), many postmillennialists; elements appear in Catholic and Orthodox commentary."},
      {for:["Rev 1:20","Rev 5:6","Rev 13:1-2","Rev 17:9","Dan 7:17"],against:["Rev 1:19","Rev 1:1","Rev 19:11-16"],
-      who:"Common among amillennial and Reformed scholars (often mixed with other approaches, e.g. William Hendriksen, G.K. Beale), and in Anglican, Lutheran and Catholic scholarship."}]},
+      who:"Common among amillennial and Reformed scholars (often mixed with other approaches, e.g. William Hendriksen, G.K. Beale), and in Anglican, Lutheran and Catholic scholarship."},
+     {for:["Rev 1:19","Rev 4:1","Dan 2:36-45","Dan 7:17-25","2 Thess 2:3-8"],against:["Rev 1:3","Rev 22:10","Acts 1:7","Matt 24:36"],
+      who:"The usual Protestant view from the Reformation into the 19th century (Joseph Mede, Isaac Newton, John Gill, Albert Barnes, E.B. Elliott). Today mainly Seventh-day Adventists."}]},
  {about:"Whether God's promises to ethnic Israel will still be fulfilled to Israel as a distinct people, or are fulfilled in Christ and shared by one people of Jews and Gentiles.",
   contro:[["Covenant views are often labelled 'replacement theology' or 'supersessionism'; many who hold them reject those labels.",["H", "M"]],["Christian Zionism and support for the modern State of Israel are closely tied to dispensational views and are politically charged.",["H", "M"]],["'Dual covenant' theology (Jews saved apart from Christ) is rejected by most evangelicals of every view.",["H"]],["What Paul means by 'all Israel will be saved' (Romans 11:26) is disputed.",["A", "H", "M"]]],
   o:[{for:["Gen 12:1-3","Gen 17:7-8","Jer 31:35-37","Rom 11:25-29","Acts 1:6","Ezek 37:21-28"],against:["Gal 3:16","Gal 3:29","Eph 2:14-16","Rom 2:28-29","Gal 6:16"],
@@ -246,7 +249,7 @@ const TINFO=[
 const ORGS=[
  [["Plymouth Brethren","Calvary Chapel","Dallas Theological Seminary","Moody Bible Institute","Assemblies of God","Many Baptist churches"],["Roman Catholic","Eastern Orthodox","Lutheran","Anglican","Presbyterian & Reformed","Churches of Christ"],["Puritans (historic)","Old Princeton (historic)","Reconstructionist circles","Some Presbyterian & Reformed"]],
  [["Plymouth Brethren","Calvary Chapel","Dallas Theological Seminary","Moody Bible Institute","Independent Baptists","Many Pentecostals"],["Zion's Hope (pre-wrath)","Some independent teachers"],["Roman Catholic","Eastern Orthodox","Lutheran","Presbyterian & Reformed","Anglican","Historic premillennialists"]],
- [["Calvary Chapel","Plymouth Brethren","Dallas Theological Seminary","Many Baptist & Pentecostal churches"],["Ligonier Ministries (R.C. Sproul)","American Vision (Gary DeMar)","Some Presbyterian & Reformed"],["Many amillennial Reformed scholars","Anglican","Lutheran","Catholic scholarship"]],
+ [["Calvary Chapel","Plymouth Brethren","Dallas Theological Seminary","Many Baptist & Pentecostal churches"],["Ligonier Ministries (R.C. Sproul)","American Vision (Gary DeMar)","Some Presbyterian & Reformed"],["Many amillennial Reformed scholars","Anglican","Lutheran","Catholic scholarship"],["Seventh-day Adventists","Many Protestants, 16th–19th c. (historic)"]],
  [["Plymouth Brethren","Calvary Chapel","Independent Baptists","Scofield Bible tradition","Christian Zionist ministries"],["Dallas Theological Seminary (today)","Talbot School of Theology","Evangelical Free Church"],["Presbyterian & Reformed","Lutheran","Anglican","Reformed Baptists (1689)","Roman Catholic","Eastern Orthodox"]],
  [["Calvary Chapel","Plymouth Brethren","Dallas Theological Seminary"],["Presbyterian & Reformed","Roman Catholic","Eastern Orthodox"]],
  [["Calvary Chapel","Many Baptist & Pentecostal churches","Dispensational ministries"],["Seventh-day Adventists (papacy)","Original Westminster Confession","Preterist writers"],["Many amillennial scholars","Mainline scholarship"]],

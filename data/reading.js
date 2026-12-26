@@ -6,7 +6,7 @@
 const READ=[
  {ov:"Three Views on the Millennium and Beyond — Darrell Bock (ed.)",o:["A Case for Historic Premillennialism — Blomberg & Chung (eds.); Things to Come — J. Dwight Pentecost","A Case for Amillennialism — Kim Riddlebarger; Kingdom Come — Sam Storms","Postmillennialism: An Eschatology of Hope — Keith Mathison"]},
  {ov:"Three Views on the Rapture — Alan Hultberg (ed.)",o:["The Rapture Question — John Walvoord","The Pre-Wrath Rapture of the Church — Marvin Rosenthal","The Church and the Tribulation — Robert Gundry"]},
- {ov:"Four Views on the Book of Revelation — C. Marvin Pate (ed.)",o:["Revelation (2 vols) — Robert L. Thomas","The Last Days According to Jesus — R.C. Sproul","More Than Conquerors — William Hendriksen"]},
+ {ov:"Four Views on the Book of Revelation — C. Marvin Pate (ed.); Revelation: Four Views — Steve Gregg (includes historicist)",o:["Revelation (2 vols) — Robert L. Thomas","The Last Days According to Jesus — R.C. Sproul","More Than Conquerors — William Hendriksen","Horae Apocalypticae — E.B. Elliott; Notes on the Book of Revelation — Albert Barnes"]},
  {ov:"Perspectives on Israel and the Church: 4 Views — Chad Brand (ed.)",o:["Dispensationalism — Charles Ryrie","Progressive Dispensationalism — Craig Blaising & Darrell Bock","The Israel of God — O. Palmer Robertson"]},
  {ov:"(Covered in most Daniel commentaries)",o:["Daniel's Prophecy of the 70 Weeks — Alva McClain","The Seventy Weeks and the Great Tribulation — Philip Mauro"]},
  {ov:"Antichrist: Two Thousand Years of the Human Fascination with Evil — Bernard McGinn (history)",o:["The Coming Prince — Robert Anderson","The Beast of Revelation — Kenneth Gentry","1, 2 & 3 John commentaries (e.g. John Stott, Tyndale)"]},
@@ -59,6 +59,8 @@ const KOORONG={
 "Eternal Security":"eternal-security-charles-stanley-discipleship-series-182748","The Language of God":"the-language-of-god-262927","Given for You":"given-for-you-186943",
 "The Purpose Driven Life":"what-on-earth-am-i-here-for-the-purpose-driven-life-series-359741","The Purpose Driven Church":"the-purpose-driven-church-the-purpose-driven-church-series-93607"};
 const FREE={
+"Horae Apocalypticae":[["Internet Archive: vol. 1 (1862)","https://archive.org/details/horaeapocalypt01elli"]],
+"Notes on the Book of Revelation":[["Internet Archive (1853)","https://archive.org/details/notesexplanatory00barn_7"]],
 "Exposition of the Old and New Testaments":[["Bible Study Tools (verse by verse)","https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/"],["Internet Archive: New Testament vol. 1 (1746)","https://archive.org/details/bim_eighteenth-century_an-exposition-of-the-new_1746_1"],["vol. 2","https://archive.org/details/bim_eighteenth-century_an-exposition-of-the-new_1746_2"],["vol. 3","https://archive.org/details/bim_eighteenth-century_an-exposition-of-the-new_1746_3"]],
 "A Body of Doctrinal Divinity":[["CCEL (full text)","https://ccel.org/ccel/gill/doctrinal/doctrinal"]],
 "A Body of Practical Divinity":[["CCEL (full text)","https://ccel.org/ccel/gill/practical/practical"]],

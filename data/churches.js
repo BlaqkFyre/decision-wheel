@@ -118,7 +118,7 @@ const CHURCHES=[
  {id:"restoration",n:"Restorationist & Adventist groups",about:"Movements that set out to restore New Testament Christianity or to prepare for Christ's soon return. Note: Christadelphians reject the Trinity, and the historic Universalist Church is now part of Unitarian Universalism, which is not a Christian body. They appear here only because topic pages mention them.",
   b:[],
   br:[{n:"Churches of Christ",d:"Stone–Campbell movement: believer's baptism 'for the remission of sins', weekly communion, a cappella worship.",people:[],b:[[11,0,null],[16,0,null],[13,2,null]]},
-      {n:"Seventh-day Adventists",d:"Sabbath-keeping church from the Millerite movement (1863).",people:[],b:[[7,1,"Soul sleep."],[6,1,"The wicked destroyed."],[5,1,"Historically: the papacy."]]},
+      {n:"Seventh-day Adventists",d:"Sabbath-keeping church from the Millerite movement (1863).",people:[],b:[[7,1,"Soul sleep."],[6,1,"The wicked destroyed."],[5,1,"Historically: the papacy."],[2,3,"Reads Daniel and Revelation as unfolding through church history."]]},
       {n:"Advent Christian Church",d:"Sunday-keeping Adventists; conditional immortality.",people:[],b:[[7,1,null],[6,1,null]]},
       {n:"Christadelphians",d:"Non-trinitarian Bible movement (1848), outside historic Christian orthodoxy.",people:[],b:[[7,1,null],[6,1,null]]},
       {n:"Historic Universalist Church",d:"American Universalists (from 1793), merged with the Unitarians in 1961.",people:[],b:[[6,2,null]]}],

@@ -348,12 +348,12 @@ button.addbtn{margin-left:auto;border-radius:10px;padding:8px 12px}
 <div class="hint" id="hint">Hover or tap a topic for details · thicker teal spokes = stronger conviction.</div>
 <div id="s"></div>
 <div id="tip"></div>
-<script src="data/topics.js?v=20261226a"></script>
-<script src="data/people.js?v=20261226a"></script>
-<script src="data/research.js?v=20261226a"></script>
-<script src="data/reading.js?v=20261226a"></script>
-<script src="data/churches.js?v=20261226a"></script>
-<script src="data/scholars.js?v=20261226a"></script>
+<script src="data/topics.js?v=20261226b"></script>
+<script src="data/people.js?v=20261226b"></script>
+<script src="data/research.js?v=20261226b"></script>
+<script src="data/reading.js?v=20261226b"></script>
+<script src="data/churches.js?v=20261226b"></script>
+<script src="data/scholars.js?v=20261226b"></script>
 <script>
 // Data (topics, people, research, reading list, churches) lives in data/*.js, loaded just above.
 if(typeof TOPICS==="undefined"||typeof PEOPLE==="undefined"||typeof RESEARCH==="undefined"||typeof READ==="undefined"||typeof CHURCHES==="undefined"){document.body.insertAdjacentHTML("afterbegin",'<p style="padding:16px;font:16px system-ui">The Decision Wheel data files (data/*.js) did not load. Keep the data folder next to index.html, then reload.</p>');throw new Error("Decision Wheel: data files missing")}
@@ -554,7 +554,7 @@ function targets(i,inline){const T=TOPICS[i],pick=choice(owner,i);const n=T.opts
     res[also[0]]=[266,24*side];
     if(!inline&&others.length===1){res[others[0]]=[232,-24*side];return res}}
   if(inline){if(others.length===1)res[others[0]]=[244,0];else others.forEach((k,q)=>res[k]=[258-q*24,0])}
-  else{if(others.length===1)res[others[0]]=[232,v1[others[0]]>0?22:-22];else{const m=others.length;others.forEach((k,q)=>res[k]=[232,m===2?(q?-22:22):30-60*q/(m-1)])}}
+  else{if(others.length===1)res[others[0]]=[232,v1[others[0]]>0?22:-22];else{const m=others.length;const A=also.length&&m===2?[-16,-36]:also.length&&m===3?[38,-16,-36]:m===3?[38,17,-28]:null; /* keep dots off the chosen spoke */ others.forEach((k,q)=>res[k]=[232,A?A[q]:m===2?(q?-22:22):30-60*q/(m-1)])}}
   return res}
 function block(lines,x,y,anc,op){let o=`<g opacity="${op}">`,yy=y;for(const l of lines){yy+=l.gap;o+=`<text x="${f(x)}" y="${f(yy)}" text-anchor="${anc}" font-size="${l.size}" font-weight="${l.weight||400}" fill="${l.fill}"${l.it?' font-style="italic"':''}>${esc(l.txt)}</text>`}return o+"</g>"}
 const blockH=lines=>lines.reduce((a,l)=>a+l.gap,0);
@@ -606,7 +606,7 @@ function render(t,variant){
   const title=t<0.5?"Stage 1 — The options":"Stage 2 — The decisions";
   o.push(`<text x="${G.CX}" y="${G.H-70}" text-anchor="middle" font-size="24" font-weight="700" fill="${INK}">${title}</text>`);
   if(t>=0.5)o.push(`<circle cx="${G.CX-230}" cy="${G.H-35}" r="8" fill="${TEAL}"/><text x="${G.CX-216}" y="${G.H-30}" font-size="15" fill="${INK}">Decision</text><circle cx="${G.CX-90}" cy="${G.H-35}" r="6" fill="#fff" stroke="${GREY}" stroke-width="2.5"/><text x="${G.CX-75}" y="${G.H-30}" font-size="15" fill="${INK}">Considered, not chosen</text><circle cx="${G.CX+150}" cy="${G.H-35}" r="7" fill="#fff" stroke="${TEAL}" stroke-width="3"/><text x="${G.CX+164}" y="${G.H-30}" font-size="15" fill="${INK}">Also holds</text>`);
-  else o.push(`<text x="${G.CX}" y="${G.H-32}" text-anchor="middle" font-size="15" fill="${MUTED}">${N} topics, each with two or three possible outcomes</text>`);
+  else o.push(`<text x="${G.CX}" y="${G.H-32}" text-anchor="middle" font-size="15" fill="${MUTED}">${N} topics, each with two to five possible outcomes</text>`);
   o.push(`</svg>`);return o.join("")}
 // ================= families, axes, similarity =================
 const FAM=[{n:"Dispensational",col:"#2a78d6",fg:"#fff"},{n:"Historic premil",col:"#1baf7a",fg:"#1F2933"},{n:"Amillennial",col:"#eb6834",fg:"#fff"},{n:"Postmillennial",col:"#eda100",fg:"#1F2933"},{n:"Premil (other)",col:"#e87ba4",fg:"#1F2933"},{n:"Unclassified",col:"#8A949E",fg:"#fff"}];
@@ -622,7 +622,7 @@ function labels(P){const c=i=>choice(P,i),also=alsoOf(P,3);const t=[],d=[];const
   if(mil===0){if(isr===0)t.push(also.includes(1)?"Dispensational (progressive leanings)":"Dispensational premillennialist");else if(isr===1)t.push("Progressive dispensationalist");else if(isr===2)t.push("Historic premillennialist");else t.push("Premillennialist")}
   else if(mil===1)t.push("Amillennialist");else if(mil===2)t.push("Postmillennialist");
   if(c(1)!=null)t.push(["Pre-tribulationist","Mid-trib / pre-wrath","Post-tribulationist"][c(1)]);
-  if(c(2)!=null)t.push(["Futurist","Partial preterist","Idealist"][c(2)]);
+  if(c(2)!=null)t.push(["Futurist","Partial preterist","Idealist","Historicist"][c(2)]);
   if(c(6)===1)t.push("Annihilationist");if(c(6)===2)t.push("Christian universalist");if(c(7)===1)t.push("Soul sleep");if(c(8)===0)t.push("New-creationist");
   if(c(9)!=null)t.push(["Reformed (Calvinist)","Arminian / free-will","Molinist"][c(9)]);
   if(c(10)!=null)t.push(["Continuationist","Open but cautious","Cessationist"][c(10)]);
