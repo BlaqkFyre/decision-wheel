@@ -51,7 +51,7 @@ Claude: keep this prompt up to date if the repo location, live link or key files
 
 ## Data model (in `data/*.js`; code and `dw-saved` in `index.html` — search for these names)
 - The data files are plain scripts (`const NAME=…`), not JSON, so the app also works when `index.html` is opened as a file on the PC. They share globals with the app script. Keep only data in them; code that applies or reads data stays in index.html.
-- **After changing any data file, bump the `?v=` number on all five data script tags in index.html** (e.g. `?v=20261012a`), so browsers don't use an old copy. `sw.js` fetches them fresh when online and keeps a copy for offline; add any new data file to its `DATA` list.
+- **After changing any data file, bump the `?v=` number on all six data script tags in index.html** (e.g. `?v=20261012a`), so browsers don't use an old copy. `sw.js` fetches them fresh when online and keeps a copy for offline; add any new data file to its `DATA` list.
 - `TOPICS` — 18 topics, each `{name, q, pick, opts:[{s (short), n (name), d (description)}]}`. 2–5 options (Atonement has 5). `TSHORT` gives short names. `AXES` drives the Tendencies view and needs a value per option.
 - `PEOPLE` — built with `V(...)`: one value per topic, either `null`, an option index, or `[optionIndex, "note"]`. **Notes starting `(inferred)` are shown in italics** — use that for views worked out from a church, school or statement of faith rather than the person's own words. Also: `trad`, `church`, `src`, `modern`.
 - Later data layers applied on top: `NEWV` (topics 13–17 for older entries), `RESEARCH` (agent research), `ATONE` (atonement), `ATHAS_SRC` (extra sources for newly added people), `R3` (rotating research: `{name:{topicIndex:[option, note, [[title,url]…]]}}`).

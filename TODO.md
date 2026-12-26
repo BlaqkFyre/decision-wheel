@@ -32,6 +32,9 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [ ] Option 2 (later) — "Save to GitHub" button: the app writes answers to the repo using a GitHub token entered once per device, and reads them on load
 - Note: the "auto-save into the file" link works on desktop Chrome/Edge only, not on phones
 
+## Survey responses
+- [x] Added Ben's emailed survey answers (26 Dec 2026)
+
 ## Bios
 - [x] Mobile layout: tap-to-open pills on phones, cards on wider screens (style to be adjusted later)
 - [x] Speciality and Critics say sections built in — they appear once text is added
