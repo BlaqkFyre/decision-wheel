@@ -59,6 +59,7 @@ const KOORONG={
 "Eternal Security":"eternal-security-charles-stanley-discipleship-series-182748","The Language of God":"the-language-of-god-262927","Given for You":"given-for-you-186943",
 "The Purpose Driven Life":"what-on-earth-am-i-here-for-the-purpose-driven-life-series-359741","The Purpose Driven Church":"the-purpose-driven-church-the-purpose-driven-church-series-93607"};
 const FREE={
+"Messianic Bible Studies (Ariel Ministries)":[["Ariel Ministries: 50 free studies","https://ariel.org/biblical-study-teaching-resource/free-manuscripts-and-teaching/"]],
 "Horae Apocalypticae":[["Internet Archive: vol. 1 (1862)","https://archive.org/details/horaeapocalypt01elli"]],
 "Notes on the Book of Revelation":[["Internet Archive (1853)","https://archive.org/details/notesexplanatory00barn_7"]],
 "Exposition of the Old and New Testaments":[["Bible Study Tools (verse by verse)","https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/"],["Internet Archive: New Testament vol. 1 (1746)","https://archive.org/details/bim_eighteenth-century_an-exposition-of-the-new_1746_1"],["vol. 2","https://archive.org/details/bim_eighteenth-century_an-exposition-of-the-new_1746_2"],["vol. 3","https://archive.org/details/bim_eighteenth-century_an-exposition-of-the-new_1746_3"]],
