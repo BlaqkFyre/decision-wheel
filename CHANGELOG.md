@@ -63,9 +63,19 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-27 | `dff99d4` | Add Chuck Missler | Person added: Chuck Missler (1934–2018, founder of Koinonia House): 13 of 18 topics placed, mostly from his own articles, notes and talks (After death and Baptism *(inf.)*). New creation, Election, Missions, Creation and Lord's Supper left open. Added to Calvary Chapel (partial). Data files ?v=20261227a. No answers or queue changed |
 | 2026-12-27 | `d3d8194` | Survey: privacy notice and consent | No people, topics or answers changed. survey.html and the app's "Send my answers" panel now say answers may be made public and need a consent tick; the app warns Luke about responses without one |
 | 2026-12-27 | `794b0b4` | Explain blank topics and source the unsourced placements | No one's option changed. Every blank for a researched person now says No single view (18), Not applicable (6) or Not found yet (429). Sources and quotes added to the 33 placements that had none: Chuck Smith, John MacArthur, John Walvoord, John Piper, Jack Hayford, N.T. Wright, R.C. Sproul, Tim Keller, Sam Storms, Matt Chandler. Data files ?v=20261227b. No answers or queue changed |
-| 2026-12-27 | (next) | Admin changelog in the app | Survey → Admin → Changelog lists every update, newest first, with details. Only shown in admin mode. It reads this file, so there is one copy to keep. No people, topics or answers changed |
+| 2026-12-27 | `9fea895` | Admin changelog in the app | Survey → Admin → Changelog lists every update, newest first, with details. Only shown in admin mode. It reads this file, so there is one copy to keep. No people, topics or answers changed |
+| 2026-12-27 | (next) | Fill blanks for authors with free writing | Stage 3 of the blanks plan: 30 new placements for 8 people, each with a quote and link (6 inferred): Storms (9), DeYoung (8), Guzik (5), Chuck Smith (3), Walvoord (2), MacArthur, Sproul and Grudem (1 each). 15 of their topics stay blank, each with a reason. Data files ?v=20261227c. No earlier placement changed |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-27: Fill blanks for authors with free writing
+- **Storms**: Revelation Idealist *(inferred)*, 70th week Fulfilled *(inferred)*, Antichrist Future individual, Final judgment Eternal, After death Conscious, New creation Renewal, Missions Exclusivist, Creation Old earth (he says "tentatively"), Supper Spiritual presence.
+- **DeYoung**: Rapture Post-trib, Revelation Idealist, Antichrist Spirit / system *(inferred)*, Final judgment Eternal, New creation Renewal, Missions Exclusivist, Security Perseverance, Creation Young earth *(inferred)*.
+- **Guzik**: Final judgment Eternal, After death Conscious, New creation Re-creation, Missions Inclusivist, Creation Young earth.
+- **Chuck Smith**: New creation Re-creation, Missions Exclusivist *(inferred)*, Atonement Penal substitution.
+- **Walvoord**: New creation Re-creation, Election Calvinist *(inferred)*. **MacArthur**: Supper Memorial. **Sproul** and **Grudem**: Missions Exclusivist.
+- **Now "No single view"**: Chuck Smith on Creation (gap theory), Walvoord and Guzik on the Supper. Sproul on Millennium, and Guzik on Election and Security, stay as they were.
+- **Still not found**: Walvoord on Baptism, Missions, Creation and Women; DeYoung on 70th week and Spiritual gifts; Grudem and Piper on 70th week; Laurie on Women.
 
 ### 2026-12-27: Admin changelog in the app
 - New Changelog button in the admin tools on the Survey page. Needs internet. The button is hidden from visitors, but this file itself is public in the repo and on the site, so don't put anything private in it.
