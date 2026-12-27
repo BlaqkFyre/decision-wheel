@@ -466,3 +466,14 @@ Born 1943, Jewish believer in Jesus, founder of Ariel Ministries. Christian, eva
 - Critic: Stuart Dauermann, https://rabbenu.blogspot.com/2007/01/seeds-weeds-and-walking-high-wire-weed.html (Law of Moses).
 - Judgement calls: Election Calvinist although he teaches Christ died for all (unconditional election and irresistible calling). Security OSAS, not Perseverance: he says salvation can't be lost even "by ceasing to believe". Gifts Cessationist *(inferred)* from his answer on dreams and prophecy. New creation Re-creation: he puts the renovated earth in the Millennium and a new one after it. Creation open: literal days, but an earlier earth judged at Satan's fall before them.
 - Not found or not read: MBS071 The Gifts of the Holy Spirit, MBS186 The Seven Days of Creation, the Genesis commentary and Israelology (paid).
+
+## Added person: Chuck Missler (requested by Luke, 27 Dec 2026)
+1934–2018, engineer and Bible teacher, founder of Koinonia House. Christian, evangelical and Trinitarian. Not in PEOPLE before.
+- Main source: about 1,000 Koinonia House articles, https://khouse.org/personal_update/articles , searched by topic; only articles under his own name used. Titles and dates are in the notes; links are in LINKS. The Book of Revelation article is dated 2022, after his death, but carries his name.
+- Rapture notes (2002): https://archive.org/details/SupplementalNotesTheRaptureChristianitysMostPreposterousBeliefMissler
+- Talks with machine-made transcripts: https://www.sermonindex.net/speakers/chuck-missler/ (Genesis, Hosea, Jude, Esther, 1 and 2 Timothy, house church). Wording may contain transcript errors.
+- Life: https://chuckmissler.com/node/11 , https://khouse.org/about/memory-chuck-missler , https://en.wikipedia.org/wiki/Chuck_Missler . Statement of faith https://khouse.org/about/statement-faith is short (Bible, deity and resurrection of Christ, his return to set up his kingdom, the Spirit).
+- Controversies: https://chuckmissler.com/node/21 and Wikipedia (two plagiarism cases, Y2K). Critic: https://herescope.blogspot.com/2021/07/the-ufos-nephilim.html
+- Judgement calls: Security OSAS, though he called his view an alternative between Calvinist and Arminian; he says salvation can't be forfeited, only reward. After death Conscious *(inferred)*. Baptism Believer's *(inferred)* from thin evidence. Continuationist in his own words, with cautions on healing and prophecy.
+- Not placed: Election (sovereign election and human free choice held as a paradox; in the house church talk he recommended Dave Hunt's anti-Calvinist What Love Is This?). Creation (literal days, leaned to a gap of "perhaps eons", also presented young-earth arguments in his Genesis talks). New creation, Missions and Lord's Supper: nothing clear found.
+- Not opened: resources.khouse.org, store.khouse.org, his books. Archive.org's copies of Learn the Bible in 24 Hours, Prophecy 20/20 and The Kingdom, Power, & Glory are lending-only.
