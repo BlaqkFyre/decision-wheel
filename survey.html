@@ -109,6 +109,9 @@ select.selref{font:14px Helvetica,Arial;padding:4px 6px}
 
 .wrap{width:100%;max-width:1000px;padding:12px 16px 40px;box-sizing:border-box}
 h1{font-size:24px;margin:14px 0 4px}.lead{color:#52606D;font-size:14.5px;line-height:1.5;margin:0 0 12px}
+.priv{border:1.5px solid #0E7C86;border-radius:10px;padding:14px 18px;margin:0 0 14px;background:#F3FAFA;font-size:14.5px;line-height:1.5}
+.priv h2{margin:0 0 6px;font-size:17px}.priv ul{margin:0;padding-left:20px}.priv li{margin:4px 0}.priv a{color:#0E7C86}
+.agree1{display:flex;gap:10px;align-items:flex-start;border:1.5px solid #0E7C86;border-radius:8px;padding:12px 14px;margin:14px 0 4px;font-size:14.5px;line-height:1.45;cursor:pointer}.agree1 input{width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:#0E7C86}
 .done{border:2px solid #0E7C86;border-radius:10px;padding:16px 18px;margin:18px 0;background:#F3FAFA}
 .done h2{margin:0 0 6px;font-size:19px}.done ol{margin:6px 0 0 18px;padding:0;font-size:14px;line-height:1.7}
 .done textarea{width:100%;height:90px;font:12px monospace;margin-top:8px;box-sizing:border-box}
@@ -121,9 +124,16 @@ h1{font-size:24px;margin:14px 0 4px}.lead{color:#52606D;font-size:14.5px;line-he
 </style></head><body><div class="wrap">
 <h1>Beliefs survey: end times, salvation & church life</h1>
 <p class="lead">For each of the 18 topics, pick the view you hold most. If you also partly hold another view, tick it. Then set how sure you are (1 = not sure, 5 = very sure). If you're unsure, choose <b>Not sure / skip</b>. It takes about 10 minutes, and your answers are kept on this device until you send them.</p>
+<div class="priv" id="privacy"><h2>Before you start: answers you send may be made public</h2><ul>
+<li>If you send your answers, Luke may add them to the <b>Decision Wheel</b>, a public website that <b>anyone can see</b>.</li>
+<li>It shows the name you enter, your church or background, the views you choose, any you partly hold, and how sure you are.</li>
+<li>You don't have to use your full name. A first name or nickname is fine, and you can leave church blank.</li>
+<li>You can ask Luke to change or remove your answers at any time. They would come off the website, but older copies may stay in its public file history.</li>
+<li>Want to keep them private? <a href="https://blaqkfyre.github.io/decision-wheel/">Use the survey in the app</a> instead. Those answers stay in your own browser unless you choose to send them.</li></ul></div>
 <div class="prog" id="prog"></div>
-<form id="svform" onsubmit="return false"><div class="svrow"><label>Your name <input name="name" class="chin" style="width:220px"></label><span class="req" id="nameReq"></span><label>Church attended / background <input name="church" class="chin" style="width:260px"></label></div>
+<form id="svform" onsubmit="return false"><div class="svrow"><label>Name to show <input name="name" placeholder="First name or nickname" class="chin" style="width:220px"></label><span class="req" id="nameReq"></span><label>Church attended / background <input name="church" placeholder="Optional" class="chin" style="width:260px"></label></div>
 <div id="qs"></div>
+<label class="agree1"><input type="checkbox" id="agree"><span>I'm happy for my name, church or background, and answers to be shown on the public Decision Wheel website.</span></label><span class="req" id="agreeReq" role="alert" style="margin-left:0"></span>
 <div class="svrow"><button type="button" class="primary" id="finish" style="padding:10px 20px;font-size:16px;border:0;border-radius:6px;background:#0E7C86;color:#fff;cursor:pointer">Finish and get my answers</button></div></form>
 <div id="out"></div></div>
 <script>
@@ -220,14 +230,19 @@ function saveDraft(){try{const fd=new FormData(form);localStorage.setItem(DRAFT,
 function loadDraft(){try{const d=JSON.parse(localStorage.getItem(DRAFT)||"null");if(!d)return;d.forEach(([k,v])=>{const els=form.querySelectorAll(`[name="${k}"]`);els.forEach(el=>{if(el.type==="radio"||el.type==="checkbox"){if(el.value===v)el.checked=true}else{el.value=v;if(el.type==="range")el.nextElementSibling.textContent=v}})})}catch(e){}}
 form.addEventListener("input",()=>{saveDraft();progress()});form.addEventListener("change",()=>{saveDraft();progress()});
 loadDraft();progress();
+document.getElementById("agree").onchange=e=>{document.getElementById("agreeReq").textContent="";if(!e.target.checked)document.getElementById("out").innerHTML=""};
 function b64(s){return btoa(unescape(encodeURIComponent(s)))}
 document.getElementById("finish").onclick=()=>{const r=collect();const req=document.getElementById("nameReq");
   if(!r.name){req.textContent="Please enter your name";form.querySelector("[name=name]").focus();return}req.textContent="";
+  // the tick is deliberately not saved in the draft, so it's given fresh each time
+  const agree=document.getElementById("agree"),aq=document.getElementById("agreeReq");
+  if(!agree.checked){aq.textContent="Please tick the box to send your answers. If you'd rather keep them private, use the survey in the app instead (link at the top).";document.getElementById("out").innerHTML="";agree.focus();return}aq.textContent="";
+  const consent={public:true,at:new Date().toISOString().slice(0,10)};
   const record={name:r.name,self:false,church:r.church,answers:r.answers,alsoHolds:r.alsoHolds,conviction:r.conviction,saved:Date.now(),source:"survey-response"};
-  const json=JSON.stringify({version:1,type:"decision-wheel-response",people:[record]},null,1);
-  const code="DW1:"+b64(JSON.stringify({version:1,type:"decision-wheel-response",people:[record]}))+":END";
+  const json=JSON.stringify({version:1,type:"decision-wheel-response",consent,people:[record]},null,1);
+  const code="DW1:"+b64(JSON.stringify({version:1,type:"decision-wheel-response",consent,people:[record]}))+":END";
   const file=new Blob([json],{type:"application/json"}),fname="survey-response-"+r.name.replace(/[^a-z0-9]+/gi,"-").toLowerCase()+".json";
-  const subj="Beliefs survey answers — "+r.name,body="Hi Luke,\n\nHere are my survey answers. Paste the code below into the app (Survey → Paste a response).\n\n"+code+"\n\n"+r.name;
+  const subj="Beliefs survey answers — "+r.name,body="Hi Luke,\n\nHere are my survey answers. Paste the code below into the app (Survey → Paste a response).\n\n"+code+"\n\nI'm happy for my name, church or background, and answers to be shown on the public Decision Wheel website.\n\n"+r.name;
   const mail=`mailto:${RECIPIENT}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
   const answered=Object.values(r.answers).filter(v=>v!=null).length;
   document.getElementById("out").innerHTML=`<div class="done"><h2>Thanks, ${esc(r.name)}! You answered ${answered} of ${TOPICS.length} topics.</h2>

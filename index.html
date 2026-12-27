@@ -180,6 +180,7 @@ select.selref{font:14px Helvetica,Arial;padding:4px 6px}
 .svpanel.warn{border-color:var(--amberline);background:var(--amberbg)}
 .svpanel textarea{width:100%;height:80px;font:12px monospace;box-sizing:border-box;margin-top:6px}
 .svpanel .sub{margin:4px 0 8px}
+.svagree{display:flex;gap:10px;align-items:flex-start;margin:10px 0;font-size:14px;line-height:1.45;cursor:pointer}.svagree input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--teal)}
 a.btnlink{display:inline-block;padding:5px 11px;font-size:13px;border:1px solid var(--teal);border-radius:6px;color:var(--teal);text-decoration:none}
 a.btnlink.primary{background:var(--tealbg);color:#fff}
 .adm{background:var(--tealbg);color:#fff;border-radius:4px;padding:1px 6px;font-size:11px;font-weight:700;margin-right:4px}
@@ -476,6 +477,8 @@ function importResponse(txt){if(!isAdmin){toast("Only Luke can add responses");r
   if(d&&!Array.isArray(d)&&Array.isArray(d.added)&&d.added.length){mergeAdded(d.added.map(cleanAdded).filter(Boolean));applyAdded();saveAdded()}
   const arr=Array.isArray(d)?d:(d.people||[]);if(!arr.length){if(d&&d.added&&d.added.length){toast(`Imported ${d.added.length} added people`);return true}toast("No answers found in that response");return false}
   const isResp=d.type==="decision-wheel-response";const now=Date.now();
+  // answers sent before the consent tick existed (or with it removed) need Luke to check first
+  if(isResp&&!(d.consent&&d.consent.public===true)&&!confirm("This response has no consent tick. Has this person agreed to have their name, church and answers shown on the public site?\n\nOK = yes, add them. Cancel = don't add."))return false;
   const clean=arr.slice(0,50).map(u=>{const r=cleanRecord(u);r.saved=now;r.name=r.name.replace(/ \(you( \d+)?\)$/,"");
     if(PEOPLE.find(p=>(!p.user||p.self)&&p.name===r.name))r.name+=" (survey)";delete DELETED["u:"+r.name];return r});
   arr.length=0;arr.push(...clean);
@@ -1042,7 +1045,7 @@ function renderCompare(){const vis=visible();
 let surveyFor=null,svPanel=null; // svPanel: "paste" | "pass" | "login" | "send"
 const RECIPIENT="lsm.web.contact@gmail.com"; // where visitors' "Email my answers" goes
 const b64=x=>btoa(unescape(encodeURIComponent(x)));
-function responseCode(P){const r=serializeOne(P);r.self=false;r.source="survey-response";return "DW1:"+b64(JSON.stringify({version:1,type:"decision-wheel-response",people:[r]}))+":END"}
+function responseCode(P){const r=serializeOne(P);r.self=false;r.source="survey-response";return "DW1:"+b64(JSON.stringify({version:1,type:"decision-wheel-response",consent:{public:true,at:new Date().toISOString().slice(0,10)},people:[r]}))+":END"}
 function panelHTML(){
   if(svPanel==="paste"&&isAdmin)return `<div class="svpanel"><b>Add someone's emailed answers</b><p class="sub">Paste the email you received (or just the DW1: code inside it), then click Add.</p><textarea id="pastetxt"></textarea><div class="svrow"><button type="button" class="mini primary" id="pasteadd">Add this person</button> <button type="button" class="mini" data-sv="">Close</button></div></div>`;
   if(svPanel==="pass"&&isAdmin)return `<div class="svpanel"><b>${ADMIN_CFG?"Change":"Set"} your admin passphrase</b><p class="sub">Use at least 10 characters, ideally a few unrelated words. It's never stored: the app keeps only a scrambled check value, and each device you sign in on remembers a key made from it. Changing it signs out every other device. After setting it, commit &amp; push in GitHub Desktop so your phone and the website get it.</p>
@@ -1050,10 +1053,12 @@ function panelHTML(){
   if(svPanel==="login"&&!isAdmin)return `<div class="svpanel"><b>Admin sign-in (Luke)</b><p class="sub">Unlocks editing and importing on this device until you lock it again.</p>
     <div class="svrow"><input type="password" id="pp0" class="chin" placeholder="Passphrase" autocomplete="current-password"> <button type="button" class="mini primary" id="pplogin">Sign in</button> <button type="button" class="mini" data-sv="">Cancel</button> <span id="ppmsg" class="err"></span></div></div>`;
   if(svPanel==="send"&&!isAdmin){const P=PEOPLE.find(p=>p.mine);if(!P)return "";const code=responseCode(P);
-    const body="Hi Luke,\n\nHere are my Decision Wheel answers. Paste the code below into the app (Survey → Paste a response).\n\n"+code+"\n\n"+P.name;
+    const body="Hi Luke,\n\nHere are my Decision Wheel answers. Paste the code below into the app (Survey → Paste a response).\n\n"+code+"\n\nI'm happy for my name, church or background, and answers to be shown on the public Decision Wheel website.\n\n"+P.name;
     const mail=`mailto:${RECIPIENT}?subject=${encodeURIComponent("Decision Wheel answers — "+P.name)}&body=${encodeURIComponent(body)}`;
-    return `<div class="svpanel"><b>Send your answers to Luke</b><p class="sub">Click <i>Email my answers</i>: your email app opens with everything filled in, so just press Send. If nothing opens, copy the code and email it to ${esc(RECIPIENT)}.</p>
-    <div class="svrow"><a class="btnlink primary" href="${mail}">Email my answers</a> <button type="button" class="mini" id="svcopy">Copy answer code</button> <button type="button" class="mini" data-sv="">Close</button></div><textarea id="svcode" readonly>${esc(code)}</textarea></div>`}
+    return `<div class="svpanel"><b>Send your answers to Luke</b><p class="sub">Right now your answers are only in this browser. If you send them, Luke may add them to this <b>public website, where anyone can see them</b>: your name, church or background, the views you chose, any you partly hold, and how sure you are. You can use a first name or nickname. You can ask Luke to change or remove them at any time, but older copies may stay in the site's public file history.</p>
+    <label class="svagree"><input type="checkbox" id="svagree" onchange="document.getElementById('svsendbox').hidden=!this.checked"><span>I'm happy for my name, church or background, and answers to be shown on this public website.</span></label>
+    <div id="svsendbox" hidden><p class="sub">Click <i>Email my answers</i>: your email app opens with everything filled in, so just press Send. If nothing opens, copy the code and email it to ${esc(RECIPIENT)}.</p>
+    <div class="svrow"><a class="btnlink primary" href="${mail}">Email my answers</a> <button type="button" class="mini" id="svcopy">Copy answer code</button></div><textarea id="svcode" readonly>${esc(code)}</textarea></div><button type="button" class="mini" data-sv="">Keep them private</button></div>`}
   return ""}
 function renderSurvey(){if(!isAdmin)surveyFor=PEOPLE.find(p=>p.mine)||null;
   const P=surveyFor,isNew=!P;
@@ -1073,7 +1078,7 @@ function renderSurvey(){if(!isAdmin)surveyFor=PEOPLE.find(p=>p.mine)||null;
     </div>`}
   else{
     h+=`<h2>${isNew?"Take the survey":"Your answers — "+esc(P.name)}</h2>
-    <p class="sub">Choose the view you hold on each topic, tick any others you partly hold, and say how sure you are. Your answers are saved in this browser only. You can compare yourself with everyone in the app, but you can't change anyone else's answers. When you're done, send them to Luke.</p>
+    <p class="sub">Choose the view you hold on each topic, tick any others you partly hold, and say how sure you are. Your answers are saved in this browser only. You can compare yourself with everyone in the app, but you can't change anyone else's answers. If you'd like to be added to the public site, you can send them to Luke when you're done.</p>
     ${P?`<div class="svtools"><div><button type="button" class="mini primary" data-sv="send">Send my answers to Luke</button></div></div>`:""}`}
   h+=panelHTML();
   h+=`<form id="svform" autocomplete="off"><div class="svrow"><label>Name <input name="name" required maxlength="60" value="${esc(P?P.name:"")}" class="chin"></label><label>Church / background <input name="church" maxlength="80" value="${esc(P?P.church||"":"")}" class="chin"></label></div>`;
