@@ -181,6 +181,7 @@ select.selref{font:14px Helvetica,Arial;padding:4px 6px}
 .svpanel.warn{border-color:var(--amberline);background:var(--amberbg)}
 .svpanel textarea{width:100%;height:80px;font:12px monospace;box-sizing:border-box;margin-top:6px}
 .svpanel .sub{margin:4px 0 8px}
+#logbody{max-height:65vh;overflow:auto}.logi{padding:10px 0;border-top:1px dashed var(--line);font-size:13px;overflow-wrap:anywhere}.logd{color:var(--muted);font-size:12px;margin:2px 0 4px}.logi summary{cursor:pointer;color:var(--teal);margin-top:4px}.logi details div{margin-top:4px;color:var(--muted)}
 .svagree{display:flex;gap:10px;align-items:flex-start;margin:10px 0;font-size:14px;line-height:1.45;cursor:pointer}.svagree input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--teal)}
 a.btnlink{display:inline-block;padding:5px 11px;font-size:13px;border:1px solid var(--teal);border-radius:6px;color:var(--teal);text-decoration:none}
 a.btnlink.primary{background:var(--tealbg);color:#fff}
@@ -1053,6 +1054,7 @@ const RECIPIENT="lsm.web.contact@gmail.com"; // where visitors' "Email my answer
 const b64=x=>btoa(unescape(encodeURIComponent(x)));
 function responseCode(P){const r=serializeOne(P);r.self=false;r.source="survey-response";return "DW1:"+b64(JSON.stringify({version:1,type:"decision-wheel-response",consent:{public:true,at:new Date().toISOString().slice(0,10)},people:[r]}))+":END"}
 function panelHTML(){
+  if(svPanel==="log"&&isAdmin)return `<div class="svpanel" id="logpanel"><b>Changelog</b> <button type="button" class="mini" data-sv="" style="float:right">Close</button><p class="sub">Every update to the app, newest first. Only shown in admin mode.</p><div id="logbody">${logHTML()}</div></div>`;
   if(svPanel==="paste"&&isAdmin)return `<div class="svpanel"><b>Add someone's emailed answers</b><p class="sub">Paste the email you received (or just the DW1: code inside it), then click Add.</p><textarea id="pastetxt"></textarea><div class="svrow"><button type="button" class="mini primary" id="pasteadd">Add this person</button> <button type="button" class="mini" data-sv="">Close</button></div></div>`;
   if(svPanel==="pass"&&isAdmin)return `<div class="svpanel"><b>${ADMIN_CFG?"Change":"Set"} your admin passphrase</b><p class="sub">Use at least 10 characters, ideally a few unrelated words. It's never stored: the app keeps only a scrambled check value, and each device you sign in on remembers a key made from it. Changing it signs out every other device. After setting it, commit &amp; push in GitHub Desktop so your phone and the website get it.</p>
     <div class="svrow"><input type="password" id="pp1" class="chin" placeholder="New passphrase" autocomplete="new-password"> <input type="password" id="pp2" class="chin" placeholder="Type it again" autocomplete="new-password"> <button type="button" class="mini primary" id="ppset">Save passphrase</button> <button type="button" class="mini" data-sv="">Cancel</button> <span id="ppmsg" class="err"></span></div></div>`;
@@ -1066,6 +1068,24 @@ function panelHTML(){
     <div id="svsendbox" hidden><p class="sub">Click <i>Email my answers</i>: your email app opens with everything filled in, so just press Send. If nothing opens, copy the code and email it to ${esc(RECIPIENT)}.</p>
     <div class="svrow"><a class="btnlink primary" href="${mail}">Email my answers</a> <button type="button" class="mini" id="svcopy">Copy answer code</button></div><textarea id="svcode" readonly>${esc(code)}</textarea></div><button type="button" class="mini" data-sv="">Keep them private</button></div>`}
   return ""}
+// admin changelog: reads CHANGELOG.md (kept with every commit), so there is only one copy to maintain
+let LOG=null,logAll=false;
+function parseLog(md){const det={},rows=[];let cur=null;
+  const key=s=>s.toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+  md.split(/\r?\n/).forEach(l=>{let m;
+    if(m=l.match(/^### (\d{4}-\d\d-\d\d): (.+)/)){cur=det[m[1]+key(m[2])]=[];return}
+    if(/^## /.test(l)){cur=null;return}
+    if(cur){if(l.trim())cur.push(l.trim());return}
+    if(/^\| \d{4}-/.test(l)){const c=l.split("|").slice(1,-1).map(x=>x.trim());if(c.length>=4)rows.push({d:c[0],h:c[1].replace(/`/g,""),t:c[2],s:c.slice(3).join("|")})}});
+  rows.forEach(x=>x.det=det[x.d.slice(0,10)+key(x.t)]||[]);return rows.reverse()}
+const logTxt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\*(.+?)\*/g,"<i>$1</i>").replace(/`(.+?)`/g,"<code>$1</code>");
+function logHTML(){if(!LOG)return '<p class="sub">Loading…</p>';if(LOG.err)return '<p class="sub">Couldn\'t load the changelog. Check your internet connection, then press Changelog again.</p>';
+  const L=logAll?LOG:LOG.slice(0,15);
+  return L.map(x=>`<div class="logi"><div><b>${logTxt(x.t)}</b></div><div class="logd">${esc(x.d)}${/^[0-9a-f]{7,}$/.test(x.h)?` · <code>${x.h}</code>`:" · newest"}</div>${x.s&&x.s!=="—"?`<div>${logTxt(x.s)}</div>`:""}${x.det.length?`<details><summary>Details</summary>${x.det.map(l=>`<div>${logTxt(l.replace(/^- /,"• "))}</div>`).join("")}</details>`:""}</div>`).join("")
+    +(LOG.length>L.length?`<div class="svrow"><button type="button" class="mini" id="logmore">Show all ${LOG.length}</button></div>`:"")}
+function loadLog(){if(!isAdmin)return;const put=()=>{const el=document.getElementById("logbody");if(el&&isAdmin)el.innerHTML=logHTML()};
+  const url=location.protocol==="file:"?"https://blaqkfyre.github.io/decision-wheel/CHANGELOG.md":"CHANGELOG.md";
+  fetch(url,{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const L=parseLog(t);if(!L.length)throw 0;LOG=L}).catch(()=>{if(!Array.isArray(LOG))LOG={err:1}}).then(put)}
 function renderSurvey(){if(!isAdmin)surveyFor=PEOPLE.find(p=>p.mine)||null;
   const P=surveyFor,isNew=!P;
   const val=i=>P?choice(P,i):null,al=i=>P?alsoOf(P,i):[],cv=i=>P?(convOf(P,i)||3):3;
@@ -1080,7 +1100,7 @@ function renderSurvey(){if(!isAdmin)surveyFor=PEOPLE.find(p=>p.mine)||null;
       <div><span class="svlbl">Person</span><select class="selref" id="svwho"><option value="">+ Add a new person</option>${meFirst(PEOPLE.filter(Q=>Q.user)).map(Q=>`<option value="${PEOPLE.indexOf(Q)}"${Q===P?' selected':''}>${esc(Q.name)}${Q.self?" (you)":""}</option>`).join("")}</select>${P&&!P.self?' <button type="button" class="mini" id="svdelete">Delete</button>':''}</div>
       <div><span class="svlbl">Responses</span><button type="button" class="mini" data-sv="paste">Paste a response</button> <label class="mini fbtn">Import file<input type="file" id="svimport" accept=".json,application/json" hidden></label> <button type="button" class="mini" id="svexport">Export all (.json)</button></div>
       <div><span class="svlbl">This file</span><button type="button" class="mini" id="svlink">${fileHandle?(fileOK?"Linked: "+esc(fileHandle.name):"Reconnect "+esc(fileHandle.name)):"Link this file (Chrome/Edge)"}</button> <button type="button" class="mini" id="svdl">Download a copy</button></div>
-      <div><span class="svlbl">Admin</span><button type="button" class="mini" data-sv="pass">${ADMIN_CFG?"Change passphrase":"Set passphrase"}</button>${ADMIN_CFG?' <button type="button" class="mini" id="svlock">Lock this device</button>':''}</div>
+      <div><span class="svlbl">Admin</span><button type="button" class="mini" data-sv="log">Changelog</button> <button type="button" class="mini" data-sv="pass">${ADMIN_CFG?"Change passphrase":"Set passphrase"}</button>${ADMIN_CFG?' <button type="button" class="mini" id="svlock">Lock this device</button>':''}</div>
     </div>`}
   else{
     h+=`<h2>${isNew?"Take the survey":"Your answers — "+esc(P.name)}</h2>
@@ -1137,7 +1157,7 @@ document.getElementById("vWheel").onclick=()=>setView("wheel");document.getEleme
 document.getElementById("vSurvey").onclick=()=>{surveyFor=isAdmin?PEOPLE.find(P=>P.self):(PEOPLE.find(p=>p.mine)||null);svPanel=null;setView("survey")};
 s.addEventListener("click",e=>{
   if(view==="wheel"){const g=e.target.closest(".topic");if(g&&(!wheelEdit||!canEdit(owner))){tip.innerHTML=tipHTML(+g.dataset.i);tip.style.display="block";const r=tip.getBoundingClientRect();tip.style.left=Math.max(8,Math.min(e.clientX-r.width/2,innerWidth-r.width-8))+"px";tip.style.top=Math.max(8,Math.min(e.clientY+16,innerHeight-r.height-8))+"px";return}if(g){const i=+g.dataset.i,n=TOPICS[i].opts.length,c=choice(owner,i);owner.v[i]={c:c==null?0:(c+1)%n};if(owner.also[i])owner.also[i]=owner.also[i].filter(k=>k!==owner.v[i].c);saveUsers(owner);draw()}return}
-  if(view==="survey"){const sv=e.target.closest("[data-sv]");if(sv){svPanel=sv.dataset.sv||null;renderSurvey();if(svPanel)window.scrollTo({top:0,behavior:"smooth"});return}
+  if(view==="survey"){const sv=e.target.closest("[data-sv]");if(sv){svPanel=sv.dataset.sv||null;renderSurvey();if(svPanel==="log")loadLog();if(svPanel)window.scrollTo({top:0,behavior:"smooth"});return}
     if(e.target.id==="svcopy"){const t=document.getElementById("svcode");t.select();try{navigator.clipboard.writeText(t.value)}catch(err){document.execCommand("copy")}e.target.textContent="Copied ✓";return}
     if(e.target.id==="pplogin"){const m=document.getElementById("ppmsg");m.textContent="Checking…";unlockAdmin(document.getElementById("pp0").value).then(ok=>{if(!ok)m.textContent="That passphrase didn't match"});return}
     if(e.target.id==="ppset"&&isAdmin){const a=document.getElementById("pp1").value,b=document.getElementById("pp2").value,m=document.getElementById("ppmsg");
@@ -1146,6 +1166,7 @@ s.addEventListener("click",e=>{
       m.textContent="Saving…";const rc=(fileHandle&&!fileOK)?reconnectFile():Promise.resolve();rc.then(()=>setPassphrase(a)).then(()=>{svPanel=null;renderSurvey();toast(fileOK?"Passphrase saved into "+fileHandle.name+" — now commit & push":"Passphrase saved on this device only — link the file to put it in index.html")});return}
     if(e.target.id==="svlock"&&isAdmin){lockAdmin();return}}
   if(view==="survey"&&!isAdmin&&/^(svdl|svlink|pasteadd|svexport|svdelete)$/.test(e.target.id))return;
+  if(e.target.id==="logmore"&&isAdmin){logAll=true;document.getElementById("logbody").innerHTML=logHTML();return}
   if(e.target.id==="svdl"){downloadApp();return}
   if(e.target.id==="svlink"){fileHandle&&!fileOK?reconnectFile():linkFile();return}
   if(view==="survey"&&e.target.id==="pasteadd"){if(importResponse(document.getElementById("pastetxt").value)){svPanel=null;setView("compare");ctab="cwheel";renderCompare()}return}

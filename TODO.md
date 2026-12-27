@@ -139,3 +139,6 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [ ] Stage 4: historic voices; Stage 5: thinnest profiles; Stage 6: everyone else
 - [ ] Find own-words sources for the weak ones: Keller (Security, Supper), Chandler (Security), Wright (Millennium, Daniel 9), Sproul (Gifts), Piper (Revelation)
 - [ ] Luke to decide: add a "Gap / other" option to Creation? (would place Missler and Fruchtenbaum)
+
+## Admin
+- [x] Changelog panel in the admin tools, read from CHANGELOG.md (27 Dec 2026)
