@@ -61,9 +61,16 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-26 | `7f175dc` | Add Arnold Fruchtenbaum | Person added: Arnold Fruchtenbaum (b. 1943, founder of Ariel Ministries): 17 of 18 topics placed, mostly from his own books, studies and Ariel's doctrinal statement (Spiritual gifts *(inf.)*; Creation left open, as no option fits). Added to Messianic Jewish (partial) and Dallas Theological Seminary (background). Link to Ariel's free studies. Data files ?v=20261226c. No answers or queue changed |
 | 2026-12-26 | `692d862` | Add Wm's survey answers | Survey user added: Wm (church given as "Christian"), 15 of 18 topics answered (Election, Baptism and Eternal security left blank), from a survey code. Saved in `dw-saved` in index.html. No other answers, queue entries or data files changed |
 | 2026-12-27 | `dff99d4` | Add Chuck Missler | Person added: Chuck Missler (1934–2018, founder of Koinonia House): 13 of 18 topics placed, mostly from his own articles, notes and talks (After death and Baptism *(inf.)*). New creation, Election, Missions, Creation and Lord's Supper left open. Added to Calvary Chapel (partial). Data files ?v=20261227a. No answers or queue changed |
-| 2026-12-27 | (next) | Survey: privacy notice and consent | No people, topics or answers changed. survey.html and the app's "Send my answers" panel now say answers may be made public and need a consent tick; the app warns Luke about responses without one |
+| 2026-12-27 | `d3d8194` | Survey: privacy notice and consent | No people, topics or answers changed. survey.html and the app's "Send my answers" panel now say answers may be made public and need a consent tick; the app warns Luke about responses without one |
+| 2026-12-27 | (next) | Explain blank topics and source the unsourced placements | No one's option changed. Every blank for a researched person now says No single view (18), Not applicable (6) or Not found yet (429). Sources and quotes added to the 33 placements that had none: Chuck Smith, John MacArthur, John Walvoord, John Piper, Jack Hayford, N.T. Wright, R.C. Sproul, Tim Keller, Sam Storms, Matt Chandler. Data files ?v=20261227b. No answers or queue changed |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-27: Explain blank topics and source the unsourced placements
+- **Blanks**: shown in the heat map (words, legend and hover), the grid count (hover) and a new "Topics with no option" list in Full view bios. Findings already in RESEARCH_LOG.md now show as notes, e.g. Lewis on Atonement, Bruce and Gregg on Final judgment, Augustine on Revelation, Creation and Supper, Guzik on Election and Security.
+- **Not applicable**: Rapture timing for Augustine, Calvin, Irenaeus, Origen, Jerome and Aquinas.
+- **Sourced from their own words or ministry**: Smith (5), MacArthur (11), Walvoord (7), Hayford (After death), Storms (Security).
+- **Now marked inferred**: Piper Futurist; Wright Amillennial and 70th week Fulfilled; Sproul One people and Cessationist; Keller Infant baptism, Perseverance and Spiritual presence; Chandler Perseverance.
 
 ### 2026-12-27: Survey privacy notice and consent
 - `survey.html`: notice at the top saying answers may be made public, what is shown, that a nickname is fine, how to have them removed and how to stay private. A consent tick is needed before the answer code appears; it isn't remembered in the saved draft.

@@ -91,7 +91,8 @@ button.on,button.primary{background:var(--tealbg);color:#fff}
 .hm{border-collapse:separate;border-spacing:3px;font-size:12.5px;width:100%}
 .hm th{font-weight:600;text-align:left;padding:4px 6px;white-space:nowrap}
 .hm td{border-radius:4px;padding:8px 6px;text-align:center;font-weight:600;min-width:90px}
-.hm td.n{color:var(--grey);background:var(--soft);font-weight:400}
+.hm td.n{color:var(--grey);background:var(--soft);font-weight:400}.hm td.n-held,.hm td.n-na{color:var(--muted);font-size:10.5px}
+.blanks summary{cursor:pointer;padding:0;list-style:none}.blanks summary::-webkit-details-marker{display:none}.blanks summary::before{content:"▸ ";color:var(--teal)}.blanks[open] summary::before{content:"▾ "}
 .key{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:10px 0 0}
 .key span{display:inline-flex;align-items:center;gap:5px}
 .key i{width:14px;height:14px;border-radius:3px;display:inline-block}
@@ -349,15 +350,15 @@ button.addbtn{margin-left:auto;border-radius:10px;padding:8px 12px}
 <div class="hint" id="hint">Hover or tap a topic for details · thicker teal spokes = stronger conviction.</div>
 <div id="s"></div>
 <div id="tip"></div>
-<script src="data/topics.js?v=20261227a"></script>
-<script src="data/people.js?v=20261227a"></script>
-<script src="data/research.js?v=20261227a"></script>
-<script src="data/reading.js?v=20261227a"></script>
-<script src="data/churches.js?v=20261227a"></script>
-<script src="data/scholars.js?v=20261227a"></script>
+<script src="data/topics.js?v=20261227b"></script>
+<script src="data/people.js?v=20261227b"></script>
+<script src="data/research.js?v=20261227b"></script>
+<script src="data/reading.js?v=20261227b"></script>
+<script src="data/churches.js?v=20261227b"></script>
+<script src="data/scholars.js?v=20261227b"></script>
 <script>
 // Data (topics, people, research, reading list, churches) lives in data/*.js, loaded just above.
-if(typeof TOPICS==="undefined"||typeof PEOPLE==="undefined"||typeof RESEARCH==="undefined"||typeof READ==="undefined"||typeof CHURCHES==="undefined"){document.body.insertAdjacentHTML("afterbegin",'<p style="padding:16px;font:16px system-ui">The Decision Wheel data files (data/*.js) did not load. Keep the data folder next to index.html, then reload.</p>');throw new Error("Decision Wheel: data files missing")}
+if(typeof TOPICS==="undefined"||typeof PEOPLE==="undefined"||typeof BLANKS==="undefined"||typeof READ==="undefined"||typeof CHURCHES==="undefined"){document.body.insertAdjacentHTML("afterbegin",'<p style="padding:16px;font:16px system-ui">The Decision Wheel data files (data/*.js) did not load. Keep the data folder next to index.html, then reload.</p>');throw new Error("Decision Wheel: data files missing")}
 const SRC="<!doctype html>\n"+document.documentElement.outerHTML;
 
 // ================= setup =================
@@ -377,7 +378,7 @@ function wrap(s,max){const w=s.split(" "),out=[];let l="";for(const x of w){if((
     while(P.v.length<NT)P.v.push({c:null});
     P.also=P.also||{};P.conv=P.conv||{};});
 })();
-// Research layers from data/research.js, applied in order (later layers override earlier ones; RESEARCH then ACAD are last)
+// Research layers from data/research.js, applied in order (later layers override earlier ones; RESEARCH, ACAD then SOURCED are last)
 (function applyAtone(){Object.entries(ATONE).forEach(([n,[c,note]])=>{const P=PEOPLE.find(p=>p.name===n);if(!P)return;P.v[17]={c,n:note};
   if(n==="N.T. Wright")P.also[17]=[0];VER[n]=VER[n]||{};VER[n][17]=(ATONE_SRC[n]||[]).length||1;
   LINKS[n]=LINKS[n]||[];(ATONE_SRC[n]||[]).forEach(x=>{if(!LINKS[n].some(y=>y[1]===x[1]))LINKS[n].push(x)})});
@@ -388,9 +389,9 @@ Object.entries(ATHAS_SRC).forEach(([n,l])=>{LINKS[n]=(LINKS[n]||[]).concat(l);VE
 Object.entries(GREGG_SRC).forEach(([n,l])=>{LINKS[n]=(LINKS[n]||[]).concat(l);VER[n]=Object.assign(VER[n]||{},GREGG_VER[n]||{})});
 (function applyR3(){Object.entries(R3).forEach(([n,tops])=>{const P=PEOPLE.find(p=>p.name===n);if(!P)return;VER[n]=VER[n]||{};LINKS[n]=LINKS[n]||[];
   Object.entries(tops).forEach(([k,[c,note,src]])=>{P.v[+k]={c,n:note};VER[n][+k]=src.length;src.forEach(x=>{if(!LINKS[n].some(y=>y[1]===x[1]))LINKS[n].push(x)})})})})();
-(function applyResearch(){[RESEARCH,ACAD].flatMap(o=>Object.entries(o)).forEach(([name,tops])=>{const P=PEOPLE.find(p=>p.name===name);if(!P)return;
+(function applyResearch(){[RESEARCH,ACAD,SOURCED].flatMap(o=>Object.entries(o)).forEach(([name,tops])=>{const P=PEOPLE.find(p=>p.name===name);if(!P)return;
   VER[name]=VER[name]||{};LINKS[name]=LINKS[name]||[];const seen=new Set(LINKS[name].map(x=>x[1]));
-  Object.entries(tops).forEach(([k,x])=>{const i=+k;P.v[i]={c:x.c,n:x.n};VER[name][i]=x.s.length;
+  Object.entries(tops).forEach(([k,x])=>{const i=+k;P.v[i]={c:x.c,n:x.n};VER[name][i]=x.k||x.s.length;
     x.s.forEach(([t,u])=>{if(u&&!seen.has(u)){seen.add(u);LINKS[name].push([t,u])}})})})})();
 // ---- saved users: browser storage + answers built into the file + optional linked save file ----
 const STORE="decisionwheel_users_v1",TOMB="decisionwheel_deleted_v1";
@@ -537,6 +538,9 @@ const choice=(P,i)=>P.v[i]?P.v[i].c:null;
 // an "inferred" placement = worked out from their church or wider teaching, not stated by the person themselves
 const inf=(P,i)=>!P.user&&!!P.v[i]&&P.v[i].c!=null&&/^\(inferred\)/i.test(P.v[i].n||"");
 const note=(P,i)=>P.user?"":((P.v[i]&&P.v[i].n)||"");
+// why a topic is blank (BLANKS in data/research.js); a blank not listed there is "Not found yet". Survey users' blanks are simply not answered
+const BLK={held:"No single view",na:"Not applicable",nf:"Not found yet",un:"Not answered"},BLK_SHORT={held:"No single view",na:"N/A",nf:"—",un:"—"};
+const blk=(P,i)=>{if(choice(P,i)!=null)return null;if(P.user||P.self)return {k:"un",n:""};const b=(BLANKS[P.name]||{})[i];return {k:b?b[0]:"nf",n:(b&&b[1])||note(P,i)}};
 const alsoOf=(P,i)=>((P.also||{})[i]||[]).filter(k=>k!==choice(P,i));
 const convOf=(P,i)=>P.user?(P.conv||{})[i]:undefined;
 const ver=(P,i)=>P.user?null:((VER[P.name]||{})[i]||0);
@@ -712,13 +716,13 @@ function tabTend(vis){
     y+=h+10});
   return `<p class="sub">Each row is a spectrum between two tendencies. The target person's lean is shaded and shown as a percentage. Survey users' dots are sized by conviction. Hover a dot for details.</p><svg viewBox="0 0 ${W} ${y+6}" style="width:100%;max-width:1040px" font-family="Helvetica,Arial,sans-serif">${svg}</svg>`+famKey(vis)}
 function famKey(vis){const fs=[...new Set(vis.map(fam))];return `<div class="key">${fs.map(F=>`<span><i style="background:${F.col};border-radius:50%"></i>${F.n}</span>`).join("")}<span><i style="background:#fff;border:3px solid ${INK};border-radius:50%;box-sizing:border-box"></i>Target (ringed)</span></div>`}
-function heatLegend(){return `<div class="key"><span><i style="background:${TEAL}"></i>Same view as ${esc(target.name)}</span><span><i style="background:#FBE3D7"></i>Different view</span><span><i style="background:#F4F5F7;border:1px solid #D9DEE3"></i>— No clear position</span><span>•• 2+ sources · • 1 source · unmarked = well known but not yet source-checked</span></div>`}
+function heatLegend(){return `<div class="key"><span><i style="background:${TEAL}"></i>Same view as ${esc(target.name)}</span><span><i style="background:#FBE3D7"></i>Different view</span><span><i style="background:#F4F5F7;border:1px solid #D9DEE3"></i>— Not found yet (or not answered)</span><span><b style="font-weight:600">No single view</b> = has a view that doesn't fit one option, or left it open</span><span><b style="font-weight:600">N/A</b> = the question didn't exist yet</span><span>•• 2+ sources · • 1 source · unmarked = well known but not yet source-checked</span></div>`}
 function tabHeat(vis){const R=target;
   const rows=[R,...vis.filter(P=>P!==R).map(P=>({P,s:sim(R,P)})).sort((a,b)=>b.s.f-a.s.f||b.s.n-a.s.n).map(x=>x.P)];
   let t=`<p class="sub">Rows sorted by closest match to ${esc(R.name)}. Hover a cell for notes and source counts.</p><div style="overflow-x:auto"><table class="hm hmt"><tr><th></th>${TSHORT.map(x=>`<th class="ch">${x}</th>`).join("")}<th class="ch">Match</th></tr>`;
   rows.forEach(P=>{t+=`<tr><th><span style="display:inline-flex;align-items:center;gap:6px">${dotH(P)}${esc(P.name)}</span></th>`;
     TOPICS.forEach((T,i)=>{const c=choice(P,i),rc=choice(R,i);
-      if(c==null){t+=`<td class="n" title="${esc(P.name+": "+(note(P,i)||"no clear position"))}">—</td>`;return}
+      if(c==null){const b=blk(P,i);t+=`<td class="n n-${b.k}" title="${esc(P.name+": "+BLK[b.k]+(b.n?" — "+b.n:""))}">${BLK_SHORT[b.k]}</td>`;return}
       const same=rc!=null&&c===rc,isRef=P===R,bg=isRef?"#E4E7EB":rc==null?"#F4F5F7":same?TEAL:"#FBE3D7",fg=same&&!isRef?"#fff":INK,vk=ver(P,i);
       t+=`<td class="${inf(P,i)?"inf":""}" style="background:${bg};color:${fg}" title="${esc(P.name+": "+T.opts[c].n+(note(P,i)?" — "+note(P,i):"")+(vk==null?"":"\nSources found: "+vk))}">${esc(ab(T.opts[c].s))}${verMark(vk)}</td>`});
     const sm=sim(R,P);t+=`<td style="background:#fff;color:${INK}">${P===R?"—":sm.n?Math.round(100*sm.f)+"%":"–"}${P===R?"":`<br><span style="font-weight:400;color:${GREY};font-size:10.5px">${sm.v}/${sm.n}</span>`}</td></tr>`});
@@ -733,7 +737,7 @@ function tabGrid(vis){const nv=vis.length;
       const tt=`${T.opts[k].n}: ${T.opts[k].d}\n`+(who.length?who.map(P=>P.name+(note(P,i)?" — "+note(P,i):"")).join("\n"):"No one");
       h+=`<div class="cell" data-i="${i}" data-k="${k}" style="background:${bg}" title="${esc(tt)}"><div class="on">${esc(T.opts[k].s)}</div><div class="ds">${who.map(P=>dotH(P)).join("")}</div></div>`}
     const un=vis.filter(P=>choice(P,i)==null),mx=Math.max(...counts);
-    h+=`<div class="agree">${ans.length<2?"–":mx===ans.length?"<b>✓ All agree</b>":mx>1?`${mx} of ${ans.length} agree`:"No overlap"}${un.length?`<br><span style="color:${GREY}">${un.length} no clear fit</span>`:""}</div>`});
+    h+=`<div class="agree">${ans.length<2?"–":mx===ans.length?"<b>✓ All agree</b>":mx>1?`${mx} of ${ans.length} agree`:"No overlap"}${un.length?`<br><span style="color:${GREY}"><span title="${esc(un.map(P=>P.name+": "+BLK[blk(P,i).k]).join("\n"))}">${un.length} with no option</span></span>`:""}</div>`});
   return h+`</div>`}
 function tabScatter(vis){const W2=720,H2=560,m=74,pw=W2-2*m,ph=H2-2*m,X=v=>m+v*pw,Y=v=>m+(1-v)*ph;
   const mean=(P,ix)=>{const s=ix.map(j=>axisScore(P,AXES[j])).filter(x=>x!=null);return s.length?s.reduce((a,b)=>a+b,0)/s.length:null};
@@ -867,7 +871,7 @@ function tabCmpWheel(vis){
   o+=`</svg>`;
   const ctrl=`<div class="tbar">${(()=>{const opts=(sel,ex)=>personOpts(sel,ex);
   return `<label><span style="color:${TEAL};font-weight:700">●</span> <select class="selref" id="selcwA">${opts(T0,O)}</select></label><button class="mini" id="cwswap" title="Swap">⇄</button><label><span style="color:#eb6834;font-weight:700">○</span> <select class="selref" id="selcw">${opts(O,T0)}</select></label>`})()}</div>`;
-  const key=pair?`<div class="key"><span><i style="background:${TEAL};border-radius:50%"></i>${esc(T0.name)}'s choice</span><span><i style="background:#fff;border:3px solid ${OC};border-radius:50%;box-sizing:border-box"></i>${esc(O.name)}'s choice</span><span><span style="color:${TEAL};font-weight:700">✓</span> same view (teal spoke)</span><span><span style="color:${OC};font-weight:700">≠</span> different view</span><span>no mark = no clear position</span></div>`
+  const key=pair?`<div class="key"><span><i style="background:${TEAL};border-radius:50%"></i>${esc(T0.name)}'s choice</span><span><i style="background:#fff;border:3px solid ${OC};border-radius:50%;box-sizing:border-box"></i>${esc(O.name)}'s choice</span><span><span style="color:${TEAL};font-weight:700">✓</span> same view (teal spoke)</span><span><span style="color:${OC};font-weight:700">≠</span> different view</span><span>no mark = no option recorded for one or both</span></div>`
     :`<div class="key"><span><i style="background:${TEAL};border-radius:50%"></i>Bigger, darker dot = more people chose it (number inside)</span><span><i style="background:#fff;border:3px solid ${INK};border-radius:50%;box-sizing:border-box"></i>${esc(T0.name)}'s choice</span></div>`;
   return `<p class="sub">The Stage 1 wheel, with every option always in the same place. ${pair?`Compare two people topic by topic.`:`See how everyone currently shown spreads across the options.`}</p>`+ctrl+o+key}
 const BIBLE_KEY="decisionwheel_bible";
@@ -1016,7 +1020,8 @@ function tabBios(vis){const vs=vSwitch("bio",bioSimple);
     const held=TOPICS.map((T,i)=>{const c=choice(P,i);return c==null?null:`<span class="tag pp${inf(P,i)?" inf":""}" data-pp="view" data-v="${i},${c}">${esc(TSHORT[i])}: ${esc(T.opts[c].s)}</span>`}).filter(Boolean);
     const sub=`${esc(B.life||(P.user?"Survey user":""))} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")} · ${esc(F.n)}${P.church?" · "+esc(P.church):""}`;
     const list=(arr)=>(Array.isArray(arr)?arr:[[String(arr),""]]).map(([t,u])=>`<div>• ${esc(t)}${u?` <a href="${esc(u)}" target="_blank" rel="noopener" class="blink us">source</a>`:""}</div>`).join("");
-    const chs=churchesOf(P);
+    const chs=churchesOf(P),bl=P.user||P.self?[]:TOPICS.map((T,i)=>({i,b:blk(P,i)})).filter(x=>x.b),noted=bl.filter(x=>x.b.n),plain=bl.filter(x=>!x.b.n);
+    const blanksHtml=bl.length?`<details class="ro blanks"><summary><b>Topics with no option (${bl.length})</b></summary>${noted.map(({i,b})=>`<div><b>${esc(TSHORT[i])}</b> · <i>${BLK[b.k]}</i>: ${esc(b.n)}</div>`).join("")}${["held","na","nf"].map(k=>{const l=plain.filter(x=>x.b.k===k);return l.length?`<div><i>${BLK[k]}</i>: ${l.map(x=>esc(TSHORT[x.i])).join(", ")}</div>`:""}).join("")}</details>`:"";
     const body=`${B.known?`<div class="ro"><b>Known for</b><div>${esc(B.known)}</div></div>`:""}
       ${chs.length?`<div class="ro"><b>Churches &amp; groups</b><div>${chs.map(x=>`<button class="tag chlink" data-goto="church:${x.ci}" title="${esc(x.note||"")}">${esc(CHURCHES[x.ci].n)}${x.br?" › "+esc(x.br):""} <span class="rtag cs${x.s}">${CH_STATUS[x.s]}</span></button>`).join("")}</div></div>`:""}
       ${B.spec?`<div class="ro bspec"><b>Speciality</b><div>${esc(B.spec)}</div></div>`:""}
@@ -1024,6 +1029,7 @@ function tabBios(vis){const vs=vSwitch("bio",bioSimple);
       ${(B.contro&&B.contro.length)?`<div class="ro bcon"><b>Controversies</b>${list(B.contro)}</div>`:""}
       <div class="ro"><b>Describing terms</b><div>${L.t.map(x=>`<span class="tag pp" data-pp="term" data-v="${esc(x)}">${esc(x)}</span>`).join("")||'<span style="color:#9AA3AD">not enough data yet</span>'}</div></div>
       <div class="ro"><b>Beliefs (${held.length} of ${NT} topics)</b>${TOPICS.some((_,i)=>inf(P,i))?' <span class="infkey">italic = inferred</span>':""}<span class="tmut" style="font-size:11.5px;margin-left:6px">${touch?"tap a belief, then \"topic page →\"":"click a belief to open its topic"}</span><div>${held.join("")||'<span style="color:#9AA3AD">none recorded yet</span>'}</div></div>
+      ${blanksHtml}
       <div class="ro bbtns">${BOOKS[P.name]?`<button class="lnk" data-goto="read:${k}">Reading list →</button>`:""} <button class="lnk" data-goto="heat:${k}">Compare on wheel →</button></div>`;
     const badges=`${P.modern?'<span class="new">modern</span>':''}${P.user?'<span class="new usr">user</span>':''}${P.added?'<span class="new torsch">to research</span>':''}${P.scholar?'<span class="new sch">scholar</span>':''}`;
     desk+=`<div class="rcard" id="bio-${k}"><div class="rt" style="display:flex;align-items:center;gap:8px">${dotH(P)}${esc(P.name)}${badges}</div><div class="rov">${sub}</div>${body}</div>`;
@@ -1039,7 +1045,7 @@ function renderCompare(){const vis=visible();
     const el=els.find(vis);if(el&&el.closest("details"))el.closest("details").open=true;
     if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1600)}},30)}
   if(pendingScroll){const id=pendingScroll;pendingScroll=null;setTimeout(()=>{let el=document.getElementById(id);if(el&&!el.offsetParent&&/^(bio|top|rt|rp|ch|sch)-/.test(id)){el=document.getElementById(id.replace("-","m-"));if(el)el.open=true}if(el){el.scrollIntoView({behavior:"smooth",block:"start"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1600)}},30)}
-  h+=`<div class="src">Theologian views are summarised from their own writings and statements where available — see the Labels tab for source links, and hover cells for notes. "—" means a different view or no clear public position. Source dots show how many independent sources were found for a placement.</div></div>`;
+  h+=`<div class="src">Theologian views are summarised from their own writings and statements where available — see the Labels tab for source links, and hover cells for notes. "—" means no view found yet; "No single view" means they don't fit one option or left it open; "N/A" means the question didn't exist in their time. Source dots show how many independent sources were found for a placement.</div></div>`;
   s.innerHTML=h}
 // ================= survey =================
 let surveyFor=null,svPanel=null; // svPanel: "paste" | "pass" | "login" | "send"

@@ -131,3 +131,11 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Bios tab, linked both ways with the reading list
 - [x] Email survey (beliefs_survey.html) + "Paste a response" import
 - [x] Answers built into the file; "Link this file" auto-saves into decision_wheel.html (desktop Chrome/Edge)
+
+## Filling the blanks (plan agreed 27 Dec 2026)
+- [x] Stage 1: label every blank (No single view / Not applicable / Not found yet)
+- [x] Stage 2: sources for the 33 placements with none
+- [ ] Stage 3: authors with free writing (Walvoord, Guzik, Storms, DeYoung, Grudem, Sproul, Piper, MacArthur, Laurie). Ready leads: Chuck Smith and Walvoord on New creation (Re-creation)
+- [ ] Stage 4: historic voices; Stage 5: thinnest profiles; Stage 6: everyone else
+- [ ] Find own-words sources for the weak ones: Keller (Security, Supper), Chandler (Security), Wright (Millennium, Daniel 9), Sproul (Gifts), Piper (Revelation)
+- [ ] Luke to decide: add a "Gap / other" option to Creation? (would place Missler and Fruchtenbaum)

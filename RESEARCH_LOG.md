@@ -477,3 +477,19 @@ Born 1943, Jewish believer in Jesus, founder of Ariel Ministries. Christian, eva
 - Judgement calls: Security OSAS, though he called his view an alternative between Calvinist and Arminian; he says salvation can't be forfeited, only reward. After death Conscious *(inferred)*. Baptism Believer's *(inferred)* from thin evidence. Continuationist in his own words, with cautions on healing and prophecy.
 - Not placed: Election (sovereign election and human free choice held as a paradox; in the house church talk he recommended Dave Hunt's anti-Calvinist What Love Is This?). Creation (literal days, leaned to a gap of "perhaps eons", also presented young-earth arguments in his Genesis talks). New creation, Missions and Lord's Supper: nothing clear found.
 - Not opened: resources.khouse.org, store.khouse.org, his books. Archive.org's copies of Learn the Bible in 24 Hours, Prophecy 20/20 and The Kingdom, Power, & Glory are lending-only.
+
+## Sources for placements that had none (stage 2, 27 Dec 2026)
+No option changed. A person's own books, church and ministry count as one source.
+- **MacArthur (11):** Grace Community Church doctrinal statement, https://gracechurch.org/about/doctrinal-statement (his church's statement, not signed by him); his 2007 sermons https://www.gty.org/library/sermons-library/90-334 and /90-335 .
+- **Walvoord (7):** The Future Work of Christ, Bibliotheca Sacra 1966, https://walvoord.com/book/export/html/338 ; his chapters at https://www.sermonindex.net/speakers/john-f-walvoord/ (Revelation 1, the man of sin, Premillennialism and the Church).
+- **Chuck Smith (5):** https://calvarychapelmagazine.org/articles/calvary-chapel-distinctives-part-5 ; talks at https://www.sermonindex.net/speakers/chuck-smith/ (Revelation 4–6, Romans 11–12, Daniel 9, 1 Thessalonians 4–5, Luke 16–17). Machine-made transcripts, so wording may contain errors.
+- **Hayford (After death):** The Sin of Suicide, https://www.jackhayford.org/wp-content/uploads/assets/files/TheSinOfSuicidebyJackHayford.pdf
+- **Storms (Security):** https://www.samstorms.org/enjoying-god-blog/post/fred-zaspel-from-books-at-a-glance-interviews-sam-storms-regarding-his-book-kept-for-jesus and https://www.samstorms.org/all-articles/post/four-views-on-eternal-security
+- **Piper (Revelation, inferred):** https://www.desiringgod.org/interviews/who-is-the-man-of-lawlessness , https://www.desiringgod.org/interviews/did-christ-already-return (rejects full preterism; gives no label of his own).
+- **Sproul:** Israel inferred, https://learn.ligonier.org/sermons/israels-rejection-not-final-part-2 (expects a future turning of ethnic Israel). Gifts inferred, https://learn.ligonier.org/articles/zeal-without-knowledge . Ligonier devotionals say tongues have ceased, but aren't his words.
+- **Wright (both inferred):** "Apocalypse Now?" (1999), https://ntwrightpage.com/?p=363 . Caution: search summaries say it equates the millennium with Jesus' present reign; the text only says "if". Jerusalem in the New Testament, https://ntwrightpage.com/wp-content/uploads/2016/05/Wright_Jerusalem_New_Testament.pdf , speaks of Daniel 7, not Daniel 9.
+- **Not found after two searches:** Keller on perseverance; Chandler on perseverance (Wikipedia: "Chandler's soteriology is Calvinistic"). Keller on the Supper: gospelinlife.com article couldn't be opened. All three kept as inferred.
+- Leads for stage 3: Chuck Smith on Revelation 21–22 (https://www.sermonindex.net/speakers/chuck-smith/commentary-on-revelation-21-22/) and Walvoord 1966, both pointing to Re-creation.
+
+## Why topics are blank (stage 1, 27 Dec 2026)
+Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.
