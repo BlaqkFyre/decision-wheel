@@ -65,9 +65,19 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-27 | `794b0b4` | Explain blank topics and source the unsourced placements | No one's option changed. Every blank for a researched person now says No single view (18), Not applicable (6) or Not found yet (429). Sources and quotes added to the 33 placements that had none: Chuck Smith, John MacArthur, John Walvoord, John Piper, Jack Hayford, N.T. Wright, R.C. Sproul, Tim Keller, Sam Storms, Matt Chandler. Data files ?v=20261227b. No answers or queue changed |
 | 2026-12-27 | `9fea895` | Admin changelog in the app | Survey → Admin → Changelog lists every update, newest first, with details. Only shown in admin mode. It reads this file, so there is one copy to keep. No people, topics or answers changed |
 | 2026-12-27 | `bd7cd28` | Fill blanks for authors with free writing | Stage 3 of the blanks plan: 30 new placements for 8 people, each with a quote and link (6 inferred): Storms (9), DeYoung (8), Guzik (5), Chuck Smith (3), Walvoord (2), MacArthur, Sproul and Grudem (1 each). 15 of their topics stay blank, each with a reason. Data files ?v=20261227c. No earlier placement changed |
-| 2026-12-28 | (next) | Add Charles Stanley and Chuck Swindoll | People added: Charles Stanley (1932–2023, First Baptist Atlanta, In Touch): 14 of 18 topics placed, 4 inferred. Chuck Swindoll (b. 1934, Insight for Living, Stonebriar): 15 of 18 placed, 4 inferred. Added to the Southern Baptist, Dallas Seminary and non-denominational church lists. Data files ?v=20261228a. No one else, no answers and no queue changed |
+| 2026-12-28 | `bf01a3c` | Add Charles Stanley and Chuck Swindoll | People added: Charles Stanley (1932–2023, First Baptist Atlanta, In Touch): 14 of 18 topics placed, 4 inferred. Chuck Swindoll (b. 1934, Insight for Living, Stonebriar): 15 of 18 placed, 4 inferred. Added to the Southern Baptist, Dallas Seminary and non-denominational church lists. Data files ?v=20261228a. No one else, no answers and no queue changed |
+| 2026-12-28 | (next) | Fill blanks for the historic voices | Stage 4 of the blanks plan: 35 new placements for 7 people, each with a quote and link (8 inferred): Origen (7), Irenaeus (6), Aquinas (6), Calvin (5), Jerome (5), Augustine (3), Darby (3). Their other topics stay blank, 13 of them with a new reason. Data files ?v=20261228b. No earlier placement changed |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-28: Fill blanks for the historic voices
+- **Origen**: Millennium Amil *(inferred)*, Israel One people *(inferred)*, Antichrist Future individual, After death Conscious, New creation Renewal, Gifts Continuationist, Security Conditional *(inferred)*. No single view: 70th week, Creation, Supper.
+- **Irenaeus**: Israel One people, After death Conscious, Election Arminian *(inferred)*, Gifts Continuationist, Security Conditional, Creation Young earth *(inferred)*.
+- **Aquinas**: Millennium Amil, Antichrist Future individual, After death Conscious, Gifts Continuationist *(inferred)*, Missions Exclusivist, Security Conditional. No single view: Creation.
+- **Calvin**: 70th week Fulfilled, New creation Renewal, Missions Exclusivist, Creation Young earth, Women Complementarian. Only Rapture is left, and it's Not applicable.
+- **Jerome**: After death Conscious, Election Arminian *(inferred)*, Security Conditional, Women Complementarian, Supper Real presence. No single view: 70th week.
+- **Augustine**: Israel One people, 70th week Fulfilled *(inferred)*, Missions Exclusivist. No single view: Gifts.
+- **Darby**: After death Conscious, Security Perseverance (closest option), Women Complementarian. No single view: New creation, Creation.
 
 ### 2026-12-28: Add Charles Stanley and Chuck Swindoll
 - **Stanley**: Premil, Pre-trib, Futurist *(inferred)*, Israel Distinct *(inferred)*, 70th week Still future *(inferred)*, Antichrist Future individual, Final judgment Eternal, After death Conscious, New creation Renewal *(inferred)*, Baptism Believer's, Security OSAS, Women Soft complementarian, Supper Memorial, Atonement Penal substitution.

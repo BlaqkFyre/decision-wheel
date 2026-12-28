@@ -520,5 +520,16 @@ No option changed. A person's own books, church and ministry count as one source
 - **Not found:** Grudem and Piper on Daniel 9 (two searches each; Piper's sermon on Daniel 9 is about prayer). Walvoord on Missions and Women (one web search covering both, plus reading his What We Believe). Laurie on women in church office (two searches; only marriage roles). DeYoung on Daniel 9: audio only, https://christcovenant.org/sermons/seventy-sevens-and-the-coming-anointed-one/ . DeYoung on gifts: https://www.thegospelcoalition.org/blogs/kevin-deyoung/the-puritans-strange-fire-cessationism-and-the-westminster-confession/ describes the Confession, not his own view.
 - **Sproul on Millennium:** searched again, still no settled view; he joked that his view changed like Florida weather (Renewing Your Mind, search summary only).
 
+## Historic voices (stage 4, 28 Dec 2026)
+35 placements, all from the person's own writings in English translation, so each counts as one source. Links go to the exact section and are in SOURCED in data/research.js. Every quotation was checked against its linked page.
+- **CCEL** (https://ccel.org): Irenaeus (anf01), Origen (anf04), Augustine (npnf102, npnf105, npnf107, npnf108), Jerome (npnf206), Calvin's Institutes and commentaries, Aquinas's Summa.
+- **STEM Publishing** (https://www.stempublishing.com/authors/darby/): Darby's Collected Writings and Synopsis.
+- **Jerome on Daniel**: https://www.tertullian.org/fathers/jerome_daniel_02_text.htm
+- Tried: www.newadvent.org stopped answering after several requests, so the same Summa translation at CCEL is used. Augustine's letters 197-199 to Hesychius (on Daniel's weeks) aren't in the CCEL volumes read. Aquinas's De Veritate 14.11 (on those who never hear) wasn't read.
+- Labels such as Calvinist, Arminian and Conditional are later than most of these writers. They mark the closest option, not a party they belonged to.
+- Judgement calls: Darby's Security is Perseverance, not OSAS, because he speaks of being "kept". Origen's Gifts is Continuationist although he says the signs have "diminished". Aquinas's Gifts rests on prophecy; he quotes Augustine that no one now speaks in all tongues. Irenaeus's Security repeats an earlier elder's warning. Jerome's words on women are aimed at Pelagius. Aquinas's Supplement was compiled from his earlier work after he died.
+- Darby's Creation: he allows time before the six days and accepts fossils thousands of years old ( https://www.stempublishing.com/authors/darby/EXPOSIT/19002E.html ), so none of the three options fits.
+- Not found, after one pass through the texts above, so worth a second search: Irenaeus (Missions, Women), Origen (Missions, Women), Augustine (Women), Jerome (Revelation, Israel, New creation, Gifts, Missions, Creation, Atonement), Aquinas (Revelation, Israel, 70th week), Darby (Missions).
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.
