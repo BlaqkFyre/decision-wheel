@@ -147,7 +147,7 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Colour themes based on the Lexie and Unmuddle apps
 - [x] New layout, step 2: a wheel that can be read on a phone
 - [x] New logo and tab icon
-- [ ] Swindoll on the Rapture: find his own words (only ministry summaries so far)
+- [x] Source links beside the 16 Millennium placements; Swindoll's own words on the Rapture (28 Dec 2026)
 - [x] Source links beside the other 12 Rapture placements (28 Dec 2026)
 - [x] Better sources for the Rapture: Keller, Wright, Sproul, Packer (28 Dec 2026)
 - [x] New layout: a page for each person and topic, with its own address and sources per view

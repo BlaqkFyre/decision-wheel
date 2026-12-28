@@ -587,5 +587,14 @@ Bock, Chuck Smith, Storms, Jeremiah, Gregg, Bar, Guzik, Fruchtenbaum, Stanley, S
 - **Gill**: stays inferred, because the question came after his time.
 - Not opened: sermons.love (blocked by the site), so Jeremiah now cites his own blog.
 
+## Source links for the Millennium (28 Dec 2026)
+Chuck Smith, Bock, Piper, Storms, Jeremiah, DeYoung, Gregg, Guzik, Fruchtenbaum, Stanley, Swindoll, Missler, Augustine, Calvin, Gill and Irenaeus. No placement changed. Links are in SOURCED in data/research.js, topic 0.
+- **Read as short passages** through the Internet Archive's search-inside tool: Bock (Luke, two commentaries), Chuck Smith (The Final Act), Missler (Learn the Bible in 24 Hours), Swindoll (God's Masterwork; Steadfast Christianity). Wider context wasn't seen.
+- **Swindoll**: both books are study guides published under his name from his sermons, so staff may have shaped the wording.
+- **Piper**: quotes come from the Christian Post's report of Ask Pastor John (Dec 2017); desiringgod.org refused the fetch today. A search summary quotes "I am a historic, premillennial, post-tribulational, evangelical Christian" from https://www.desiringgod.org/articles/ice-cold-at-the-end-of-the-age-and-white-hot ; not opened, so not used. The old remark that he finds amillennialism next most plausible was dropped, because its source wasn't reopened.
+- **Chuck Smith**: the old remark "rejects amillennialism" was dropped, because no quote was found for it.
+- **DeYoung**: read on clearlyreformed.org, because christcovenant.org refused the fetch today.
+- **Calvin**: his objection is to limiting Christ's reign to a thousand years. The label amillennial is modern.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.
