@@ -146,6 +146,7 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] New layout, step 1: navigation, menu and Settings (off by default)
 - [x] Colour themes based on the Lexie and Unmuddle apps
 - [x] New layout, step 2: a wheel that can be read on a phone
+- [x] Graph of how common each view is (Topics, Graph)
 - [x] Sorting on Topics and People, with a count ring
 - [x] New layout, step 3: simpler Compare
 - [ ] New layout: decide when to make it the default

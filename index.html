@@ -414,6 +414,11 @@ html:is([data-mode=bookworm],[data-mode=paper],[data-mode=scroll],[data-mode=sun
 .srt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:0 0 12px}.srt label{font-size:14px;color:var(--muted);max-width:100%}.srt select{min-height:42px;margin-left:6px;padding:0 8px;border-radius:10px;font-size:16px;max-width:240px}.srn{font-size:12.5px;color:var(--muted)}.sgrp{grid-column:1/-1;margin:14px 0 6px!important;font-size:17px}.ring.pc{font-size:10px;letter-spacing:-.02em}
 .ring{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle closest-side,var(--bg) 76%,transparent 79%),conic-gradient(var(--teal) calc(var(--p)*1%),var(--line) 0);color:var(--ink);font-size:12.5px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
 .scard h3 .ring{margin-left:auto}.scard h3:has(.ring){display:flex;align-items:center;gap:8px}.scard h3:has(.ring) .tnum{margin-right:0;flex:none}
+/* Topics graph: every view as a bar (tabTopicsGraph) */
+.gv{max-width:860px;margin-top:6px}.gvr{display:grid;grid-template-columns:minmax(0,17fr) minmax(0,20fr) 92px;gap:2px 16px;align-items:center;width:100%;box-sizing:border-box;min-height:44px;padding:5px 8px;border:0;border-radius:10px;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.gvr:hover,.gvr:focus-visible{background:var(--soft)}.gvl{min-width:0;font-size:14.5px;line-height:1.3}.gvl b{font-weight:600}.gvl small{display:block;font-size:12.5px;color:var(--muted)}
+.gvb{height:12px;border-left:1.5px solid var(--grey)}.gvb i{display:block;height:100%;background:var(--teal);border-radius:0 4px 4px 0}.gvn{font-size:12.5px;color:var(--muted);text-align:right;white-space:nowrap}.gvn b{font-size:14.5px;color:var(--ink)}
+@media(max-width:700px){.gvr{grid-template-columns:minmax(0,1fr) auto;padding:7px 4px}.gvb{grid-column:1/-1;grid-row:2}}
 /* settings / menu panel (both layouts) and the new layout (html[data-nav=new], off by default, chosen in Settings) */
 #gear{padding:9px 11px;min-width:44px}#gear svg,#nh svg{display:block}
 #nh{display:none}
@@ -1066,9 +1071,10 @@ function tabChurches(vis){const P=target,vs=vSwitch("ch",chSimple);
 
 // ---- sorting on Topics and People: off until someone picks one, then remembered per device. The ring shows the value being sorted by ----
 const SORTS={t:{order:["Usual order","n"],most:["Most people recorded","n"],few:["Fewest people recorded","n"],az:["A to Z","n"],agree:["Most agreed on","a"],split:["Most divided","a"]},
-  p:{list:["Usual order","n"],most:["Most topics recorded","n"],few:["Fewest topics recorded","n"],az:["A to Z","n"],like:["Most like","l"],church:["Church family","n"],end:["End-times view","n"],old:["Earliest born first","n"]}};
+  p:{list:["Usual order","n"],most:["Most topics recorded","n"],few:["Fewest topics recorded","n"],az:["A to Z","n"],like:["Most like","l"],church:["Church family","n"],end:["End-times view","n"],old:["Earliest born first","n"]},
+  g:{most:["Most common first","g"],few:["Least common first","g"],topic:["Grouped by topic","g"]}};
 const sortSaved=k=>{const v=lsGet("decisionwheel_sort_"+k);return SORTS[k][v]?v:Object.keys(SORTS[k])[0]};
-let sortBy={t:sortSaved("t"),p:sortSaved("p")};
+let sortBy={t:sortSaved("t"),p:sortSaved("p"),g:sortSaved("g")};
 const nTopics=P=>TOPICS.filter((_,i)=>choice(P,i)!=null).length,realPeople=()=>PEOPLE.filter(Q=>!Q.added),holdN=(i,L)=>TOPICS[i].opts.map((_,k)=>L.filter(Q=>choice(Q,i)===k).length),sum=L=>L.reduce((a,b)=>a+b,0);
 function topicOrder(){const by=sortBy.t,H=TOPICS.map((_,i)=>holdN(i,realPeople())),n=H.map(sum),top=H.map((h,i)=>n[i]?Math.max(...h)/n[i]:0),L=TOPICS.map((_,i)=>i);
   const f={most:(a,b)=>n[b]-n[a],few:(a,b)=>n[a]-n[b],az:(a,b)=>byName(TOPICS[a],TOPICS[b]),agree:(a,b)=>top[b]-top[a],split:(a,b)=>top[a]-top[b]}[by];return f?L.sort((a,b)=>f(a,b)||a-b):L}
@@ -1093,8 +1099,16 @@ function tabTopicsSimple(){const P=target,ALLP=PEOPLE.filter(Q=>!Q.added);
       <div class="tmut" style="font-size:12px;margin-top:8px">${nv} of ${ALLP.length} people have a recorded view${c!=null?` · ✓ = ${esc(P.name)}'s view`:""}</div>
       <button class="lnk sfull" data-tfull="${i}">Full topic page →</button></div>`});
   return h+`</div>`}
-function tabTopics(vis){const P=target;
-  const sw=`<div class="tabs" style="margin-top:0"><button class="mini${topicSimple?" on":""}" data-ts="1">Simple view</button><button class="mini${!topicSimple?" on":""}" data-ts="0">Full view</button></div>`+sortTopics();
+// graph of every view: share of the people with a recorded view on that topic who hold it. Tapping a bar shows who (same pop-up as the tags)
+let topicGraph=lsGet("decisionwheel_topicview")==="graph";
+function tabTopicsGraph(){const L=realPeople(),by=sortBy.g,V=TOPICS.flatMap((T,i)=>{const h=holdN(i,L),n=sum(h);return T.opts.map((o,k)=>({i,k,o,h:h[k],n,f:n?h[k]/n:0}))});
+  V.sort(by==="topic"?(a,b)=>a.i-b.i||b.f-a.f||a.k-b.k:by==="few"?(a,b)=>a.f-b.f||b.n-a.n||a.i-b.i:(a,b)=>b.f-a.f||b.h-a.h||a.i-b.i);
+  const pc=f=>f>0&&f<.005?"<1":Math.round(100*f);
+  return `<p class="sub">How common each view is among the people in this app, out of those with a recorded view on that topic (all eras). It shows who has been added here, not Christians in general. ✓ marks ${esc(target.name)}'s view. ${touch?"Tap a view to see who holds it.":"Hover over a view to see who holds it, or click to open its topic."}</p>
+  <div class="gv">${V.map((v,q)=>`${by==="topic"&&(!q||V[q-1].i!==v.i)?`<h3 class="sgrp">${esc(TOPICS[v.i].name)}</h3>`:""}<button type="button" class="gvr pp" data-pp="view" data-v="${v.i},${v.k}" aria-label="${esc(v.o.n)}, ${esc(TOPICS[v.i].name)}: ${pc(v.f)}%, ${v.h} of ${v.n} people"><span class="gvl"><b>${esc(v.o.n)}${choice(target,v.i)===v.k?" ✓":""}</b>${by==="topic"?"":`<small>${esc(TOPICS[v.i].name)}</small>`}</span><span class="gvb"><i style="width:${(100*v.f).toFixed(1)}%"></i></span><span class="gvn"><b>${pc(v.f)}%</b> ${v.h} of ${v.n}</span></button>`).join("")}</div>`}
+function tabTopics(vis){const P=target;if(pendingScroll)topicGraph=false; // a link to a topic always opens its card
+  const sw=`<div class="tabs" style="margin-top:0"><button class="mini${topicSimple&&!topicGraph?" on":""}" data-ts="1">Simple view</button><button class="mini${!topicSimple&&!topicGraph?" on":""}" data-ts="0">Full view</button><button class="mini${topicGraph?" on":""}" data-ts="g">Graph</button></div>`+(topicGraph?sortRow("g",""):sortTopics());
+  if(topicGraph)return sw+tabTopicsGraph();
   if(topicSimple)return sw+`<p class="sub">Each topic at a glance: the question, the main views, and how many people in the app hold each (all eras). Switch to Full view for verses, churches, debates and who holds what.</p>`+tabTopicsSimple();
   let h=sw+`<p class="sub">A page for each topic: what it's about, the main debates, and for each view the verses its supporters use, the verses critics raise, which churches typically hold it, who in this app holds it, and which other views usually go with it. Tags show ${esc(P.name)}'s view. </p><p class="sub">Open verses in <select class="selref" id="selbible">${Object.entries(BIBLES).map(([k,l])=>`<option value="${k}"${k===bibleSite?" selected":""}>${l}</option>`).join("")}</select> — all in the NET Bible. <span class="tmut">Hover a verse (or tap it on a phone) to read it here; "Read all in STEP" opens every verse in a list together.</span></p><p class="sub" style="font-size:12px">Summaries are general reference and haven't yet been individually checked against sources. "Held by" and "Often held with" are worked out from the people in this app in the chosen era(s), so they change as people are added.</p>`;
   let desk=`<div class="rl tdesk">`,mob=`<div class="bio-mob">`;
@@ -1452,7 +1466,7 @@ s.addEventListener("click",e=>{
     else{chSimple=false;lsSet("decisionwheel_chview","full");if(k==="ch")pendingScroll="ch-"+id}
     renderCompare();return}
   const bs=e.target.closest("[data-bs]");if(bs){bioSet=bs.dataset.bs;lsSet("decisionwheel_bioset",bioSet);renderCompare();return}
-  const ts=e.target.closest("[data-ts]");if(ts){topicSimple=ts.dataset.ts==="1";lsSet("decisionwheel_topicview",topicSimple?"simple":"full");renderCompare();return}
+  const ts=e.target.closest("[data-ts]");if(ts){topicGraph=ts.dataset.ts==="g";if(!topicGraph)topicSimple=ts.dataset.ts==="1";lsSet("decisionwheel_topicview",topicGraph?"graph":topicSimple?"simple":"full");renderCompare();return}
   const tf=e.target.closest("[data-tfull]");if(tf){topicSimple=false;lsSet("decisionwheel_topicview","full");pendingScroll="top-"+tf.dataset.tfull;renderCompare();return}
   const qb=e.target.closest("[data-q]");if(qb){const q=qb.dataset.q;
     if(q==="all")PEOPLE.forEach(P=>{if(eraOK(P))P.on=true});else if(q==="none")PEOPLE.forEach(P=>P.on=false);
