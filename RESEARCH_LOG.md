@@ -478,6 +478,24 @@ Born 1943, Jewish believer in Jesus, founder of Ariel Ministries. Christian, eva
 - Not placed: Election (sovereign election and human free choice held as a paradox; in the house church talk he recommended Dave Hunt's anti-Calvinist What Love Is This?). Creation (literal days, leaned to a gap of "perhaps eons", also presented young-earth arguments in his Genesis talks). New creation, Missions and Lord's Supper: nothing clear found.
 - Not opened: resources.khouse.org, store.khouse.org, his books. Archive.org's copies of Learn the Bible in 24 Hours, Prophecy 20/20 and The Kingdom, Power, & Glory are lending-only.
 
+## Added people: Charles Stanley and Chuck Swindoll (requested by Luke, 28 Dec 2026)
+Neither was in PEOPLE before; Stanley's Eternal Security was already in the reading list. Both are mainstream evangelicals and Trinitarian. Every quotation was checked against the saved page text. Links are in GREGG_SRC (data/research.js).
+
+**Charles Stanley (1932–2023)**
+- Main source: his In Touch sermons with transcripts on OnePlace, https://www.oneplace.com/ministries/in-touch/ , above all The Pattern for What You Believe, parts 1–3. Also SermonIndex, https://www.sermonindex.net/speakers/charles-stanley/ (machine-made transcripts). Some OnePlace pages have only a short summary by the ministry; the notes say so.
+- Independent: Zane Hodges' review of Eternal Security (1990), https://faithalone.org/?p=17281 , which quotes pp. 74 and 80; https://en.wikipedia.org/wiki/Charles_Stanley (life, dispensationalist, divorce).
+- Women: https://www.christianpost.com/news/what-charles-stanley-of-first-baptist-church-atlanta-truly-believes-about-the-role-of-women.html , reporting his Baptist Press interview (after the 2000 Baptist Faith & Message). A search extract of the interview also has him saying his church had no women deacons and he "wouldn't have that".
+- Judgement calls: Women Soft complementarian, since he kept the pastorate for men but backed women who preach and teach. New creation Renewal *(inferred)*: his "remake this ball of dirt" comes before the millennium, and a ministry summary also says "a new heaven and earth". Election open: chosen before the foundation of the world, but "all of us who would trust him", and he called the debate unfortunate.
+- Tried, not usable: www.intouch.org (blocks automated reading, not bypassed), www.baptistpress.com (refused, 403). Not opened: a blog post on tongues under his name (paulallenbooks.blogspot.com, secondhand).
+
+**Chuck Swindoll (born 1934)**
+- Main source: https://insight.org/about/essential-beliefs and the sermon pages on insight.org. The "message summaries" there are written by his ministry, not word-for-word sermon text, so the notes say "ministry summary".
+- His own words: Getting Reacquainted with the Spirit of Power, parts 1–3 (OnePlace transcripts; Security).
+- Women: https://insight.org/resources/article-library/women-elders-no-women-deacons-yes , from the study guide to his 1 Timothy series (posted by Derrick Jeter of his staff).
+- Life: https://en.wikipedia.org/wiki/Chuck_Swindoll (tagged there as needing more sources). No critic or controversy found, so none is listed.
+- Judgement calls: Election Calvinist *(inferred)* from "irresistible grace", though he also stresses human freedom. Israel Distinct *(inferred)*; it could also fit Progressive. Creation open: six days, against evolution, but no age given.
+- Not found: Gifts (Pentecost not a "normative requirement"; prayer for healing affirmed), Missions. stonebriar.org/beliefs is 404. Not read: his books (paid).
+
 ## Sources for placements that had none (stage 2, 27 Dec 2026)
 No option changed. A person's own books, church and ministry count as one source.
 - **MacArthur (11):** Grace Community Church doctrinal statement, https://gracechurch.org/about/doctrinal-statement (his church's statement, not signed by him); his 2007 sermons https://www.gty.org/library/sermons-library/90-334 and /90-335 .

@@ -95,6 +95,7 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [ ] Follow-ups for the new people: Origen's millennium (De Principiis 2.11), Augustine's Antichrist (done 16 Oct: Future individual, City of God 20.19), Gregg on Israel & the church, Pinnock on women in ministry
 - [x] Added John Gill (26 Dec 2026; see RESEARCH_LOG.md). Next: check Gribben's article on his eschatology
 - [x] Added Chuck Missler (27 Dec 2026; see RESEARCH_LOG.md). Next: check his book The Sovereignty of Man (Election) and his 1 Corinthians and Revelation 21 teaching (Lord's Supper, New creation)
+- [x] Added Charles Stanley and Chuck Swindoll (28 Dec 2026; see RESEARCH_LOG.md). Next: Stanley on Gifts, Missions and Creation; Swindoll on Gifts, Missions and Creation (his books Flying Closer to the Flame and Insights on Romans)
 - [x] Added Arnold Fruchtenbaum (26 Dec 2026; see RESEARCH_LOG.md). Next: check his study The Gifts of the Holy Spirit (MBS071, paid) to confirm Cessationist, and his Genesis commentary on the age of the earth
 - [x] Added a Historicist option to Reading Revelation (26 Dec 2026): Gill and Calvin *(inf.)* placed. Next: follow up the leads on other people's Revelation views in RESEARCH_LOG.md (Storms, Lennox, Bruce, Stott)
 - [ ] Add more pre-1900 voices (now: Darby, Augustine, Jerome, Aquinas, Calvin, Irenaeus, Origen, MacDonald, Gill). Still to add: e.g. Anselm, Luther, Wesley, Spurgeon — needs research

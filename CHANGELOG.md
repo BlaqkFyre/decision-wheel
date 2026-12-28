@@ -64,9 +64,17 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-27 | `d3d8194` | Survey: privacy notice and consent | No people, topics or answers changed. survey.html and the app's "Send my answers" panel now say answers may be made public and need a consent tick; the app warns Luke about responses without one |
 | 2026-12-27 | `794b0b4` | Explain blank topics and source the unsourced placements | No one's option changed. Every blank for a researched person now says No single view (18), Not applicable (6) or Not found yet (429). Sources and quotes added to the 33 placements that had none: Chuck Smith, John MacArthur, John Walvoord, John Piper, Jack Hayford, N.T. Wright, R.C. Sproul, Tim Keller, Sam Storms, Matt Chandler. Data files ?v=20261227b. No answers or queue changed |
 | 2026-12-27 | `9fea895` | Admin changelog in the app | Survey → Admin → Changelog lists every update, newest first, with details. Only shown in admin mode. It reads this file, so there is one copy to keep. No people, topics or answers changed |
-| 2026-12-27 | (next) | Fill blanks for authors with free writing | Stage 3 of the blanks plan: 30 new placements for 8 people, each with a quote and link (6 inferred): Storms (9), DeYoung (8), Guzik (5), Chuck Smith (3), Walvoord (2), MacArthur, Sproul and Grudem (1 each). 15 of their topics stay blank, each with a reason. Data files ?v=20261227c. No earlier placement changed |
+| 2026-12-27 | `bd7cd28` | Fill blanks for authors with free writing | Stage 3 of the blanks plan: 30 new placements for 8 people, each with a quote and link (6 inferred): Storms (9), DeYoung (8), Guzik (5), Chuck Smith (3), Walvoord (2), MacArthur, Sproul and Grudem (1 each). 15 of their topics stay blank, each with a reason. Data files ?v=20261227c. No earlier placement changed |
+| 2026-12-28 | (next) | Add Charles Stanley and Chuck Swindoll | People added: Charles Stanley (1932–2023, First Baptist Atlanta, In Touch): 14 of 18 topics placed, 4 inferred. Chuck Swindoll (b. 1934, Insight for Living, Stonebriar): 15 of 18 placed, 4 inferred. Added to the Southern Baptist, Dallas Seminary and non-denominational church lists. Data files ?v=20261228a. No one else, no answers and no queue changed |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-28: Add Charles Stanley and Chuck Swindoll
+- **Stanley**: Premil, Pre-trib, Futurist *(inferred)*, Israel Distinct *(inferred)*, 70th week Still future *(inferred)*, Antichrist Future individual, Final judgment Eternal, After death Conscious, New creation Renewal *(inferred)*, Baptism Believer's, Security OSAS, Women Soft complementarian, Supper Memorial, Atonement Penal substitution.
+- **Stanley, blank**: Election (No single view), Gifts, Missions and Creation (Not found yet).
+- **Swindoll**: Premil, Pre-trib, Futurist, Israel Distinct *(inferred)*, 70th week Still future *(inferred)*, Antichrist Future individual, Final judgment Eternal, After death Conscious, New creation Re-creation, Election Calvinist *(inferred)*, Baptism Believer's *(inferred)*, Security OSAS, Women Complementarian, Supper Memorial, Atonement Penal substitution.
+- **Swindoll, blank**: Gifts, Missions and Creation (Not found yet).
+- Initials on the wheel are ST and SW, so they don't clash with Chuck Smith (CS).
 
 ### 2026-12-27: Fill blanks for authors with free writing
 - **Storms**: Revelation Idealist *(inferred)*, 70th week Fulfilled *(inferred)*, Antichrist Future individual, Final judgment Eternal, After death Conscious, New creation Renewal, Missions Exclusivist, Creation Old earth (he says "tentatively"), Supper Spiritual presence.
