@@ -596,5 +596,15 @@ Chuck Smith, Bock, Piper, Storms, Jeremiah, DeYoung, Gregg, Guzik, Fruchtenbaum,
 - **DeYoung**: read on clearlyreformed.org, because christcovenant.org refused the fetch today.
 - **Calvin**: his objection is to limiting Christ's reign to a thousand years. The label amillennial is modern.
 
+## Source links for the Atonement (28 Dec 2026)
+Twenty placements: MacArthur, Grudem, Piper, Wright, Stott, Sproul, Keller, Packer, Bray, Bar, Guzik, Fruchtenbaum, Stanley, Swindoll, Missler, Calvin, Gill, Irenaeus, Origen and MacDonald. No placement changed. Links are in SOURCED in data/research.js, topic 17.
+- **Read as short passages** through the Internet Archive's search-inside tool: MacArthur, Grudem, Piper, Stott, Sproul, Keller, Packer, and Origen on Matthew. Wider context wasn't seen.
+- **MacDonald**: now *(inferred)*. In 'Justice' he rejects "vicarious sacrifice", but asked what he would put in its place he says "None. I will send out no theory of mine". He also says Christ "leads us up to the Father's knee: he makes us make atonement", which could point to Moral influence. Worth a second look.
+- **Wright**: the quotes come from his Christianity Today interview (2016). "In our place and on our behalf" follows his point that God punished Sin itself.
+- **Bray**: quotes come from the Her Theology transcript. The Biblical Mind page couldn't be opened from this environment, so the old quote "life, not death, is the goal" was dropped, not disproved.
+- **Origen**: Against Celsus 7.17 is new. The Matthew passage (book 16) asks "to whom did he give his soul a ransom?" and leans to "the evil one", put as a question.
+- **Second check (28 Dec 2026)**: every quote was looked up again in its source before publishing. Only Origen's note changed, because it had turned his question into a flat statement.
+- **Swindoll, Fruchtenbaum**: these are ministry statements, not signed quotes. Swindoll's own words are still wanted.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.

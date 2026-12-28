@@ -84,9 +84,15 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-28 | `1898188` | Give each person and topic a page | New layout only. A page for every person: all 18 topics, each opening to the view, the evidence and its own source links. A page for every topic: how people divide, who holds each view by name, verses for and against, and debates. Each page has its own web address to share. These replace the long Full lists there; the original layout keeps them. No people, topics or answers changed |
 | 2026-12-28 | `bf63ec8` | Better sources for four Rapture placements | Keller, Wright, Sproul and Packer now rest on their own books and sermons. Keller was blank and is now Post-tribulation (one return). Packer is no longer marked inferred. Wright and Sproul keep their placement with stronger quotes. Data files ?v=20261228h |
 | 2026-12-28 | `f18a157` | Source links for the other Rapture placements | Twelve placements that showed only a source count now link to the source itself, each reopened and checked. Bock, Chuck Smith, Storms, Jeremiah and Gregg have better quotes. Gregg and Bar are no longer marked inferred. Nobody's placement changed. Data files ?v=20261228i |
-| 2026-12-28 | (next) | Source links for the Millennium placements | Sixteen placements that showed only a source count now link to the source itself, each reopened and checked, with better quotes. Every Millennium placement now has a link. Swindoll's Rapture view is now in his own published words. Nobody's placement changed. Data files ?v=20261228j |
+| 2026-12-28 | `652bb51` | Source links for the Millennium placements | Sixteen placements that showed only a source count now link to the source itself, each reopened and checked, with better quotes. Every Millennium placement now has a link. Swindoll's Rapture view is now in his own published words. Nobody's placement changed. Data files ?v=20261228j |
+| 2026-12-28 | (next) | Source links for the Atonement placements | Twenty placements that showed only a source count now link to the source itself, each checked, with quotes in place of book titles. Every Atonement placement now has a link. Nobody's placement changed; MacDonald's is now marked inferred. Data files ?v=20261228k |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-28: Source links for the Atonement placements
+- **MacArthur, Grudem, Piper, Wright, Stott, Sproul, Keller, Packer, Irenaeus, Origen**: Atonement unchanged; book titles and summaries replaced by their own words.
+- **Bray, Bar, Guzik, Fruchtenbaum, Stanley, Swindoll, Missler, Calvin, Gill**: Atonement unchanged; links added and quotes checked.
+- **George MacDonald**: Atonement still Victory & restoration, now marked inferred, because he refused to offer a theory of his own.
 
 ### 2026-12-28: Source links for the Millennium placements
 - **Bock, Piper, Storms, Jeremiah, Chuck Smith**: Millennium unchanged; short summaries replaced by their own words.
