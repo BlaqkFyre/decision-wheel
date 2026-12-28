@@ -69,9 +69,18 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-28 | `6dbbac2` | Fill blanks for the historic voices | Stage 4 of the blanks plan: 35 new placements for 7 people, each with a quote and link (8 inferred): Origen (7), Irenaeus (6), Aquinas (6), Calvin (5), Jerome (5), Augustine (3), Darby (3). Their other topics stay blank, 13 of them with a new reason. Data files ?v=20261228b. No earlier placement changed |
 | 2026-12-28 | `0273dcd` | Use period wording for writers before the Reformation | Election now reads "God's choice first" (was Calvinist) for Augustine and Aquinas, and "Free will" (was Arminian) for Irenaeus, Origen and Jerome. Same option underneath, so no placement, match, answer or survey code changed. Data files ?v=20261228c |
 | 2026-12-28 | `34d0624` | Fill blanks for the thinnest profiles | Stage 5 of the blanks plan: 32 new placements for 7 people, each with a quote and link (7 inferred): Begg (11), Ortlund (6), McLaughlin (5), Cahn (4), Adeyemo (3), Lennox (2), Comer (1). Nothing clear was found for Phil Bray. Their other 92 blanks now say why. Data files ?v=20261228d. No earlier placement changed |
-| 2026-12-28 | (next) | Fill blanks for everyone else | Stage 6 of the blanks plan: 45 new placements for 13 people, each with a quote and link (20 inferred): Gregg (9), Stott (6), Jeremiah (4), MacDonald, Bruce, Pinnock, Tripp, Bar and Athas (3 each), Packer, Gentry, Chandler and Skarsaune (2 each). Nothing clear was found for Lewis, Warren, Tsarfati or Bock. The 137 topics still blank all have a reason. Data files ?v=20261228e. No earlier placement changed |
+| 2026-12-28 | `b2aba0f` | Fill blanks for everyone else | Stage 6 of the blanks plan: 45 new placements for 13 people, each with a quote and link (20 inferred): Gregg (9), Stott (6), Jeremiah (4), MacDonald, Bruce, Pinnock, Tripp, Bar and Athas (3 each), Packer, Gentry, Chandler and Skarsaune (2 each). Nothing clear was found for Lewis, Warren, Tsarfati or Bock. The 137 topics still blank all have a reason. Data files ?v=20261228e. No earlier placement changed |
+| 2026-12-28 | (next) | Add a Gap / other option to Creation | New fourth Creation option in the app and survey, for six literal days after an earlier gap or world. Added last, so saved answers and old survey codes keep their meaning. Five people who had no fitting option are now placed: Darby, Fruchtenbaum, Missler, Chuck Smith *(inferred)* and Chandler *(inferred)*. Verses, who holds it, a debate note and a free book added. Data files ?v=20261228f. No earlier placement or saved answer changed |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-28: Add a Gap / other option to Creation
+- **New option**: Creation → Gap / other ("Six literal days, but after a gap of unknown length or an earlier world, so the earth's age is left open").
+- **Darby**: Creation Gap / other (was No single view).
+- **Fruchtenbaum**: Creation Gap / other (was No single view).
+- **Missler**: Creation Gap / other (was No single view).
+- **Chuck Smith**: Creation Gap / other *(inferred)* (was No single view).
+- **Chandler**: Creation Gap / other *(inferred)* (was No single view).
 
 ### 2026-12-28: Fill blanks for everyone else
 - **Gregg**: Israel One people, Antichrist Historical *(inferred)*, After death Conscious, New creation Renewal, Baptism Believer's, Security Conditional, Creation Young Earth *(inferred)*, Women Complementarian, Supper Memorial *(inferred)*.

@@ -18,7 +18,7 @@ const READ=[
  {ov:"Understanding Four Views on Baptism — John Armstrong (ed.)",o:["Believer's Baptism — Schreiner & Wright (eds.)","The Case for Covenantal Infant Baptism — Gregg Strawbridge (ed.)"]},
  {ov:"What About Those Who Have Never Heard? — John Sanders (ed.); Let the Nations Be Glad! — John Piper (missions)",o:["Jesus: The Only Way to God — John Piper; Faith Comes by Hearing — Morgan & Peterson (eds.)","No Other Name — John Sanders","Four Views on Salvation in a Pluralistic World — Okholm & Phillips (eds.)"]},
  {ov:"Four Views on Eternal Security — J. Matthew Pinson (ed.)",o:["Eternal Security — Charles Stanley","The Race Set Before Us — Schreiner & Caneday","Life in the Son — Robert Shank"]},
- {ov:"Four Views on Creation, Evolution, and Intelligent Design — J.B. Stump (ed.)",o:["The Genesis Flood — Whitcomb & Morris","A Matter of Days — Hugh Ross","The Language of God — Francis Collins"]},
+ {ov:"Four Views on Creation, Evolution, and Intelligent Design — J.B. Stump (ed.)",o:["The Genesis Flood — Whitcomb & Morris","A Matter of Days — Hugh Ross","The Language of God — Francis Collins","Earth's Earliest Ages — G.H. Pember; Genesis Unbound — John Sailhamer"]},
  {ov:"Two Views on Women in Ministry — James Beck (ed.)",o:["Recovering Biblical Manhood and Womanhood — Piper & Grudem (eds.)","(No standard book) — Sam Storms, \"A Complementarian Case for Women as Pastors\" (samstorms.org)","Discovering Biblical Equality — Pierce & Groothuis (eds.)"]},
  {ov:"Understanding Four Views on the Lord's Supper — John Armstrong (ed.)",o:["The Lord's Supper: Remembering and Proclaiming Christ — Schreiner & Crawford (eds.)","Given for You — Keith Mathison","This Is My Body — Hermann Sasse"]},
  {ov:"The Nature of the Atonement: Four Views — James Beilby & Paul Eddy (eds.)",o:["The Cross of Christ — John Stott; Pierced for Our Transgressions — Jeffery, Ovey & Sach","Christus Victor — Gustaf Aulén; Leviticus on the Butcher's Block — Phil Bray","(Abelard's view is mostly covered in multi-view books)","Why God Became Man (Cur Deus Homo) — Anselm","A Defence of the Catholic Faith concerning the Satisfaction of Christ — Hugo Grotius"]}
@@ -59,6 +59,7 @@ const KOORONG={
 "Eternal Security":"eternal-security-charles-stanley-discipleship-series-182748","The Language of God":"the-language-of-god-262927","Given for You":"given-for-you-186943",
 "The Purpose Driven Life":"what-on-earth-am-i-here-for-the-purpose-driven-life-series-359741","The Purpose Driven Church":"the-purpose-driven-church-the-purpose-driven-church-series-93607"};
 const FREE={
+"Earth's Earliest Ages":[["Internet Archive (1889)","https://archive.org/details/earthsearliestag00pemb"]],
 "Messianic Bible Studies (Ariel Ministries)":[["Ariel Ministries: 50 free studies","https://ariel.org/biblical-study-teaching-resource/free-manuscripts-and-teaching/"]],
 "Horae Apocalypticae":[["Internet Archive: vol. 1 (1862)","https://archive.org/details/horaeapocalypt01elli"]],
 "Notes on the Book of Revelation":[["Internet Archive (1853)","https://archive.org/details/notesexplanatory00barn_7"]],

@@ -545,6 +545,14 @@ No option changed. A person's own books, church and ministry count as one source
 - Not placed: Lennox on those who never hear, because the only source is a critic's blog ( https://old-baptist-test.blogspot.com/2024/07/about-those-who-never-heard.html ). Comer on the Supper, because the words a search credited to him were Gerald Sittser's.
 - Worth checking later: Adeyemo is Exclusivist here, but the same 2.2 article says God will judge those who never heard by how they respond to the light he gives them. Placement left as it was.
 
+## Gap / other option on Creation (28 Dec 2026)
+Asked for by Luke. Covers six literal days after an earlier gap or world (the gap theory), and similar views that take the days literally but leave the earth's age open.
+- **Darby**: https://www.stempublishing.com/authors/darby/EXPOSIT/19002E.html . **Missler**: khouse.org articles from 2003 and 2008. **Chuck Smith**: SermonIndex transcript on Genesis 1:1–8. **Fruchtenbaum**: MBS187, plus The Footsteps of the Messiah (see his section). **Chandler**: The Explicit Gospel, read as short passages through the Internet Archive's search-inside tool.
+- History and who holds it: https://en.wikipedia.org/wiki/Gap_creationism . Critic: https://www.equip.org/articles/the-gap-theory-of-genesis-12 (seen as a search summary only). Free book: Pember, https://archive.org/details/earthsearliestag00pemb .
+- Judgement calls: Smith is inferred because he calls the theory plausible, not his own view. Chandler is inferred because he doesn't use the gap label.
+- Not moved: Piper stays Old earth, although he leans to Sailhamer's "historical creationism", which would also fit here. Gregg stays Young earth, because he argues against the gap theory.
+- Not opened: www.custance.org (Custance, Without Form and Void), not on the allowed list.
+
 ## Everyone else (stage 6, 28 Dec 2026)
 45 placements for 13 people; none for Lewis, Warren, Tsarfati or Bock. Two rounds of searching each. Links are in SOURCED in data/research.js, and every quotation was checked against its source.
 - **Books on the Internet Archive** (Stott, Bruce, Packer, Pinnock, Chandler, Jeremiah): most are library loans, so these were read as short passages through the Archive's search-inside tool, not cover to cover. Wider context wasn't seen. Tidied only for line-break hyphens and stray quote marks.

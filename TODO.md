@@ -143,7 +143,8 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Stage 5: thinnest profiles: 32 placed, 92 left blank with a reason
 - [x] Stage 6: everyone else: 45 placed, 137 left blank with a reason
 - [ ] Find own-words sources for the weak ones: Keller (Security, Supper), Chandler (Security), Wright (Millennium, Daniel 9), Sproul (Gifts), Piper (Revelation)
-- [ ] Luke to decide: add a "Gap / other" option to Creation? (would place Missler, Fruchtenbaum and Darby)
+- [x] "Gap / other" option on Creation: Darby, Fruchtenbaum, Missler, Chuck Smith and Chandler placed
+- [ ] Luke to decide: move Piper from Old earth to Gap / other? He leans to Sailhamer's view, which now fits both
 
 ## Admin
 - [x] Changelog panel in the admin tools, read from CHANGELOG.md (27 Dec 2026)
