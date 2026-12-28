@@ -393,6 +393,23 @@ button.nwo{cursor:pointer}button.nwo:hover{box-shadow:inset 0 0 0 2px var(--teal
 .nwx label{display:block;font-size:14.5px;margin:4px 0 12px}.nwx select{display:block;margin-top:6px;min-height:44px;width:100%;max-width:360px;font-size:16px;border-radius:10px;padding:0 8px}.nwx button{min-height:44px;border-radius:12px;padding:0 16px}
 @media(max-width:820px){.nw{grid-template-columns:minmax(0,1fr);gap:8px}}
 @media(max-width:560px){html[data-theme] #s svg.nwheel{width:calc(100% + 28px);margin:0 -14px}}
+/* the new layout's Compare: two people, topic by topic (tabPair). --other = the second person's colour: orange, or blue where the theme's own colour is brown, gold or pink */
+html{--other:#A33D0B}html[data-theme=dark]{--other:#FFA071}
+html:is([data-mode=bookworm],[data-mode=paper],[data-mode=scroll],[data-mode=sunflower],[data-mode=bubblegum]){--other:#1F56A3}html:is([data-mode=lamplight],[data-mode=green],[data-mode=linen],[data-mode=midnight]){--other:#93C4FF}
+.pr{max-width:1000px}.pr .nvh>span{display:flex;gap:8px}.pr .nvh button{min-height:40px;border-radius:10px}
+.prw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.prw label{position:relative;display:block;color:var(--teal)}.prw label+label{color:var(--other)}
+.prw label i{position:absolute;left:14px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:currentColor;pointer-events:none}
+.prw select{width:100%;min-height:54px;padding:0 8px 0 34px;border:1px solid transparent;border-radius:14px;background-color:var(--soft);color:var(--ink);font:inherit;font-size:16px;font-weight:600;text-overflow:ellipsis}
+.prs{display:flex;align-items:center;gap:6px 18px;margin:20px 0 16px;flex-wrap:wrap}.prs>b{font-size:42px;line-height:1;letter-spacing:-.02em;white-space:nowrap}.prs>b small{font-size:21px;color:var(--muted);letter-spacing:0}.prs>div{flex:1 1 190px;min-width:0;font-weight:600}
+.prb{display:flex;gap:3px;margin-top:8px}.prb i{flex:1;height:10px;border-radius:3px;background:var(--line)}.prb i.s{background:var(--teal)}.prb i.d{background:var(--other)}
+.prf{display:flex;max-width:520px;background:var(--soft);border-radius:14px;padding:4px;margin:0 0 12px}.prf button{flex:1 1 auto;min-height:42px;padding:0 4px;border:0;border-radius:11px;background:none;color:var(--muted);font-size:14px;font-weight:600;white-space:nowrap}.prf button.on{background:var(--surface);color:var(--ink);box-shadow:0 0 0 1px var(--tealline),0 1px 3px rgba(0,0,0,.2)}
+.prr{border:0;border-top:1px solid var(--line);border-radius:0;margin:0;background:none}.prr:last-of-type{border-bottom:1px solid var(--line)}
+.prr summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) minmax(0,6fr) 20px;gap:4px 14px;align-items:center;padding:14px 4px;font-size:15.5px;line-height:1.35}.prr summary::-webkit-details-marker{display:none}
+.prr summary b{color:var(--ink)}.pra,.prc{font-weight:600;overflow-wrap:anywhere}.pra{color:var(--teal)}.prc{color:var(--other)}.pr .non{color:var(--muted);font-weight:400}.prboth{grid-column:2/4;color:var(--teal);font-weight:600}
+.prr summary::after{content:"+";color:var(--muted);font-size:20px;line-height:1;text-align:center;grid-column:4;grid-row:1}.prr[open] summary::after{content:"–"}
+.prd{padding:0 4px 18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.prd>div{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.5}.prd p{margin:0 0 6px}.prd p:last-child{margin:0}.prd .pra{color:var(--tealdark)}.prd .q{color:var(--muted)}.prd .btnrow{grid-column:1/-1;background:none;padding:0}.prd .btnrow button{min-height:42px;border-radius:10px;padding:0 16px}
+.prx{color:var(--muted);padding:18px 4px;margin:0;border-top:1px solid var(--line)}
+@media(max-width:640px){.prr summary{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 20px}.prr summary b{grid-column:1/3}.prr summary::after{grid-column:3}.prboth{grid-column:1/3}.prd{grid-template-columns:minmax(0,1fr)}.prs>div{flex-basis:150px}}
 /* settings / menu panel (both layouts) and the new layout (html[data-nav=new], off by default, chosen in Settings) */
 #gear{padding:9px 11px;min-width:44px}#gear svg,#nh svg{display:block}
 #nh{display:none}
@@ -1150,19 +1167,19 @@ function tabBios(vis){const vs=vSwitch("bio",bioSimple);
     mob+=`<details class="bpill" id="biom-${k}"><summary><span class="bav" style="background:${F.col};color:${F.fg}">${esc(ini(P.name))}</span><span class="bpm"><span class="bpn">${esc(P.name)}${badges}</span><span class="bps">${esc(B.life||"")}${B.life&&line?" · ":""}${esc(line)}</span></span><span class="bchev">›</span></summary><div class="bbody"><div class="rov">${sub}</div>${body}</div></details>`});
   return h+desk+`</div>`+mob+`</div>`}
 function renderCompare(){const nn=newNav(),vis=nn&&ctab==="bios"?PEOPLE.filter(eraOK):visible();if(nn&&CVIEWS[ctab])lastCmp=ctab;
-  let h=nn?navHead():`<div class="cmp"><h2>People to Compare</h2><p class="sub">Choose the target person, who to compare them with, and from which era. Colours group people by end-times family; initials identify them. The target person always stays visible.</p>${chips()}<h2 class="h2b">Comparative Analysis</h2><p class="sub">Pick a view.</p>`;
+  if(!nn&&ctab==="pair")ctab="cwheel";const pr=ctab==="pair";let h=pr?"":nn?navHead():`<div class="cmp"><h2>People to Compare</h2><p class="sub">Choose the target person, who to compare them with, and from which era. Colours group people by end-times family; initials identify them. The target person always stays visible.</p>${chips()}<h2 class="h2b">Comparative Analysis</h2><p class="sub">Pick a view.</p>`;
   if(!nn)h+=`<div class="tabs btngrid">${[["cwheel","Wheel compare"],["tend","Tendencies"],["heat","Heat map"],["grid","Grid"],["scatter","Position map"],["tree","Family tree"],["combo","Unusual combos"],["read","Reading list"],["labels","Labels"],["topics","Topics"],["bios","Bios"],["churches","Churches"]].map(([k,l])=>`<button data-tab="${k}" class="${ctab===k?'on':''}">${l}</button>`).join("")}</div>`;
-  h+=({cwheel:tabCmpWheel,tend:tabTend,heat:tabHeat,grid:tabGrid,scatter:tabScatter,tree:tabTree,combo:tabCombos,read:tabRead,labels:tabLabels,topics:tabTopics,bios:tabBios,churches:tabChurches})[ctab](vis);
+  h+=({pair:tabPair,cwheel:tabCmpWheel,tend:tabTend,heat:tabHeat,grid:tabGrid,scatter:tabScatter,tree:tabTree,combo:tabCombos,read:tabRead,labels:tabLabels,topics:tabTopics,bios:tabBios,churches:tabChurches})[ctab](vis);
   if(pendingScroll&&pendingScroll.startsWith("opt:")){const o=pendingScroll.slice(4);pendingScroll=null;setTimeout(()=>{const els=[...document.querySelectorAll(`.topt[data-o="${o}"]`)];
     const vis=x=>{const d=x.closest("details");return d?d.offsetParent!==null:x.offsetParent!==null};
     const el=els.find(vis);if(el&&el.closest("details"))el.closest("details").open=true;
     if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1600)}},30)}
   if(pendingScroll){const id=pendingScroll;pendingScroll=null;setTimeout(()=>{let el=document.getElementById(id);if(el&&!el.offsetParent&&/^(bio|top|rt|rp|ch|sch)-/.test(id)){el=document.getElementById(id.replace("-","m-"));if(el)el.open=true}if(el){el.scrollIntoView({behavior:"smooth",block:"start"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1600)}},30)}
-  h+=`<div class="src">Theologian views are summarised from their own writings and statements where available — see the Labels tab for source links, and hover cells for notes. "—" means no view found yet; "No single view" means they don't fit one option or left it open; "N/A" means the question didn't exist in their time. Source dots show how many independent sources were found for a placement.</div></div>`;
+  h+=pr?`<div class="src">Views come from people's own writings and statements where available. "Not found yet" means no view has been found so far. "No single view" means they don't fit one option or left it open. "Not applicable" means the question didn't exist in their time.</div></div>`:`<div class="src">Theologian views are summarised from their own writings and statements where available — see the Labels tab for source links, and hover cells for notes. "—" means no view found yet; "No single view" means they don't fit one option or left it open; "N/A" means the question didn't exist in their time. Source dots show how many independent sources were found for a placement.</div></div>`;
   s.innerHTML=h;markNav()}
 // ================= new layout: sections, menu and settings (off by default; Settings turns it on for this device) =================
-const LAYOUT_KEY="decisionwheel_layout",CVIEWS={cwheel:"Wheel compare",tend:"Tendencies",heat:"Heat map",grid:"Grid",scatter:"Position map",tree:"Family tree",combo:"Unusual combos"},LVIEWS={churches:"Churches",read:"Reading list",labels:"Labels"};
-let lastCmp="cwheel",pickOpen=false;
+const LAYOUT_KEY="decisionwheel_layout",CVIEWS={pair:"Two people",cwheel:"Wheel compare",tend:"Tendencies",heat:"Heat map",grid:"Grid",scatter:"Position map",tree:"Family tree",combo:"Unusual combos"},LVIEWS={churches:"Churches",read:"Reading list",labels:"Labels"};
+let lastCmp="pair",pickOpen=false;
 const newNav=()=>document.documentElement.getAttribute("data-nav")==="new";
 const secOf=()=>view==="wheel"?"wheel":view!=="compare"?"":ctab==="topics"?"topics":ctab==="bios"?"people":CVIEWS[ctab]?"compare":"";
 function markNav(){const k=secOf();document.querySelectorAll("#nh [data-sec]").forEach(b=>{const on=b.dataset.sec===k;b.classList.toggle("on",on);on?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")})}
@@ -1185,7 +1202,7 @@ function menuHTML(){const nn=newNav(),me=PEOPLE.find(p=>p.mine),mode=document.do
 const menuEl=document.getElementById("menu");
 function openMenu(){tip.style.display="none";menuEl.innerHTML=menuHTML();if(!menuEl.open)menuEl.showModal();menuEl.scrollTop=0}
 function openPanel(k){surveyFor=isAdmin?PEOPLE.find(P=>P.self):(PEOPLE.find(p=>p.mine)||null);svPanel=k;setView("survey");if(k==="log")loadLog();window.scrollTo(0,0)}
-function setLayout(on){lsSet(LAYOUT_KEY,on?"new":null);if(on)document.documentElement.setAttribute("data-nav","new");else document.documentElement.removeAttribute("data-nav");wheelEdit=false;setWheelFull(false);document.getElementById("selset").value=wset;rerender();markNav()}
+function setLayout(on){lsSet(LAYOUT_KEY,on?"new":null);if(on){document.documentElement.setAttribute("data-nav","new");lastCmp="pair";if(CVIEWS[ctab])ctab="pair"}else document.documentElement.removeAttribute("data-nav");wheelEdit=false;setWheelFull(false);document.getElementById("selset").value=wset;rerender();markNav()}
 document.addEventListener("click",e=>{if(e.target.closest("[data-menu]")){openMenu();return}
   const n=e.target.closest("#nh [data-sec]");if(n){goSec(n.dataset.sec);return}
   if(e.target===menuEl){menuEl.close();return}
@@ -1341,6 +1358,23 @@ document.getElementById("wedit").onclick=()=>{wheelEdit=!wheelEdit;tip.style.dis
 document.getElementById("vBranch").onclick=()=>setV("branch");document.getElementById("vInline").onclick=()=>setV("inline");
 document.getElementById("selset").onchange=e=>{wset=e.target.value;draw()};
 document.getElementById("selowner").onchange=e=>{owner=PEOPLE[+e.target.value];draw()};
+// ---- the new layout's Compare: two people side by side, topic by topic ----
+let pairF="all";const pairOpen=new Set();
+function tabPair(){if(!cwOther||cwOther===target||!PEOPLE.includes(cwOther))cwOther=(closest(target,1)[0]||{}).Q||PEOPLE.find(P=>P!==target);
+  const A=target,B=cwOther,kind=TOPICS.map((_,i)=>{const a=choice(A,i),b=choice(B,i);return a==null||b==null?"x":a===b?"s":"d"}),n=k=>kind.filter(x=>x===k).length,S=n("s"),D=n("d"),X=n("x");
+  const name=(P,i)=>{const k=choice(P,i);return k==null?`<span class="non">${BLK[blk(P,i).k]}</span>`:esc(optsFor(P,i)[k].s)};
+  const who=(P,i,c)=>{const k=choice(P,i),b=blk(P,i),O=optsFor(P,i),al=alsoOf(P,i),cv=convOf(P,i),nt=k==null?b.n:note(P,i),v=ver(P,i);
+    return `<div><p class="${c}">${esc(P.name)}</p>${k==null?`<p><b>${BLK[b.k]}</b></p>`:`<p><b>${esc(O[k].n)}</b>${inf(P,i)?" (worked out from their wider teaching or church)":""}</p><p>${esc(O[k].d)}</p>`}${nt?`<p class="q">${esc(nt.replace(/^\(inferred\)\s*/i,""))}</p>`:""}${al.length?`<p>Also partly holds: ${al.map(x=>esc(O[x].n)).join(", ")}</p>`:""}${cv&&k!=null?`<p class="q">${cv} out of 5 sure</p>`:""}${k!=null&&!P.user?`<p class="q">${v>=2?"2 or more sources":v?"1 source":"Well known, but not yet source-checked"}</p>`:""}</div>`};
+  const rows=TOPICS.map((T,i)=>{if(pairF!=="all"&&kind[i]!==pairF)return "";const a=choice(A,i),b=choice(B,i),one=kind[i]==="s"&&optsFor(A,i)[a].s===optsFor(B,i)[b].s;
+    return `<details class="prr" data-pr="${i}"${pairOpen.has(i)?" open":""}><summary><b>${esc(T.name)}</b>${one?`<span class="prboth">✓ Both: ${name(A,i)}</span>`:`<span class="pra">${kind[i]==="s"?"✓ ":""}${name(A,i)}</span><span class="prc">${name(B,i)}</span>`}</summary><div class="prd">${who(A,i,"pra")}${who(B,i,"prc")}<div class="btnrow"><button type="button" data-goto="topic:${i}">Read more about this topic</button></div></div></details>`}).join("");
+  const none={s:"There are no topics where they agree.",d:"There are no topics where they differ.",x:"Both have a recorded view on every topic."}[pairF];
+  return `<div class="cmp pr"><div class="nvh"><h2>Compare</h2><span><button type="button" class="mini" id="cwswap">Swap</button><button type="button" class="mini" data-menu="1">More views</button></span></div>
+    <div class="prw"><label><i></i><select id="selcwA" aria-label="First person">${personOpts(A,B)}</select></label><label><i></i><select id="selcw" aria-label="Second person">${personOpts(B,A)}</select></label></div>
+    <div class="prs"><b>${S} <small>of ${S+D}</small></b><div>${S+D?"topics where they agree":"No topics yet where both have a recorded view"}<div class="prb" aria-hidden="true">${'<i class="s"></i>'.repeat(S)}${'<i class="d"></i>'.repeat(D)}${"<i></i>".repeat(X)}</div></div></div>
+    <div class="prf" role="group" aria-label="Which topics to show">${[["all","All",NT],["s","Agree",S],["d","Differ",D],["x","No view",X]].map(([k,l,c])=>`<button type="button" data-prf="${k}" class="${pairF===k?"on":""}" aria-pressed="${pairF===k}">${l} ${c}</button>`).join("")}</div>
+    ${rows||`<p class="prx">${none}</p>`}`}
+s.addEventListener("click",e=>{const b=e.target.closest("[data-prf]");if(b){pairF=b.dataset.prf;renderCompare();s.querySelector(`[data-prf="${pairF}"]`).focus({preventScroll:true})}});
+document.addEventListener("toggle",e=>{const d=e.target.dataset&&e.target.dataset.pr;if(d!=null&&e.target.isConnected)e.target.open?pairOpen.add(+d):pairOpen.delete(+d)},true);
 function tipHTML(i){const T=TOPICS[i],stage2=t>=0.5,pick=choice(owner,i),al=alsoOf(owner,i),cv=convOf(owner,i);
   return `<h4>${esc(T.name)}</h4><p class="q">${esc(T.q)}</p>`+optsFor(owner,i).map((o,k)=>{const d=stage2&&k===pick,a=stage2&&!d&&al.includes(k);return `<p class="o${d?' dec':a?' also':''}"><b>${esc(o.n)}</b>${d?(inf(owner,i)?' — <i>decision (inferred)</i>':' — decision'):a?' — also holds':''}<br>${esc(o.d)}</p>`}).join("")+(stage2&&cv?`<p class="q" style="margin-top:8px">Conviction: ${cv}/5</p>`:"")+`<p class="q" style="margin-top:6px;font-size:12px">Further reading: ${esc(READ[i].ov)}</p>`}
 s.addEventListener("mousemove",e=>{if(view!=="wheel"){tip.style.display="none";return}const g=e.target.closest(".topic");if(!g){tip.style.display="none";return}
@@ -1366,7 +1400,7 @@ s.addEventListener("click",e=>{
   if(e.target.id==="logmore"&&isAdmin){logAll=true;document.getElementById("logbody").innerHTML=logHTML();return}
   if(e.target.id==="svdl"){downloadApp();return}
   if(e.target.id==="svlink"){fileHandle&&!fileOK?reconnectFile():linkFile();return}
-  if(view==="survey"&&e.target.id==="pasteadd"){if(importResponse(document.getElementById("pastetxt").value)){svPanel=null;setView("compare");ctab="cwheel";renderCompare()}return}
+  if(view==="survey"&&e.target.id==="pasteadd"){if(importResponse(document.getElementById("pastetxt").value)){svPanel=null;setView("compare");ctab=newNav()?"pair":"cwheel";renderCompare()}return}
   if(view==="survey"){if(e.target.id==="svsave"){saveSurvey();return}if(e.target.id==="svcancel"){setView("wheel");window.scrollTo({top:0})}
     if(e.target.id==="svexport"){const data=JSON.stringify({version:1,type:"decision-wheel-export",people:serializeUsers(),added:ADDED},null,2);
       const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([data],{type:"application/json"}));a.download="decision-wheel-answers.json";a.click()}
@@ -1376,14 +1410,14 @@ s.addEventListener("click",e=>{
   const er=e.target.closest("[data-era]");if(er){const v=er.dataset.era;if(eraSel.has(v)){if(eraSel.size>1)eraSel.delete(v)}else eraSel.add(v);lsSet("decisionwheel_eras",JSON.stringify([...eraSel]));renderCompare();return}
   const tb=e.target.closest("[data-tab]");if(tb){ctab=tb.dataset.tab;renderCompare();return}
   if(e.target.id==="addperson"){openAdd();return}
-  if(e.target.id==="cwswap"&&cwOther){const a=target;target=cwOther;cwOther=a;target.on=true;renderCompare();return}
+  if(e.target.id==="cwswap"&&cwOther){const a=target;target=cwOther;cwOther=a;target.on=true;renderCompare();if(ctab==="pair")document.getElementById("cwswap").focus({preventScroll:true});return}
   const go=e.target.closest("[data-goto]");if(go){const [w,k]=go.dataset.goto.split(":");
     if(w==="topic"){ctab="topics";topicSimple=false;pendingScroll="top-"+k;renderCompare();return}
     if(w==="church"){ctab="churches";bioSet="people";chSimple=false;pendingScroll="ch-"+k;renderCompare();return}
     if(w==="sbio"){ctab="bios";bioSet="sch";bioSimple=false;lsSet("decisionwheel_bioset","sch");pendingScroll="sch-"+k;renderCompare();return}
     if(w==="tread"){ctab="read";readMode="topic";pendingScroll="rt-"+k;renderCompare();return}
     const P=PEOPLE[+k];P.on=true;
-    if(w==="read"){ctab="read";readMode="person";pendingScroll="rp-"+k}else if(w==="bio"){ctab="bios";bioSet="people";bioSimple=false;pendingScroll="bio-"+k}else{ctab="cwheel";if(P!==target)cwOther=P}
+    if(w==="read"){ctab="read";readMode="person";pendingScroll="rp-"+k}else if(w==="bio"){ctab="bios";bioSet="people";bioSimple=false;pendingScroll="bio-"+k}else{ctab=newNav()?"pair":"cwheel";if(P!==target)cwOther=P}
     renderCompare();return}
   const cw=e.target.closest("[data-cw]");if(cw){cwMode=cw.dataset.cw;renderCompare();return}
   const rm=e.target.closest("[data-rm]");if(rm){readMode=rm.dataset.rm;renderCompare();return}
@@ -1410,8 +1444,8 @@ s.addEventListener("change",e=>{const el=e.target;
     if(el.id==="svimport"&&isAdmin&&el.files[0]){el.files[0].text().then(txt=>{try{importResponse(txt)}catch(err){el.parentElement.insertAdjacentHTML("afterend",'<span class="err"> That file could not be read.</span>')}})}
     return}
   if(el.id==="seltarget"){target=PEOPLE[+el.value];target.on=true;renderCompare()}
-  if(el.id==="selcw"){cwOther=PEOPLE[+el.value];cwOther.on=true;renderCompare()}
-  if(el.id==="selcwA"){target=PEOPLE[+el.value];target.on=true;renderCompare()}
+  if(el.id==="selcw"){cwOther=PEOPLE[+el.value];cwOther.on=true;renderCompare();if(ctab==="pair")document.getElementById("selcw").focus({preventScroll:true})}
+  if(el.id==="selcwA"){target=PEOPLE[+el.value];target.on=true;renderCompare();if(ctab==="pair")document.getElementById("selcwA").focus({preventScroll:true})}
   if(el.id==="seled"){editor=+el.value;renderCompare()}
   if(el.id==="selbible"){bibleSite=el.value;lsSet(BIBLE_KEY,bibleSite);renderCompare();return}
   if(el.id==="readmine"){readMine=el.checked;renderCompare()}
