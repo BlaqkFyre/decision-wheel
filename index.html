@@ -3,8 +3,8 @@
 <title>Decision Wheel</title>
 <script>/* theme: "auto" follows the phone/PC setting; "light", "dark" (charcoal), "bookworm" (parchment, serif) or "lamplight" (leather, dark) is remembered on this device */
 (function(){var m="auto";try{m=localStorage.getItem("decisionwheel_theme")||"auto"}catch(e){}
-  var d=m==="dark"||m==="lamplight"||(m==="auto"&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);
-  document.documentElement.setAttribute("data-theme",d?"dark":"light");document.documentElement.setAttribute("data-mode",m);
+  var d=m==="dark"||m==="lamplight"||/^(green|linen|periscope|midnight|boardroom|techoffice)$/.test(m)||(m==="auto"&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);
+  document.documentElement.setAttribute("data-theme",d?"dark":"light");document.documentElement.setAttribute("data-mode",m);if(/^(paper|scroll|green|linen|modern|contrast|bubblegum|arcticspring|sunflower|olive|periscope|midnight|boardroom|techoffice)$/.test(m))document.documentElement.setAttribute("data-paint","1");else document.documentElement.removeAttribute("data-paint");
   var n=null;try{n=localStorage.getItem("decisionwheel_layout")}catch(e){}
   if(n==="new")document.documentElement.setAttribute("data-nav","new");else document.documentElement.removeAttribute("data-nav")})();</script>
 <meta name="theme-color" content="#0E7C86"><meta name="referrer" content="no-referrer"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Decision Wheel">
@@ -332,6 +332,48 @@ button.addbtn{margin-left:auto;border-radius:10px;padding:8px 12px}
 .tag.schf{border-color:#5B4B8A}
 .schp{margin:3px 0}.schs{font-size:12px}
 .hf2{font-size:10.5px;font-weight:700;border:1px solid var(--line);border-radius:6px;padding:0 4px}
+/* theme styles based on the Lexie and Unmuddle apps. data-paint = one of these is on; the drawings then use the theme colours directly */
+html[data-mode=paper]{--bg:#F6F1E4;--surface:#FFFDF8;--soft:#EAE6D9;--line:#E2DCCF;--ink:#23201B;--muted:#696258;--grey:#7A7369;--teal:#7A4B1E;--tealbg:#7A4B1E;--tealsoft:#E6DBCA;--tealline:#CBB79F;--tealdark:#5C3C1D;--orangebg:#FAE6DA;--toastbg:#23201B;color-scheme:light}
+html[data-mode=scroll]{--bg:#ECDFBB;--surface:#FAF3E0;--soft:#E2D5B2;--line:#CDB98A;--ink:#2E2115;--muted:#665236;--grey:#766346;--teal:#8B3A1A;--tealbg:#8B3A1A;--tealsoft:#DFCAA6;--tealline:#CAA583;--tealdark:#6A3118;--orangebg:#F7E2D0;--toastbg:#2E2115;color-scheme:light}
+html[data-mode=green]{--bg:#13241A;--surface:#1B3123;--soft:#27352B;--line:#3A4C36;--ink:#ECE6D2;--muted:#AEBBA6;--grey:#9BA995;--teal:#C99A3E;--tealbg:#916F2E;--tealsoft:#373C21;--tealline:#534D27;--tealdark:#D5B572;--orangebg:#5B3A2C;--toastbg:#0B0D10;color-scheme:dark}
+html[data-mode=linen]{--bg:#1F2A33;--surface:#273540;--soft:#313C44;--line:#45505A;--ink:#E8EDF0;--muted:#A8B4BD;--grey:#98A3AC;--teal:#D2AD6C;--tealbg:#866E45;--tealsoft:#43443E;--tealline:#5E5847;--tealdark:#DAC39A;--orangebg:#5B3A2C;--toastbg:#0B0D10;color-scheme:dark}
+html[data-mode=modern]{--bg:#EEF1F5;--surface:#FFFFFF;--soft:#E2E6EA;--line:#D3DAE3;--ink:#1C232B;--muted:#5A6571;--grey:#6C7681;--teal:#3A5A8C;--tealbg:#3A5A8C;--tealsoft:#D7DDE7;--tealline:#AFBCD0;--tealdark:#30476A;--orangebg:#F8E6DE;--toastbg:#1C232B;color-scheme:light}
+html[data-mode=contrast]{--bg:#FFFFFF;--surface:#FFFFFF;--soft:#EDEDED;--line:#595959;--ink:#000000;--muted:#2B2B2B;--grey:#444444;--teal:#003F8A;--tealbg:#003F8A;--tealsoft:#DEE6F0;--tealline:#A6BCD6;--tealdark:#00295A;--orangebg:#FCEAE1;--toastbg:#000000;color-scheme:light}
+html[data-mode=bubblegum]{--bg:#FFF0F7;--surface:#FFFFFF;--soft:#F4E4EC;--line:#F2BFDA;--ink:#3A1631;--muted:#7B4A6C;--grey:#8B5E7D;--teal:#C2185B;--tealbg:#C2185B;--tealsoft:#F7D4E3;--tealline:#EAA4C0;--tealdark:#92174C;--orangebg:#FCE6DF;--toastbg:#3A1631;color-scheme:light}
+html[data-mode=arcticspring]{--bg:#E1F0F6;--surface:#FFFFFF;--soft:#D6E5EC;--line:#C4DCE6;--ink:#14303A;--muted:#4A6570;--grey:#5C7680;--teal:#0F704F;--tealbg:#117A55;--tealsoft:#C6E1E1;--tealline:#98C7BE;--tealdark:#115A48;--orangebg:#F4E6DF;--toastbg:#14303A;color-scheme:light}
+html[data-mode=sunflower]{--bg:#FFFAEA;--surface:#FFFFFF;--soft:#F4EEDE;--line:#EFDCA3;--ink:#2E2413;--muted:#6B5A34;--grey:#7D6D4A;--teal:#9A5A00;--tealbg:#9A5A00;--tealsoft:#F2E5CC;--tealline:#DCC298;--tealdark:#744707;--orangebg:#FCE9DC;--toastbg:#2E2413;color-scheme:light}
+html[data-mode=olive]{--bg:#F4F4EC;--surface:#FFFFFA;--soft:#E9E9E1;--line:#D8DBC8;--ink:#25281C;--muted:#5B604D;--grey:#6D7260;--teal:#56692A;--tealbg:#56692A;--tealsoft:#DFE2D3;--tealline:#BDC3A8;--tealdark:#455225;--orangebg:#F9E7DC;--toastbg:#25281C;color-scheme:light}
+html[data-mode=periscope]{--bg:#0F1B2D;--surface:#1A2A40;--soft:#222E3F;--line:#2F4560;--ink:#E6EEF8;--muted:#9FB3C8;--grey:#8EA1B5;--teal:#6CB8FF;--tealbg:#4575A3;--tealsoft:#223A57;--tealline:#305276;--tealdark:#97CBFD;--orangebg:#5B3A2C;--toastbg:#0B0D10;color-scheme:dark}
+html[data-mode=midnight]{--bg:#13151D;--surface:#1D2030;--soft:#262830;--line:#33374D;--ink:#EBE8F4;--muted:#AAA7BE;--grey:#9895AB;--teal:#F2C14E;--tealbg:#8E712E;--tealsoft:#403727;--tealline:#61512E;--tealdark:#F0CF88;--orangebg:#5B3A2C;--toastbg:#0B0D10;color-scheme:dark}
+html[data-mode=boardroom]{--bg:#241512;--surface:#321D18;--soft:#372824;--line:#4D2F27;--ink:#F3E6DC;--muted:#C2A596;--grey:#AF9486;--teal:#4FA97F;--tealbg:#3B7F60;--tealsoft:#2D3328;--tealline:#334938;--tealdark:#88BEA0;--orangebg:#5B3A2C;--toastbg:#0B0D10;color-scheme:dark}
+html[data-mode=techoffice]{--bg:#0C3D42;--surface:#154B4F;--soft:#204E52;--line:#336163;--ink:#E8F8F0;--muted:#A3CECD;--grey:#91BDBC;--teal:#5EEAB0;--tealbg:#347F60;--tealsoft:#1C6058;--tealline:#297A68;--tealdark:#8EEFC6;--orangebg:#5B3A2C;--toastbg:#0B0D10;color-scheme:dark}
+html[data-paint][data-mode] #s svg,html[data-paint][data-mode] .cmp svg{filter:none}
+html[data-paint] #s svg [fill="#fff"],html[data-paint] .cmp svg [fill="#fff"]{fill:var(--bg)}
+html[data-paint] #s svg [fill="#1F2933"],html[data-paint] .cmp svg [fill="#1F2933"]{fill:var(--ink)}
+html[data-paint] #s svg [fill="#52606D"],html[data-paint] .cmp svg [fill="#52606D"]{fill:var(--muted)}
+html[data-paint] #s svg [fill="#9AA3AD"],html[data-paint] .cmp svg [fill="#9AA3AD"]{fill:var(--grey)}
+html[data-paint] #s svg [fill="#0E7C86"],html[data-paint] .cmp svg [fill="#0E7C86"]{fill:var(--teal)}
+html[data-paint] #s svg [fill="#E4E7EB"],html[data-paint] .cmp svg [fill="#E4E7EB"]{fill:var(--line)}
+html[data-paint] #s svg [fill="#D9DEE3"],html[data-paint] .cmp svg [fill="#D9DEE3"]{fill:var(--line)}
+html[data-paint] #s svg [fill="#C9CFD5"],html[data-paint] .cmp svg [fill="#C9CFD5"]{fill:var(--line)}
+html[data-paint] #s svg [fill="#F1F3F5"],html[data-paint] .cmp svg [fill="#F1F3F5"]{fill:var(--soft)}
+html[data-paint] #s svg [fill="#FAFBFC"],html[data-paint] .cmp svg [fill="#FAFBFC"]{fill:var(--soft)}
+html[data-paint] #s svg [stroke="#1F2933"],html[data-paint] .cmp svg [stroke="#1F2933"]{stroke:var(--ink)}
+html[data-paint] #s svg [stroke="#52606D"],html[data-paint] .cmp svg [stroke="#52606D"]{stroke:var(--muted)}
+html[data-paint] #s svg [stroke="#9AA3AD"],html[data-paint] .cmp svg [stroke="#9AA3AD"]{stroke:var(--grey)}
+html[data-paint] #s svg [stroke="#0E7C86"],html[data-paint] .cmp svg [stroke="#0E7C86"]{stroke:var(--teal)}
+html[data-paint] #s svg [stroke="#E4E7EB"],html[data-paint] .cmp svg [stroke="#E4E7EB"]{stroke:var(--line)}
+html[data-paint] #s svg [stroke="#D9DEE3"],html[data-paint] .cmp svg [stroke="#D9DEE3"]{stroke:var(--line)}
+html[data-paint] #s svg [stroke="#C9CFD5"],html[data-paint] .cmp svg [stroke="#C9CFD5"]{stroke:var(--line)}
+html[data-paint] #s svg [stroke="#F1F3F5"],html[data-paint] .cmp svg [stroke="#F1F3F5"]{stroke:var(--soft)}
+html[data-paint] #s svg [stroke="#FAFBFC"],html[data-paint] .cmp svg [stroke="#FAFBFC"]{stroke:var(--soft)}
+html[data-paint] [style*="color:#52606D"],html[data-paint] [style*="color:#9AA3AD"]{color:var(--muted)!important}html[data-paint] [style*="color:#1F2933"]{color:var(--ink)!important}html[data-paint] [style*="color:#0E7C86"]{color:var(--teal)!important}
+html[data-paint] [style*="background:#0E7C86"]{background:var(--tealbg)!important;color:#fff!important}html[data-paint] [style*="background:#fff"]{background:var(--surface)!important}html[data-paint] [style*="background:#F4F5F7"],html[data-paint] [style*="background:#F1F3F5"]{background:var(--soft)!important}html[data-paint] [style*="background:#E3F1F2"]{background:var(--tealsoft)!important}html[data-paint] [style*="background:#E4E7EB"],html[data-paint] [style*="background:#EEF2F4"]{background:var(--line)!important}html[data-paint] [style*="background:#FBE3D7"]{background:var(--orangebg)!important}html[data-paint] [style*="solid #D9DEE3"]{border-color:var(--line)!important}html[data-paint] [style*="solid #1F2933"]{border-color:var(--ink)!important}
+/* initials on light-coloured circles stay dark in every dark theme */
+html[data-theme] .dot[style*="color:#1F2933"],html[data-theme] .bav[style*="color:#1F2933"]{color:#1F2933!important}html[data-paint][data-theme=light] [style*="color:#eb6834"]{color:#A8400F!important}html[data-paint][data-theme=light] .topt .tl{color:var(--teal)}html[data-mode=contrast] [style*="background:#E4E7EB"]{background:#D6D6D6!important}
+html[data-paint] .topt,html[data-paint] .topt+.topt,html[data-paint] #vpop{border-color:var(--tealline)}html[data-paint] input,html[data-paint] select,html[data-paint] textarea{background:var(--surface);color:var(--ink);border-color:var(--line)}html[data-paint] a{color:var(--teal)}html[data-paint] a.vref{color:var(--ink)}html[data-paint] a.btnlink.primary{color:#fff}
+html[data-mode=paper] :is(h2,h3,.rt,.bpn,.nlogo),html[data-mode=scroll] :is(h2,h3,.rt,.bpn,.nlogo),html[data-mode=green] :is(h2,h3,.rt,.bpn,.nlogo),html[data-mode=linen] :is(h2,h3,.rt,.bpn,.nlogo){font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif}
+#menu .thm{display:flex;flex-direction:column;align-items:flex-start;gap:7px;text-align:left;padding:10px 12px}.thsw{display:flex}.thsw i{width:20px;height:20px;border-radius:50%;box-shadow:0 0 0 1.5px var(--grey);margin-right:-5px}
 /* settings / menu panel (both layouts) and the new layout (html[data-nav=new], off by default, chosen in Settings) */
 #gear{padding:9px 11px;min-width:44px}#gear svg,#nh svg{display:block}
 #nh{display:none}
@@ -409,6 +451,7 @@ const SRC="<!doctype html>\n"+document.documentElement.outerHTML;
 
 // ================= setup =================
 const NT=TOPICS.length,MAXO=Math.max(...TOPICS.map(T=>T.opts.length));
+const tint=()=>{const T=document.documentElement.hasAttribute("data-paint")&&/^#(..)(..)(..)$/.exec(getComputedStyle(document.documentElement).getPropertyValue("--teal").trim());return T?T.slice(1).map(x=>parseInt(x,16)).join(","):"14,124,134"};
 const TEAL="#0E7C86",GREY="#9AA3AD",INK="#1F2933",MUTED="#52606D";
 const L=(a,b,t)=>a+(b-a)*t, f=n=>n.toFixed(1);
 const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
@@ -783,7 +826,7 @@ function tabGrid(vis){const nv=vis.length;
   TOPICS.forEach((T,i)=>{h+=`<div class="tn">${esc(T.name)}</div>`;
     const ans=vis.filter(P=>choice(P,i)!=null),counts=T.opts.map((_,k)=>vis.filter(P=>choice(P,i)===k).length);
     for(let k=0;k<MAXO;k++){if(k>=T.opts.length){h+=`<div></div>`;continue}
-      const who=vis.filter(P=>choice(P,i)===k),frac=nv?who.length/nv:0,bg=who.length?`rgba(14,124,134,${(0.07+0.28*frac).toFixed(2)})`:"transparent";
+      const who=vis.filter(P=>choice(P,i)===k),frac=nv?who.length/nv:0,bg=who.length?`rgba(${tint()},${(0.07+0.28*frac).toFixed(2)})`:"transparent";
       const tt=`${T.opts[k].n}: ${T.opts[k].d}\n`+(who.length?who.map(P=>P.name+(note(P,i)?" — "+note(P,i):"")).join("\n"):"No one");
       h+=`<div class="cell" data-i="${i}" data-k="${k}" style="background:${bg}" title="${esc(tt)}"><div class="on">${esc(T.opts[k].s)}</div><div class="ds">${who.map(P=>dotH(P)).join("")}</div></div>`}
     const un=vis.filter(P=>choice(P,i)==null),mx=Math.max(...counts);
@@ -903,7 +946,7 @@ function tabCmpWheel(vis){
         if(isB)o+=`<circle cx="${f(x)}" cy="${f(y)}" r="16" fill="none" stroke="${OC}" stroke-width="3.5"/>`;
       }else{
         const share0=answered?counts[k]/answered:0,r=counts[k]?8+share0*9:6,share=answered?counts[k]/answered:0;
-        o+=`<circle cx="${f(x)}" cy="${f(y)}" r="${f(r)}" fill="${counts[k]?`rgba(14,124,134,${(0.25+0.75*share).toFixed(2)})`:'#fff'}" stroke="${counts[k]?TEAL:'#C9CFD5'}" stroke-width="2"/>`;
+        o+=`<circle cx="${f(x)}" cy="${f(y)}" r="${f(r)}" fill="${counts[k]?`rgba(${tint()},${(0.25+0.75*share).toFixed(2)})`:'#fff'}" stroke="${counts[k]?TEAL:'#C9CFD5'}" stroke-width="2"/>`;
         if(counts[k])o+=`<text x="${f(x)}" y="${f(y+4)}" text-anchor="middle" font-size="11" font-weight="700" fill="${share>.45?'#fff':INK}">${counts[k]}</text>`;
         if(isA)o+=`<circle cx="${f(x)}" cy="${f(y)}" r="${f(r+5)}" fill="none" stroke="${INK}" stroke-width="2.5"/>`;
       }});
@@ -1115,7 +1158,7 @@ function menuHTML(){const nn=newNav(),me=PEOPLE.find(p=>p.mine),mode=document.do
     <h3>Ways to compare</h3><div class="mgrid">${Object.entries(CVIEWS).map(x=>b(...x)).join("")}</div>
     <h3>Look things up</h3><div class="mgrid">${Object.entries(LVIEWS).map(x=>b(...x)).join("")}<button type="button" data-m="scholars">Scholars</button></div>`;
   h+=`<h3>Layout</h3><button type="button" class="msw" role="switch" aria-checked="${nn}" data-m="layout"><span>New layout<small>Four sections and one menu. Remembered on this device.</small></span><span class="sw"></span></button>
-    <h3>Colours</h3><div class="mgrid">${MODES.map(m=>`<button type="button" data-mode-set="${m}" aria-pressed="${m===mode}"${m===mode?' class="on"':""}>${MODE_LABEL[m]}</button>`).join("")}</div>`;
+    <h3>Colours</h3><div class="mgrid">${MODES.map(m=>`<button type="button" data-mode-set="${m}" aria-pressed="${m===mode}"${m===mode?' class="on"':""}>${MODE_LABEL[m]}</button>`).join("")}</div>${["Book styles","Colour styles"].map(g=>`<h3>${g}</h3><div class="mgrid">${THEMES.filter(x=>x[3]===g).map(x=>`<button type="button" class="thm${x[0]===mode?" on":""}" data-mode-set="${x[0]}" aria-pressed="${x[0]===mode}"><span class="thsw" aria-hidden="true">${x[4].map(c=>`<i style="background-color:${c}"></i>`).join("")}</span>${x[1]}</button>`).join("")}</div>`).join("")}`;
   if(isAdmin)h+=`<h3>Admin</h3><p class="mnote">${ADMIN_CFG?"This device is signed in and stays signed in until you lock it.":"Setup mode: no passphrase is set in this copy."}</p><div class="mgrid"><button type="button" data-m="log">Changelog</button><button type="button" data-m="paste">Paste a response</button><button type="button" data-m="add">Add a person</button><button type="button" data-m="admin">All admin tools</button>${ADMIN_CFG?'<button type="button" data-m="lock">Lock this device</button>':""}</div>`;
   else if(ADMIN_CFG)h+=`<h3>Admin</h3><button type="button" data-m="login" style="width:100%">Admin sign-in</button>`;
   return h+`</div>`}
@@ -1558,12 +1601,16 @@ function addClick(e){const b=e.target.closest("[data-a]");if(e.target===addBox){
   if(a==="remove"){const x=ADDED.find(y=>y.name===b.dataset.n);if(x){x.removed=true;x.saved=Date.now();applyAdded();saveAdded();renderQueue()}}}
 // ---- light / dark (charcoal) switch ----
 const THEME_KEY="decisionwheel_theme",MODES=["auto","light","dark","bookworm","lamplight"],MODE_LABEL={auto:"◐ Auto",light:"☀ Light",dark:"☾ Dark",bookworm:"📖 BookWorm",lamplight:"🕯 LampLight"};
-function applyTheme(){let m=document.documentElement.getAttribute("data-mode")||"auto";if(!MODE_LABEL[m]){m="auto";document.documentElement.setAttribute("data-mode",m)}
-  const dark=m==="dark"||m==="lamplight"||(m==="auto"&&matchMedia("(prefers-color-scheme: dark)").matches);
+// styles from the Lexie and Unmuddle apps: [id, name, tone, group, swatches (page, panel, accent)]
+const THEMES=[["paper","Paper","light","Book styles",["#F6F1E4","#FFFDF8","#7A4B1E"]],["scroll","Scroll","light","Book styles",["#ECDFBB","#FAF3E0","#8B3A1A"]],["green","Green leather","dark","Book styles",["#13241A","#27352B","#C99A3E"]],["linen","Book cloth","dark","Book styles",["#1F2A33","#313C44","#D2AD6C"]],["modern","Modern","light","Book styles",["#EEF1F5","#FFFFFF","#3A5A8C"]],["contrast","High contrast","light","Book styles",["#FFFFFF","#FFFFFF","#003F8A"]],["bubblegum","Bubblegum","light","Colour styles",["#FFF0F7","#FFFFFF","#C2185B"]],["arcticspring","ArcticSpring","light","Colour styles",["#E1F0F6","#FFFFFF","#0F704F"]],["sunflower","Sunflower Field","light","Colour styles",["#FFFAEA","#FFFFFF","#9A5A00"]],["olive","Olive Grove","light","Colour styles",["#F4F4EC","#FFFFFA","#56692A"]],["periscope","Periscope","dark","Colour styles",["#0F1B2D","#222E3F","#6CB8FF"]],["midnight","Midnight Gold","dark","Colour styles",["#13151D","#262830","#F2C14E"]],["boardroom","Club Room","dark","Colour styles",["#241512","#372824","#4FA97F"]],["techoffice","Pine Terminal","dark","Colour styles",["#0C3D42","#204E52","#5EEAB0"]]];
+const themeOf=m=>THEMES.find(x=>x[0]===m),modeName=m=>themeOf(m)?"◐ "+themeOf(m)[1]:MODE_LABEL[m];
+function applyTheme(){let m=document.documentElement.getAttribute("data-mode")||"auto";const T=themeOf(m);if(!MODE_LABEL[m]&&!T){m="auto";document.documentElement.setAttribute("data-mode",m)}
+  if(T)document.documentElement.setAttribute("data-paint","1");else document.documentElement.removeAttribute("data-paint");
+  const dark=T?T[2]==="dark":m==="dark"||m==="lamplight"||(m==="auto"&&matchMedia("(prefers-color-scheme: dark)").matches);
   document.documentElement.setAttribute("data-theme",dark?"dark":"light");
-  const b=document.getElementById("theme");b.textContent=MODE_LABEL[m];b.title="Colour mode: "+m+" (tap to change)";
-  const mt=document.querySelector('meta[name="theme-color"]');if(mt)mt.content=m==="bookworm"?"#7B2D26":m==="lamplight"?"#251A13":dark?"#2A2C30":"#0E7C86"}
-function setMode(n){document.documentElement.setAttribute("data-mode",n);lsSet(THEME_KEY,n);applyTheme()}
+  const b=document.getElementById("theme");b.textContent=T?"◐ Theme":MODE_LABEL[m];b.title="Colour mode: "+modeName(m).replace(/^\S+ /,"")+" (tap to change; more in Settings)";
+  const mt=document.querySelector('meta[name="theme-color"]');if(mt)mt.content=T?T[4][0]:m==="bookworm"?"#7B2D26":m==="lamplight"?"#251A13":dark?"#2A2C30":"#0E7C86"}
+function setMode(n){document.documentElement.setAttribute("data-mode",n);lsSet(THEME_KEY,n);applyTheme();if(view!=="survey")rerender()}
 document.getElementById("theme").onclick=()=>{const m=document.documentElement.getAttribute("data-mode")||"auto";
   const n=MODES[(MODES.indexOf(m)+1)%MODES.length];setMode(n);toast("Colour mode: "+MODE_LABEL[n].replace(/^\S+ /,""))};
 try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",applyTheme)}catch(e){}
