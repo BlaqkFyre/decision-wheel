@@ -410,6 +410,10 @@ html:is([data-mode=bookworm],[data-mode=paper],[data-mode=scroll],[data-mode=sun
 .prd{padding:0 4px 18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.prd>div{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.5}.prd p{margin:0 0 6px}.prd p:last-child{margin:0}.prd .pra{color:var(--tealdark)}.prd .q{color:var(--muted)}.prd .btnrow{grid-column:1/-1;background:none;padding:0}.prd .btnrow button{min-height:42px;border-radius:10px;padding:0 16px}
 .prx{color:var(--muted);padding:18px 4px;margin:0;border-top:1px solid var(--line)}
 @media(max-width:640px){.prr summary{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 20px}.prr summary b{grid-column:1/3}.prr summary::after{grid-column:3}.prboth{grid-column:1/3}.prd{grid-template-columns:minmax(0,1fr)}.prs>div{flex-basis:150px}}
+/* sort switch and count ring on Topics and People (sortRow, ring) */
+.srt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:0 0 12px}.srt label{font-size:14px;color:var(--muted);max-width:100%}.srt select{min-height:42px;margin-left:6px;padding:0 8px;border-radius:10px;font-size:16px;max-width:240px}.srn{font-size:12.5px;color:var(--muted)}.sgrp{grid-column:1/-1;margin:14px 0 6px!important;font-size:17px}.ring.pc{font-size:10px;letter-spacing:-.02em}
+.ring{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle closest-side,var(--bg) 76%,transparent 79%),conic-gradient(var(--teal) calc(var(--p)*1%),var(--line) 0);color:var(--ink);font-size:12.5px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
+.scard h3 .ring{margin-left:auto}.scard h3:has(.ring){display:flex;align-items:center;gap:8px}.scard h3:has(.ring) .tnum{margin-right:0;flex:none}
 /* settings / menu panel (both layouts) and the new layout (html[data-nav=new], off by default, chosen in Settings) */
 #gear{padding:9px 11px;min-width:44px}#gear svg,#nh svg{display:block}
 #nh{display:none}
@@ -1060,22 +1064,42 @@ function tabChurches(vis){const P=target,vs=vSwitch("ch",chSimple);
     mob+=`<details class="bpill" id="chm-${ci}"><summary><span class="bav tnumbig">${ci+1}</span><span class="bpm"><span class="bpn">${esc(C.n)}</span><span class="bps">${esc((C.br||[]).map(B=>B.n).join(" · ")||"No branches listed")}${cnt}</span></span><span class="bchev">›</span></summary><div class="bbody">${body}</div></details>`});
   return h+desk+`</div>`+mob+`</div>`}
 
+// ---- sorting on Topics and People: off until someone picks one, then remembered per device. The ring shows the value being sorted by ----
+const SORTS={t:{order:["Usual order","n"],most:["Most people recorded","n"],few:["Fewest people recorded","n"],az:["A to Z","n"],agree:["Most agreed on","a"],split:["Most divided","a"]},
+  p:{list:["Usual order","n"],most:["Most topics recorded","n"],few:["Fewest topics recorded","n"],az:["A to Z","n"],like:["Most like","l"],church:["Church family","n"],end:["End-times view","n"],old:["Earliest born first","n"]}};
+const sortSaved=k=>{const v=lsGet("decisionwheel_sort_"+k);return SORTS[k][v]?v:Object.keys(SORTS[k])[0]};
+let sortBy={t:sortSaved("t"),p:sortSaved("p")};
+const nTopics=P=>TOPICS.filter((_,i)=>choice(P,i)!=null).length,realPeople=()=>PEOPLE.filter(Q=>!Q.added),holdN=(i,L)=>TOPICS[i].opts.map((_,k)=>L.filter(Q=>choice(Q,i)===k).length),sum=L=>L.reduce((a,b)=>a+b,0);
+function topicOrder(){const by=sortBy.t,H=TOPICS.map((_,i)=>holdN(i,realPeople())),n=H.map(sum),top=H.map((h,i)=>n[i]?Math.max(...h)/n[i]:0),L=TOPICS.map((_,i)=>i);
+  const f={most:(a,b)=>n[b]-n[a],few:(a,b)=>n[a]-n[b],az:(a,b)=>byName(TOPICS[a],TOPICS[b]),agree:(a,b)=>top[b]-top[a],split:(a,b)=>top[a]-top[b]}[by];return f?L.sort((a,b)=>f(a,b)||a-b):L}
+const mainChurch=P=>{const c=churchesOf(P),x=c.find(y=>y.s==="m")||c[0];return x?x.ci:999},bornIn=P=>{const m=/\d{3,4}/.exec((BIO[P.name]||{}).life||"");return m&&!/active/.test(BIO[P.name].life)?+m[0]:9999},famNo=P=>FAM.indexOf(fam(P));
+function sortPeople(L){const by=sortBy.p;if(by==="list")return L;const n=new Map(L.map(P=>[P,nTopics(P)])),m=new Map(L.map(P=>[P,P===target?{f:2,n:NT}:sim(target,P)])),lk=P=>m.get(P).n>=5?m.get(P).f:m.get(P).f-2;
+  const f={most:(a,b)=>n.get(b)-n.get(a),few:(a,b)=>n.get(a)-n.get(b),like:(a,b)=>lk(b)-lk(a)||m.get(b).n-m.get(a).n,church:(a,b)=>mainChurch(a)-mainChurch(b),end:(a,b)=>famNo(a)-famNo(b),old:(a,b)=>bornIn(a)-bornIn(b)}[by]||(()=>0);
+  return [...L].sort((a,b)=>f(a,b)||byName(a,b))}
+const peopleGroup=P=>sortBy.p==="church"?(CHURCHES[mainChurch(P)]||{n:"No church family recorded"}).n:sortBy.p==="end"?fam(P).n:"";
+const grpHead=(P,Q)=>{const g=peopleGroup(P);return g&&(!Q||peopleGroup(Q)!==g)?`<h3 class="sgrp">${esc(g)}</h3>`:""};
+const ring=(n,of,what,pct)=>{const p=of?Math.round(100*n/of):0,l=`${n} of ${of} ${what} (${p}%)`;return `<span class="ring${pct?" pc":""}" style="--p:${p}" role="img" aria-label="${esc(l)}" title="${esc(l)}">${pct?(of?p+"%":"–"):n}</span>`};
+const topicRing=i=>{const h=holdN(i,realPeople()),n=sum(h);return SORTS.t[sortBy.t][1]==="a"?ring(Math.max(...h),n,"people with a recorded view hold the most common one",1):ring(n,realPeople().length,"people have a recorded view")};
+const personRing=P=>{if(sortBy.p==="like"&&P!==target){const m=sim(target,P);return ring(m.v,m.n,`topics agree with ${target.name}`,1)}return ring(nTopics(P),NT,"topics have a recorded view")};
+const sortRow=(k,note)=>`<div class="srt"><label>Sort by <select data-sort="${k}">${Object.entries(SORTS[k]).map(([v,[l]])=>`<option value="${v}"${sortBy[k]===v?" selected":""}>${esc(v==="like"?l+" "+target.name:l)}</option>`).join("")}</select></label><span class="srn">${note}</span></div>`;
+const sortTopics=()=>sortRow("t",SORTS.t[sortBy.t][1]==="a"?"Ring: share of people who hold the most common view.":"Ring: how many people have a recorded view."),
+  sortBios=()=>sortRow("p",sortBy.p==="like"?`Ring: how often they agree with ${esc(target.name)}. Fewer than 5 topics in common are listed last.`:`Ring: how many of the ${NT} topics have a recorded view.`+(sortBy.p==="old"?" People without a birth date are listed last.":""));
 let topicSimple=(()=>{const v=lsGet("decisionwheel_topicview");return v!=="full"})();
 function tabTopicsSimple(){const P=target,ALLP=PEOPLE.filter(Q=>!Q.added);
   let h=`<div class="simgrid">`;
-  TOPICS.forEach((T,i)=>{const hold=T.opts.map((o,k)=>ALLP.filter(Q=>choice(Q,i)===k).length),nv=hold.reduce((a,b)=>a+b,0),c=choice(P,i);
-    h+=`<div class="scard" id="stop-${i}"><h3><span class="tnum">${i+1}</span>${esc(T.name)}</h3><div class="sq">${esc(T.q)}</div>
+  topicOrder().forEach(i=>{const T=TOPICS[i],hold=T.opts.map((o,k)=>ALLP.filter(Q=>choice(Q,i)===k).length),nv=hold.reduce((a,b)=>a+b,0),c=choice(P,i);
+    h+=`<div class="scard" id="stop-${i}"><h3><span class="tnum">${i+1}</span>${esc(T.name)}${topicRing(i)}</h3><div class="sq">${esc(T.q)}</div>
       ${T.opts.map((o,k)=>`<div class="sopt${k===c?" mine":""}"><div class="sn"><span>${esc(o.n)}${k===c?` ✓`:""}</span><span class="scnt">${hold[k]} ${hold[k]===1?"person":"people"}</span></div><div class="sd">${esc(o.d)}</div><div class="sbar"><i style="width:${nv?Math.round(100*hold[k]/nv):0}%"></i></div></div>`).join("")}
       <div class="tmut" style="font-size:12px;margin-top:8px">${nv} of ${ALLP.length} people have a recorded view${c!=null?` · ✓ = ${esc(P.name)}'s view`:""}</div>
       <button class="lnk sfull" data-tfull="${i}">Full topic page →</button></div>`});
   return h+`</div>`}
 function tabTopics(vis){const P=target;
-  const sw=`<div class="tabs" style="margin-top:0"><button class="mini${topicSimple?" on":""}" data-ts="1">Simple view</button><button class="mini${!topicSimple?" on":""}" data-ts="0">Full view</button></div>`;
+  const sw=`<div class="tabs" style="margin-top:0"><button class="mini${topicSimple?" on":""}" data-ts="1">Simple view</button><button class="mini${!topicSimple?" on":""}" data-ts="0">Full view</button></div>`+sortTopics();
   if(topicSimple)return sw+`<p class="sub">Each topic at a glance: the question, the main views, and how many people in the app hold each (all eras). Switch to Full view for verses, churches, debates and who holds what.</p>`+tabTopicsSimple();
   let h=sw+`<p class="sub">A page for each topic: what it's about, the main debates, and for each view the verses its supporters use, the verses critics raise, which churches typically hold it, who in this app holds it, and which other views usually go with it. Tags show ${esc(P.name)}'s view. </p><p class="sub">Open verses in <select class="selref" id="selbible">${Object.entries(BIBLES).map(([k,l])=>`<option value="${k}"${k===bibleSite?" selected":""}>${l}</option>`).join("")}</select> — all in the NET Bible. <span class="tmut">Hover a verse (or tap it on a phone) to read it here; "Read all in STEP" opens every verse in a list together.</span></p><p class="sub" style="font-size:12px">Summaries are general reference and haven't yet been individually checked against sources. "Held by" and "Often held with" are worked out from the people in this app in the chosen era(s), so they change as people are added.</p>`;
   let desk=`<div class="rl tdesk">`,mob=`<div class="bio-mob">`;
   const ALLP=PEOPLE.filter(Q=>!Q.added);
-  TOPICS.forEach((T,i)=>{const I=TINFO[i]||{o:[]},c=choice(P,i),al=alsoOf(P,i),nv=ALLP.filter(Q=>choice(Q,i)!=null).length,cntTxt=`${nv} of ${ALLP.length} people have a recorded view`;
+  topicOrder().forEach(i=>{const T=TOPICS[i],I=TINFO[i]||{o:[]},c=choice(P,i),al=alsoOf(P,i),nv=ALLP.filter(Q=>choice(Q,i)!=null).length,cntTxt=`${nv} of ${ALLP.length} people have a recorded view`;
     const opts=T.opts.map((o,k)=>{const X=I.o[k]||{},tag=c==null?"":k===c?`<span class="rtag dec">${esc(P.name)}'s view</span>`:al.includes(k)?'<span class="rtag also">Also holds</span>':"";
       const holders=PEOPLE.filter(Q=>choice(Q,i)===k&&eraOK(Q)),hw=heldWith(i,k);
       return `<div class="topt" data-o="${i}-${k}"><div class="toh"><b>${esc(o.n)}</b> ${tag}</div><div class="tod">${esc(o.d)}${esc(oldNote(i,k)&&oldNote(i,k).slice(1)+".")}</div>
@@ -1090,7 +1114,7 @@ function tabTopics(vis){const P=target;
       <div class="ro bbtns"><button class="lnk" data-goto="tread:${i}">Reading list →</button></div>`;
     const yours=c==null?"":` · ${esc(P.name)}: ${esc(optsFor(P,i)[c].s)}`;
     desk+=`<div class="rcard" id="top-${i}"><div class="rt" style="display:flex;align-items:center;gap:6px"><span class="tnum">${i+1}</span>${esc(T.name)}<span class="tcount" title="All eras, including survey users">${cntTxt}</span></div><div class="rov">${esc(T.q)}</div>${body}</div>`;
-    mob+=`<details class="bpill" id="topm-${i}"><summary><span class="bav tnumbig">${i+1}</span><span class="bpm"><span class="bpn">${esc(T.name)}</span><span class="bps">${esc(T.opts.map(o=>o.s).join(" · "))}${yours}</span></span><span class="bchev">›</span></summary><div class="bbody"><div class="rov">${esc(T.q)}</div><div class="tcount" style="margin:0 0 6px">${cntTxt}</div>${body}</div></details>`});
+    mob+=`<details class="bpill" id="topm-${i}"><summary><span class="bav tnumbig">${i+1}</span><span class="bpm"><span class="bpn">${esc(T.name)}</span><span class="bps">${esc(T.opts.map(o=>o.s).join(" · "))}${yours}</span></span>${topicRing(i)}<span class="bchev">›</span></summary><div class="bbody"><div class="rov">${esc(T.q)}</div><div class="tcount" style="margin:0 0 6px">${cntTxt}</div>${body}</div></details>`});
   return h+desk+`</div>`+mob+`</div>`}
 // ---- Scholars & academics (data/scholars.js): shown in their own section of Bios and Churches, not on the wheel ----
 const SCH=typeof SCHOLARS!=="undefined"?SCHOLARS:[],SCH_AFF=typeof SCHOLAR_AFF!=="undefined"?SCHOLAR_AFF:[];
@@ -1125,9 +1149,9 @@ function tabScholarAff(){let h=`<p class="sub">The scholars' faith background an
 let bioSimple=(()=>lsGet("decisionwheel_bioview")!=="full")(),chSimple=(()=>lsGet("decisionwheel_chview")!=="full")();
 const vSwitch=(k,on)=>`<div class="tabs" style="margin-top:0"><button class="mini${on?" on":""}" data-vs="${k}:1">Simple view</button><button class="mini${!on?" on":""}" data-vs="${k}:0">Full view</button></div>`;
 const fullBtn=(k,id,l)=>`<button class="lnk sfull" data-vfull="${k}:${id}">${l} →</button>`;
-function bioSimpleCards(vis){return `<div class="simgrid">${vis.map(P=>{const B=BIO[P.name]||{},k=PEOPLE.indexOf(P),n=TOPICS.filter((_,i)=>choice(P,i)!=null).length;
+function bioSimpleCards(vis){return `<div class="simgrid">${vis.map((P,q)=>{const B=BIO[P.name]||{},k=PEOPLE.indexOf(P),n=nTopics(P);
   const badges=`${P.user?'<span class="new usr">user</span>':''}${P.scholar?'<span class="new sch">scholar</span>':''}`;
-  return `<div class="scard" id="sbio-${k}"><h3>${dotH(P)}${esc(P.name)}${badges}</h3><div class="sq">${esc(B.life||(P.user?"Survey user":""))} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")}${P.church?" · "+esc(P.church):""}</div>
+  return grpHead(P,vis[q-1])+`<div class="scard" id="sbio-${k}"><h3>${dotH(P)}<span>${esc(P.name)}${badges}</span>${personRing(P)}</h3><div class="sq">${esc(B.life||(P.user?"Survey user":""))} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")}${P.church?" · "+esc(P.church):""}</div>
     ${B.known?`<div class="sopt"><div class="sd" style="margin:0">${esc(B.known)}</div></div>`:""}
     <div class="sopt"><div class="sn"><span>Beliefs recorded</span><span class="scnt">${n} of ${NT} topics</span></div><div class="sbar"><i style="width:${Math.round(100*n/NT)}%"></i></div></div>
     ${fullBtn("bio",k,"Full bio")}</div>`}).join("")}</div>`}
@@ -1141,12 +1165,12 @@ function chSimpleCards(){return `<div class="simgrid">${CHURCHES.map((C,ci)=>{co
     ${fullBtn("ch",ci,"Full page")}</div>`}).join("")}</div>`}
 function schAffSimpleCards(){return `<div class="simgrid">${SCH_AFF.map(G=>{const L=SCH.filter(S=>S.aff&&S.aff.group===G.id).sort(byName);if(!L.length)return "";
   return `<div class="scard"><h3>${esc(G.n)}</h3><div class="sq">${esc(G.about)}</div><div class="sopt"><div class="sn"><span>Scholars</span><span class="scnt">${L.length}</span></div><div class="sd">${L.map(S=>esc(S.name)).join(", ")}</div></div>${fullBtn("cha","0","Full view")}</div>`}).join("")}</div>`}
-function tabBios(vis){const vs=vSwitch("bio",bioSimple);
+function tabBios(vis){const vs=vSwitch("bio",bioSimple);vis=sortPeople(vis);
   if(bioSet==="sch")return vs+schSwitch()+(bioSimple?`<p class="sub">Each scholar at a glance. Switch to Full view for positions, critics, works and sources.</p>`+schSimpleCards():tabScholars());
-  if(bioSimple)return vs+schSwitch()+`<p class="sub">Each person shown at a glance: dates, era, church, what they're known for and how many topics have a recorded view. Switch to Full view for beliefs, churches, critics and links.</p>`+bioSimpleCards(vis);
-  let h=vs+schSwitch()+`<p class="sub">A short profile for each person shown. Beliefs and tags come from their placements in this app; hover the heat map for sources. Controversies are listed only where widely reported. <i>Italic</i> beliefs are inferred (from their church or wider teaching) rather than stated by the person.</p>`;
+  if(bioSimple)return vs+schSwitch()+sortBios()+`<p class="sub">Each person shown at a glance: dates, era, church, what they're known for and how many topics have a recorded view. Switch to Full view for beliefs, churches, critics and links.</p>`+bioSimpleCards(vis);
+  let h=vs+schSwitch()+sortBios()+`<p class="sub">A short profile for each person shown. Beliefs and tags come from their placements in this app; hover the heat map for sources. Controversies are listed only where widely reported. <i>Italic</i> beliefs are inferred (from their church or wider teaching) rather than stated by the person.</p>`;
   let desk=`<div class="rl bio-desk">`,mob=`<div class="bio-mob">`;
-  vis.forEach(P=>{const B=BIO[P.name]||{},L=labels(P),k=PEOPLE.indexOf(P),F=fam(P);
+  vis.forEach((P,q)=>{const gh=grpHead(P,vis[q-1]);desk+=gh;mob+=gh;const B=BIO[P.name]||{},L=labels(P),k=PEOPLE.indexOf(P),F=fam(P);
     const held=TOPICS.map((T,i)=>{const c=choice(P,i);return c==null?null:`<span class="tag pp${inf(P,i)?" inf":""}" data-pp="view" data-v="${i},${c}">${esc(TSHORT[i])}: ${esc(optsFor(P,i)[c].s)}</span>`}).filter(Boolean);
     const sub=`${esc(B.life||(P.user?"Survey user":""))} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")} · ${esc(F.n)}${P.church?" · "+esc(P.church):""}`;
     const list=(arr)=>(Array.isArray(arr)?arr:[[String(arr),""]]).map(([t,u])=>`<div>• ${esc(t)}${u?` <a href="${esc(u)}" target="_blank" rel="noopener" class="blink us">source</a>`:""}</div>`).join("");
@@ -1164,7 +1188,7 @@ function tabBios(vis){const vs=vSwitch("bio",bioSimple);
     const badges=`${P.modern?'<span class="new">modern</span>':''}${P.user?'<span class="new usr">user</span>':''}${P.added?'<span class="new torsch">to research</span>':''}${P.scholar?'<span class="new sch">scholar</span>':''}`;
     desk+=`<div class="rcard" id="bio-${k}"><div class="rt" style="display:flex;align-items:center;gap:8px">${dotH(P)}${esc(P.name)}${badges}</div><div class="rov">${sub}</div>${body}</div>`;
     const line=B.spec||B.known||(P.user?(P.church||"Survey user"):"");
-    mob+=`<details class="bpill" id="biom-${k}"><summary><span class="bav" style="background:${F.col};color:${F.fg}">${esc(ini(P.name))}</span><span class="bpm"><span class="bpn">${esc(P.name)}${badges}</span><span class="bps">${esc(B.life||"")}${B.life&&line?" · ":""}${esc(line)}</span></span><span class="bchev">›</span></summary><div class="bbody"><div class="rov">${sub}</div>${body}</div></details>`});
+    mob+=`<details class="bpill" id="biom-${k}"><summary><span class="bav" style="background:${F.col};color:${F.fg}">${esc(ini(P.name))}</span><span class="bpm"><span class="bpn">${esc(P.name)}${badges}</span><span class="bps">${esc(B.life||"")}${B.life&&line?" · ":""}${esc(line)}</span></span>${personRing(P)}<span class="bchev">›</span></summary><div class="bbody"><div class="rov">${sub}</div>${body}</div></details>`});
   return h+desk+`</div>`+mob+`</div>`}
 function renderCompare(){const nn=newNav(),vis=nn&&ctab==="bios"?PEOPLE.filter(eraOK):visible();if(nn&&CVIEWS[ctab])lastCmp=ctab;
   if(!nn&&ctab==="pair")ctab="cwheel";const pr=ctab==="pair";let h=pr?"":nn?navHead():`<div class="cmp"><h2>People to Compare</h2><p class="sub">Choose the target person, who to compare them with, and from which era. Colours group people by end-times family; initials identify them. The target person always stays visible.</p>${chips()}<h2 class="h2b">Comparative Analysis</h2><p class="sub">Pick a view.</p>`;
@@ -1444,6 +1468,7 @@ s.addEventListener("change",e=>{const el=e.target;
     if(el.id==="svimport"&&isAdmin&&el.files[0]){el.files[0].text().then(txt=>{try{importResponse(txt)}catch(err){el.parentElement.insertAdjacentHTML("afterend",'<span class="err"> That file could not be read.</span>')}})}
     return}
   if(el.id==="seltarget"){target=PEOPLE[+el.value];target.on=true;renderCompare()}
+  if(el.dataset.sort){const k=el.dataset.sort;sortBy[k]=el.value;lsSet("decisionwheel_sort_"+k,el.value);renderCompare();s.querySelector(`[data-sort="${k}"]`).focus({preventScroll:true});return}
   if(el.id==="selcw"){cwOther=PEOPLE[+el.value];cwOther.on=true;renderCompare();if(ctab==="pair")document.getElementById("selcw").focus({preventScroll:true})}
   if(el.id==="selcwA"){target=PEOPLE[+el.value];target.on=true;renderCompare();if(ctab==="pair")document.getElementById("selcwA").focus({preventScroll:true})}
   if(el.id==="seled"){editor=+el.value;renderCompare()}
