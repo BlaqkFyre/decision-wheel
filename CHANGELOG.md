@@ -81,9 +81,16 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-28 | `de741a0` | Add a new logo and tab icon | A wheel of choices with one picked out in gold. It's the browser tab icon, the home screen icon and the logo in the New layout, where it follows the chosen colour theme |
 | 2026-12-28 | `c936466` | Move Piper to Gap / other and add a note on Adeyemo | Piper moves from Old earth to Gap / other on Creation, marked inferred, from his own words. Adeyemo stays Exclusivist on Missions, with a note about his remark on those who never hear |
 | 2026-12-28 | `caacf5c` | Make the new layout easier to use | New layout only. Search for people, topics, views and churches, using everyday words. A short welcome for first-time visitors. Menu items say what they do, and colour styles are tucked under More styles. Topics and People open with one compact tool bar and a Find a person box. Anyone's wheel can be shown, not only survey users'. A Compare button on each person. Bigger buttons. The Back button steps back through pages instead of leaving the app. No people, topics or answers changed |
-| 2026-12-28 | (next) | Give each person and topic a page | New layout only. A page for every person: all 18 topics, each opening to the view, the evidence and its own source links. A page for every topic: how people divide, who holds each view by name, verses for and against, and debates. Each page has its own web address to share. These replace the long Full lists there; the original layout keeps them. No people, topics or answers changed |
+| 2026-12-28 | `1898188` | Give each person and topic a page | New layout only. A page for every person: all 18 topics, each opening to the view, the evidence and its own source links. A page for every topic: how people divide, who holds each view by name, verses for and against, and debates. Each page has its own web address to share. These replace the long Full lists there; the original layout keeps them. No people, topics or answers changed |
+| 2026-12-28 | (next) | Better sources for four Rapture placements | Keller, Wright, Sproul and Packer now rest on their own books and sermons. Keller was blank and is now Post-tribulation (one return). Packer is no longer marked inferred. Wright and Sproul keep their placement with stronger quotes. Data files ?v=20261228h |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-28: Better sources for four Rapture placements
+- **Keller**: Rapture Post-tribulation (was Not found yet), from sermons in 2004 and 2016.
+- **Packer**: Rapture Post-tribulation, no longer *(inferred)*: the full sentence says a separate rapture "lacks scriptural support".
+- **Wright**: Rapture unchanged; now quotes Surprised by Hope instead of a critic's blog.
+- **Sproul**: Rapture unchanged; now quotes Essential Truths of the Christian Faith and his 2011 lectures.
 
 ### 2026-12-28: Add a Gap / other option to Creation
 - **New option**: Creation → Gap / other ("Six literal days, but after a gap of unknown length or an earlier world, so the earth's age is left open").

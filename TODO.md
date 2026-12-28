@@ -147,6 +147,7 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Colour themes based on the Lexie and Unmuddle apps
 - [x] New layout, step 2: a wheel that can be read on a phone
 - [x] New logo and tab icon
+- [x] Better sources for the Rapture: Keller, Wright, Sproul, Packer (28 Dec 2026)
 - [x] New layout: a page for each person and topic, with its own address and sources per view
 - [x] New layout usability pass: search, welcome, described menu, tool bars, any person's wheel, Back button
 - [x] Graph of how common each view is (Topics, Graph)

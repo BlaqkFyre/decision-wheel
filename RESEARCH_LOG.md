@@ -568,5 +568,14 @@ Asked for by Luke. Covers six literal days after an earlier gap or world (the ga
 - Judgement calls: Bar's Soul sleep and Inclusivist are inferred from single articles. Jeremiah's Election is inferred because the article defends predestination without the word Calvinist. Gregg's Antichrist is inferred because he says he can't be certain. Packer's Rapture is inferred because only part of the sentence could be read. Pinnock's Creation comes partly from a book written with Robert Brow.
 - Not placed: Athas on Israel, because he rejects both the modern-state view and the replacement view. Bock on women, because a search credited him with a complementarian comment that couldn't be opened to check. Bruce on the Millennium, because the only source is a critic working from memory.
 
+## Better sources for the Rapture (28 Dec 2026)
+Keller, Wright, Sproul and Packer. All four reject a separate rapture and teach one return, which is the app's Post-tribulation option ("rapture and return are one event").
+- **Keller**: two sermons on 1 Thessalonians 4. "Death and the Christian Hope", 4 Apr 2004 (his ministry's page: https://gospelinlife.com/sermon/death-and-the-christian-hope/ ) and "Hope in the Face of Death", 14 Feb 2016 ( https://gospelinlife.com/sermon/hope-in-face-of-death-2/ ). Transcripts on podscripts.co look machine-made, so small wording errors are possible. Placed on "one event"; he doesn't discuss the tribulation in either.
+- **Packer**: Concise Theology, chapter on the Second Coming. The rest of the sentence that couldn't be read before is now read, so the inferred mark is removed.
+- **Sproul**: Essential Truths of the Christian Faith, and his Last Days lectures as quoted by the Christian Post (22 May 2011). In that article "a serious bending of the words of this text" is about full preterism, not the pre-tribulation view, so it isn't used here.
+- **Wright**: Surprised by Hope. A critic's blog (Tim White) was dropped as a source. "Farewell to the Rapture" is kept from the earlier check; it couldn't be reopened today.
+- Books were read as short passages through the Internet Archive's search-inside tool, not cover to cover. Tidied only for line-break hyphens.
+- Not opened: truthnetwork.com (Sproul lecture transcripts), www.gospelherald.com, www.ligonier.org (not on the allowed list); ntwrightpage.com posts (blocked by the site).
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.
