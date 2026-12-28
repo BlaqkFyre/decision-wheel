@@ -147,6 +147,7 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Colour themes based on the Lexie and Unmuddle apps
 - [x] New layout, step 2: a wheel that can be read on a phone
 - [x] New logo and tab icon
+- [x] New layout usability pass: search, welcome, described menu, tool bars, any person's wheel, Back button
 - [x] Graph of how common each view is (Topics, Graph)
 - [x] Sorting on Topics and People, with a count ring
 - [x] New layout, step 3: simpler Compare

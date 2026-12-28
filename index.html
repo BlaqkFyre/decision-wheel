@@ -457,12 +457,37 @@ html[data-nav=new] #topbar{display:none}html[data-nav=new]{scroll-padding-top:72
   #nh nav button{flex:1;height:50px;padding:0;flex-direction:column;justify-content:center;gap:3px;font-size:12px;border:0}#nh nav svg{display:block}
   html[data-nav=new] #toast{bottom:88px}
 }
+/* usability pass, new layout only: search, tool bar, menu rows, bigger tap targets */
+#find{border:0;padding:0;margin:8vh auto auto;width:560px;max-width:94vw;max-height:80vh;border-radius:18px;background:var(--bg);color:var(--ink);box-sizing:border-box;overflow:hidden}#find[open]{display:flex;flex-direction:column}#find::backdrop{background:rgba(15,20,25,.5)}
+#find .fh{display:flex;gap:8px;padding:14px 14px 10px;border-bottom:1px solid var(--line)}#find input{flex:1;min-width:0}#find .fx{border:0;background:none;color:var(--teal);font-weight:600;min-height:46px;padding:0 8px}
+.fin{min-height:46px;box-sizing:border-box;border:1px solid var(--grey);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit;font-size:16px;padding:0 14px}
+#find .fr{overflow:auto;padding:6px 8px 12px}#find .fr button{display:block;width:100%;text-align:left;border:0;border-radius:10px;background:none;color:var(--ink);padding:9px 10px;min-height:52px}#find .fr button:hover,#find .fr button:focus-visible{background:var(--soft)}
+#find .fr b{display:block;font-size:15.5px;font-weight:600}#find .fr small{display:block;font-size:13px;color:var(--muted);margin-top:1px;line-height:1.35}#find .fr p{margin:10px;font-size:14.5px;color:var(--muted);line-height:1.5}
+#nh .nacts{display:flex;margin-left:auto}#nh .nacts button{width:44px;height:44px;padding:0;display:grid;place-items:center;margin:0}
+#nh .nlogo{color:var(--ink);font-weight:700;font-size:17px;padding:0;min-height:44px}
+#menu .mlist{display:grid;gap:4px}#menu .mlist button{text-align:left;background:none;padding:8px 12px;min-height:52px}#menu .mlist button:hover{background:var(--soft);border-color:transparent}#menu .mlist button.on{background:var(--tealsoft);border-color:var(--teal)}#menu .mlist small{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:1px;line-height:1.35}
+.mthree{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mmore{margin-top:10px;border:0;background:none}.mmore summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;list-style:none;color:var(--teal);font-weight:600;font-size:14.5px}.mmore summary::-webkit-details-marker{display:none}.mmore[open] summary .bchev{transform:rotate(90deg)}.mmore summary i{font-style:normal;font-weight:400;color:var(--muted);margin-left:auto}#menu .mmore h3{margin-top:12px}
+html[data-nav=new] .savestat{margin-top:8px}html[data-nav=new] .savestat.guest{display:none}
+html[data-nav=new] button.mini,html[data-nav=new] .tabs button{min-height:42px;padding:0 14px;font-size:14px;border-radius:11px}
+html[data-nav=new] .cmp select{min-height:42px;font-size:16px}html[data-nav=new] button.mini.era{padding:6px 10px}
+html[data-nav=new] .nvh select,html[data-nav=new] .srt select{min-height:44px;border:1px solid var(--grey);border-radius:12px;background:var(--surface);color:var(--ink);font-size:16px;padding:0 10px}
+html[data-nav=new] .sacts{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}html[data-nav=new] button.sfull{flex:1;min-height:42px;margin:0;padding:0 10px;border:1px solid var(--tealline);border-radius:11px;font-size:14px;text-decoration:none;text-align:center}html[data-nav=new] button.sfull:hover{border-color:var(--teal);background:var(--tealsoft)}
+html[data-nav=new] .scard{display:flex;flex-direction:column}html[data-nav=new] .scard>:last-child{margin-top:auto}html[data-nav=new] .scard>.sacts{padding-top:12px}
+html[data-nav=new] .bbtns button.lnk{min-height:42px;font-size:14px;padding:0 10px}
+.nbar{margin:0 0 14px}.nbar .prf{margin:0 0 10px;max-width:420px}.nbar .fin{display:block;width:100%;max-width:420px;margin:0 0 10px}
+.nctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.nctl .srt{margin:0;display:contents}.nctl .srn{order:9;flex-basis:100%;margin-top:2px}.nctl .npick{margin:0}.nctl .npick>summary{min-height:44px;padding:0 12px}.nctl .npick[open]{flex-basis:100%}
+.nabout{border:0;background:none;margin:0 0 12px}.nabout summary{cursor:pointer;color:var(--teal);font-weight:600;font-size:14.5px;min-height:40px;display:flex;align-items:center;gap:8px;list-style:none}.nabout summary::-webkit-details-marker{display:none}.nabout[open] .bchev{transform:rotate(90deg)}
+.nwi{grid-column:1/-1;position:relative;background:var(--tealsoft);color:var(--ink);border-radius:16px;padding:13px 16px 14px;margin:12px 0 6px}.nwi b{display:block;font-size:16.5px;margin-right:36px}.nwi p{margin:4px 0 11px;font-size:14px;line-height:1.4}.nwi div{display:flex;gap:8px;flex-wrap:wrap}.nwi div button{min-height:44px;border-radius:12px;padding:0 13px;font-size:14px;font-weight:600}.nwi .nwix{position:absolute;right:4px;top:4px;width:44px;height:44px;border:0;background:none;color:var(--ink);font-size:22px;padding:0;line-height:1}
+.prs .prn{font-weight:400;font-size:13.5px;color:var(--muted);margin-top:6px}
+@media(min-width:900px){.nbar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}.nbar .fin{width:260px;margin:0}.nbar .prf{width:300px;margin:0}.nbar .nctl{display:contents}.nbar.full .srn{display:none}.nbar #pfindn{order:8;flex-basis:100%}.nbar #pfindn:empty{display:none}}
+@media(max-width:700px){#find{margin:0;width:100vw;max-width:none;height:100vh;height:100dvh;max-height:none;border-radius:0}.nbar .prf,.nbar .fin{max-width:none}.nvh select{max-width:52vw}}
 </style></head>
 <body>
-<header id="nh"><div class="nin"><div class="nlogo"><svg width="28" height="28" viewBox="3 1 60 60" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M22.3 10.0A24 24 0 0 1 41.6 10.0L35.6 20.5A12 12 0 0 0 28.3 20.5Z" fill="var(--teal)" stroke="var(--teal)"/><path d="M49.6 10.6A24 24 0 0 1 59.3 27.4L47.1 27.4A12 12 0 0 0 43.5 21.1Z" fill="var(--logo)" stroke="var(--logo)"/><path d="M55.8 34.5A24 24 0 0 1 46.1 51.3L40.0 40.8A12 12 0 0 0 43.7 34.5Z" fill="var(--teal)" stroke="var(--teal)"/><path d="M41.6 53.9A24 24 0 0 1 22.3 53.9L28.3 43.4A12 12 0 0 0 35.6 43.4Z" fill="var(--teal)" stroke="var(--teal)"/><path d="M17.8 51.3A24 24 0 0 1 8.1 34.5L20.2 34.5A12 12 0 0 0 23.9 40.8Z" fill="var(--teal)" stroke="var(--teal)"/><path d="M8.1 29.4A24 24 0 0 1 17.8 12.6L23.9 23.1A12 12 0 0 0 20.2 29.4Z" fill="var(--teal)" stroke="var(--teal)"/><circle cx="32" cy="32" r="5.5" fill="var(--teal)"/></svg>Decision Wheel</div>
+<header id="nh"><div class="nin"><button type="button" class="nlogo" data-home="1" aria-label="Decision Wheel, go to the wheel"><svg width="28" height="28" viewBox="3 1 60 60" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M22.3 10.0A24 24 0 0 1 41.6 10.0L35.6 20.5A12 12 0 0 0 28.3 20.5Z" fill="var(--teal)" stroke="var(--teal)"/><path d="M49.6 10.6A24 24 0 0 1 59.3 27.4L47.1 27.4A12 12 0 0 0 43.5 21.1Z" fill="var(--logo)" stroke="var(--logo)"/><path d="M55.8 34.5A24 24 0 0 1 46.1 51.3L40.0 40.8A12 12 0 0 0 43.7 34.5Z" fill="var(--teal)" stroke="var(--teal)"/><path d="M41.6 53.9A24 24 0 0 1 22.3 53.9L28.3 43.4A12 12 0 0 0 35.6 43.4Z" fill="var(--teal)" stroke="var(--teal)"/><path d="M17.8 51.3A24 24 0 0 1 8.1 34.5L20.2 34.5A12 12 0 0 0 23.9 40.8Z" fill="var(--teal)" stroke="var(--teal)"/><path d="M8.1 29.4A24 24 0 0 1 17.8 12.6L23.9 23.1A12 12 0 0 0 20.2 29.4Z" fill="var(--teal)" stroke="var(--teal)"/><circle cx="32" cy="32" r="5.5" fill="var(--teal)"/></svg>Decision Wheel</button>
 <nav aria-label="Sections"><button data-sec="wheel"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="3"/><path d="M11 5V2M11 20v-3M5 11H2M20 11h-3"/></svg>Wheel</button><button data-sec="compare"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 4v14M15 4v14M3 8h8M11 14h8"/></svg>Compare</button><button data-sec="topics"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 5h14M4 11h14M4 17h9"/></svg>Topics</button><button data-sec="people"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="7" r="3.5"/><path d="M4 19c1-5 13-5 14 0"/></svg>People</button></nav>
-<button class="nmenu" data-menu="1" aria-label="Menu and settings" aria-haspopup="dialog"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button></div></header>
+<span class="nacts"><button class="nfind" data-find="1" aria-label="Search" aria-haspopup="dialog"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9.5" cy="9.5" r="6"/><path d="M14 14l5 5"/></svg></button><button class="nmenu" data-menu="1" aria-label="Menu and settings" aria-haspopup="dialog"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg></button></span></div></header>
 <dialog id="menu" aria-labelledby="menut"></dialog>
+<dialog id="find" aria-label="Search"></dialog>
 <div class="bar" id="topbar">
   <button id="vWheel" class="on">Wheel</button>
   <button id="vCompare">Compare people</button>
@@ -652,7 +677,7 @@ function writeLinked(force){if(!isAdmin||!fileHandle||!fileOK)return writing;
     const w=await fileHandle.createWritable();await w.write(out);await w.close()}catch(e){fileOK=false;setStatus()}});return writing}
 async function initLinked(){try{fileHandle=await idb("readonly",st=>st.get("handle"));if(!fileHandle)return;
   if(await fileHandle.queryPermission({mode:"readwrite"})==="granted"){fileOK=true;const b=readBundleText(await (await fileHandle.getFile()).text());if(b){mergeBundle(b);rerender()}}setStatus()}catch(e){fileHandle=null}}
-function setStatus(){const el=document.getElementById("savestat");if(!el)return;
+function setStatus(){const el=document.getElementById("savestat");if(!el)return;el.classList.toggle("guest",!rolesReady||!isAdmin&&!PEOPLE.some(p=>p.mine));
   if(!rolesReady){el.innerHTML="";return}
   if(!isAdmin){const P=PEOPLE.find(p=>p.mine);el.innerHTML=P?`✓ Your answers (${esc(P.name)}) are saved in this browser`:"Viewing · take the survey to add your own answers";return}
   const parts=[];parts.push(storageOK()?"saved in this browser":"browser storage blocked");
@@ -1097,7 +1122,7 @@ function tabTopicsSimple(){const P=target,ALLP=PEOPLE.filter(Q=>!Q.added);
     h+=`<div class="scard" id="stop-${i}"><h3><span class="tnum">${i+1}</span>${esc(T.name)}${topicRing(i)}</h3><div class="sq">${esc(T.q)}</div>
       ${T.opts.map((o,k)=>`<div class="sopt${k===c?" mine":""}"><div class="sn"><span>${esc(o.n)}${k===c?` ✓`:""}</span><span class="scnt">${hold[k]} ${hold[k]===1?"person":"people"}</span></div><div class="sd">${esc(o.d)}</div><div class="sbar"><i style="width:${nv?Math.round(100*hold[k]/nv):0}%"></i></div></div>`).join("")}
       <div class="tmut" style="font-size:12px;margin-top:8px">${nv} of ${ALLP.length} people have a recorded view${c!=null?` · ✓ = ${esc(P.name)}'s view`:""}</div>
-      <button class="lnk sfull" data-tfull="${i}">Full topic page →</button></div>`});
+      <div class="sacts"><button class="lnk sfull" data-tfull="${i}">Full topic page →</button></div></div>`});
   return h+`</div>`}
 // graph of every view: share of the people with a recorded view on that topic who hold it. Tapping a bar shows who (same pop-up as the tags)
 let topicGraph=lsGet("decisionwheel_topicview")==="graph";
@@ -1106,11 +1131,15 @@ function tabTopicsGraph(){const L=realPeople(),by=sortBy.g,V=TOPICS.flatMap((T,i
   const pc=f=>f>0&&f<.005?"<1":Math.round(100*f);
   return `<p class="sub">How common each view is among the people in this app, out of those with a recorded view on that topic (all eras). It shows who has been added here, not Christians in general. ✓ marks ${esc(target.name)}'s view. ${touch?"Tap a view to see who holds it.":"Hover over a view to see who holds it, or click to open its topic."}</p>
   <div class="gv">${V.map((v,q)=>`${by==="topic"&&(!q||V[q-1].i!==v.i)?`<h3 class="sgrp">${esc(TOPICS[v.i].name)}</h3>`:""}<button type="button" class="gvr pp" data-pp="view" data-v="${v.i},${v.k}" aria-label="${esc(v.o.n)}, ${esc(TOPICS[v.i].name)}: ${pc(v.f)}%, ${v.h} of ${v.n} people"><span class="gvl"><b>${esc(v.o.n)}${choice(target,v.i)===v.k?" ✓":""}</b>${by==="topic"?"":`<small>${esc(TOPICS[v.i].name)}</small>`}</span><span class="gvb"><i style="width:${(100*v.f).toFixed(1)}%"></i></span><span class="gvn"><b>${pc(v.f)}%</b> ${v.h} of ${v.n}</span></button>`).join("")}</div>`}
+const topicBar=full=>`<div class="nbar${full?" full":""}">${seg("data-ts","How to show topics",[["1","Simple",topicSimple&&!topicGraph],["0","Full",!topicSimple&&!topicGraph],["g","Graph",topicGraph]])}<div class="nctl">${topicGraph?sortRow("g",""):sortTopics()}${full?eraPick():""}</div></div>`;
+const bibleSel=()=>`<select class="selref" id="selbible" aria-label="Bible website">${Object.entries(BIBLES).map(([k,l])=>`<option value="${k}"${k===bibleSite?" selected":""}>${l}</option>`).join("")}</select>`;
+const topicAbout=P=>`<p class="sub">Each topic shows the main debates and, for each view, the verses supporters use, the verses critics raise, the churches that usually teach it and who here holds it. Tags show ${esc(P.name)}'s view. Verses are from the NET Bible: ${touch?"tap":"hover over"} one to read it here.</p><p class="sub">Summaries are general reference and haven't been individually checked against sources. "Held by" and "Often held with" are worked out from the people here in the chosen eras.</p>`;
 function tabTopics(vis){const P=target;if(pendingScroll)topicGraph=false; // a link to a topic always opens its card
   const sw=`<div class="tabs" style="margin-top:0"><button class="mini${topicSimple&&!topicGraph?" on":""}" data-ts="1">Simple view</button><button class="mini${!topicSimple&&!topicGraph?" on":""}" data-ts="0">Full view</button><button class="mini${topicGraph?" on":""}" data-ts="g">Graph</button></div>`+(topicGraph?sortRow("g",""):sortTopics());
-  if(topicGraph)return sw+tabTopicsGraph();
+  if(topicGraph)return (newNav()?topicBar(0):sw)+tabTopicsGraph();
+  if(newNav()&&topicSimple)return topicBar(0)+tabTopicsSimple();
   if(topicSimple)return sw+`<p class="sub">Each topic at a glance: the question, the main views, and how many people in the app hold each (all eras). Switch to Full view for verses, churches, debates and who holds what.</p>`+tabTopicsSimple();
-  let h=sw+`<p class="sub">A page for each topic: what it's about, the main debates, and for each view the verses its supporters use, the verses critics raise, which churches typically hold it, who in this app holds it, and which other views usually go with it. Tags show ${esc(P.name)}'s view. </p><p class="sub">Open verses in <select class="selref" id="selbible">${Object.entries(BIBLES).map(([k,l])=>`<option value="${k}"${k===bibleSite?" selected":""}>${l}</option>`).join("")}</select> — all in the NET Bible. <span class="tmut">Hover a verse (or tap it on a phone) to read it here; "Read all in STEP" opens every verse in a list together.</span></p><p class="sub" style="font-size:12px">Summaries are general reference and haven't yet been individually checked against sources. "Held by" and "Often held with" are worked out from the people in this app in the chosen era(s), so they change as people are added.</p>`;
+  let h=newNav()?topicBar(1)+`<p class="sub">Open verses in ${bibleSel()}</p>`+about(topicAbout(P)):sw+`<p class="sub">A page for each topic: what it's about, the main debates, and for each view the verses its supporters use, the verses critics raise, which churches typically hold it, who in this app holds it, and which other views usually go with it. Tags show ${esc(P.name)}'s view. </p><p class="sub">Open verses in <select class="selref" id="selbible">${Object.entries(BIBLES).map(([k,l])=>`<option value="${k}"${k===bibleSite?" selected":""}>${l}</option>`).join("")}</select> — all in the NET Bible. <span class="tmut">Hover a verse (or tap it on a phone) to read it here; "Read all in STEP" opens every verse in a list together.</span></p><p class="sub" style="font-size:12px">Summaries are general reference and haven't yet been individually checked against sources. "Held by" and "Often held with" are worked out from the people in this app in the chosen era(s), so they change as people are added.</p>`;
   let desk=`<div class="rl tdesk">`,mob=`<div class="bio-mob">`;
   const ALLP=PEOPLE.filter(Q=>!Q.added);
   topicOrder().forEach(i=>{const T=TOPICS[i],I=TINFO[i]||{o:[]},c=choice(P,i),al=alsoOf(P,i),nv=ALLP.filter(Q=>choice(Q,i)!=null).length,cntTxt=`${nv} of ${ALLP.length} people have a recorded view`;
@@ -1167,22 +1196,32 @@ function bioSimpleCards(vis){return `<div class="simgrid">${vis.map((P,q)=>{cons
   const badges=`${P.user?'<span class="new usr">user</span>':''}${P.scholar?'<span class="new sch">scholar</span>':''}`;
   return grpHead(P,vis[q-1])+`<div class="scard" id="sbio-${k}"><h3>${dotH(P)}<span>${esc(P.name)}${badges}</span>${personRing(P)}</h3><div class="sq">${esc(B.life||(P.user?"Survey user":""))} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")}${P.church?" · "+esc(P.church):""}</div>
     ${B.known?`<div class="sopt"><div class="sd" style="margin:0">${esc(B.known)}</div></div>`:""}
-    <div class="sopt"><div class="sn"><span>Beliefs recorded</span><span class="scnt">${n} of ${NT} topics</span></div><div class="sbar"><i style="width:${Math.round(100*n/NT)}%"></i></div></div>
-    ${fullBtn("bio",k,"Full bio")}</div>`}).join("")}</div>`}
+    ${newNav()?"":`<div class="sopt"><div class="sn"><span>Beliefs recorded</span><span class="scnt">${n} of ${NT} topics</span></div><div class="sbar"><i style="width:${Math.round(100*n/NT)}%"></i></div></div>`}
+    ${newNav()?`<div class="sacts">${fullBtn("bio",k,"Full bio")}${P===target?"":`<button type="button" class="lnk sfull" data-goto="cmp:${k}" aria-label="Compare ${esc(P.name)} with ${esc(target.name)}">Compare</button>`}</div>`:fullBtn("bio",k,"Full bio")}</div>`}).join("")}</div>`}
 function schSimpleCards(){return `<div class="simgrid">${SCH.map((S,i)=>[S,i]).sort((a,b)=>byName(a[0],b[0])).map(([S,i])=>`<div class="scard" id="ssch-${i}"><h3><span class="bav schav">${esc(ini(S.name))}</span>${esc(S.name)}<span class="new sch">scholar</span></h3><div class="sq">${esc(S.life)}</div>
     <div class="sopt"><div class="sn"><span class="tag schf" style="font-weight:600">${esc(S.faith)}</span></div><div class="sd">${esc(S.known)}</div></div>
-    ${fullBtn("sch",i,"Full bio")}</div>`).join("")}</div>`}
+    <div class="sacts">${fullBtn("sch",i,"Full bio")}</div></div>`).join("")}</div>`}
 function chSimpleCards(){return `<div class="simgrid">${CHURCHES.map((C,ci)=>{const all=[...new Map(chPeople(C).filter(x=>eraOK(x.P)).map(x=>[x.P,x])).values()],first=String(C.about).split(/(?<=\.)\s/)[0];
   return `<div class="scard" id="sch-c-${ci}"><h3><span class="tnum">${ci+1}</span>${esc(C.n)}</h3><div class="sq">${esc(first)}</div>
     ${(C.br||[]).length?`<div class="sopt"><div class="sn"><span>Branches</span><span class="scnt">${C.br.length}</span></div><div class="sd">${esc(C.br.map(B=>B.n).join(" · "))}</div></div>`:""}
     <div class="sopt"><div class="sn"><span>People here</span><span class="scnt">${all.length}</span></div><div class="sd">${all.length?all.map(x=>esc(x.P.name)).join(", "):"No one yet"}</div></div>
-    ${fullBtn("ch",ci,"Full page")}</div>`}).join("")}</div>`}
+    <div class="sacts">${fullBtn("ch",ci,"Full page")}</div></div>`}).join("")}</div>`}
 function schAffSimpleCards(){return `<div class="simgrid">${SCH_AFF.map(G=>{const L=SCH.filter(S=>S.aff&&S.aff.group===G.id).sort(byName);if(!L.length)return "";
-  return `<div class="scard"><h3>${esc(G.n)}</h3><div class="sq">${esc(G.about)}</div><div class="sopt"><div class="sn"><span>Scholars</span><span class="scnt">${L.length}</span></div><div class="sd">${L.map(S=>esc(S.name)).join(", ")}</div></div>${fullBtn("cha","0","Full view")}</div>`}).join("")}</div>`}
-function tabBios(vis){const vs=vSwitch("bio",bioSimple);vis=sortPeople(vis);
-  if(bioSet==="sch")return vs+schSwitch()+(bioSimple?`<p class="sub">Each scholar at a glance. Switch to Full view for positions, critics, works and sources.</p>`+schSimpleCards():tabScholars());
-  if(bioSimple)return vs+schSwitch()+sortBios()+`<p class="sub">Each person shown at a glance: dates, era, church, what they're known for and how many topics have a recorded view. Switch to Full view for beliefs, churches, critics and links.</p>`+bioSimpleCards(vis);
-  let h=vs+schSwitch()+sortBios()+`<p class="sub">A short profile for each person shown. Beliefs and tags come from their placements in this app; hover the heat map for sources. Controversies are listed only where widely reported. <i>Italic</i> beliefs are inferred (from their church or wider teaching) rather than stated by the person.</p>`;
+  return `<div class="scard"><h3>${esc(G.n)}</h3><div class="sq">${esc(G.about)}</div><div class="sopt"><div class="sn"><span>Scholars</span><span class="scnt">${L.length}</span></div><div class="sd">${L.map(S=>esc(S.name)).join(", ")}</div></div><div class="sacts">${fullBtn("cha","0","Full view")}</div></div>`}).join("")}</div>`}
+// find a person on the People page: hides the cards that don't match, without redrawing the page
+let pfindQ="";const fold=x=>String(x).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[.\u2019']/g,"").toLowerCase();
+function pfindApply(){const el=document.getElementById("pfind");if(!el)return;const q=fold(pfindQ).trim().split(/\s+/).filter(Boolean);let n=0;
+  s.querySelectorAll("[id^=sbio-],[id^=bio-],[id^=biom-]").forEach(c=>{const P=PEOPLE[+c.id.split("-").pop()],hit=P&&q.every(w=>fold(P.name+" "+(P.church||"")).includes(w));c.style.display=hit?"":"none";if(hit&&!c.id.startsWith("biom-"))n++});
+  s.querySelectorAll(".sgrp").forEach(g=>g.style.display=q.length?"none":"");
+  document.getElementById("pfindn").textContent=q.length?(n?`${n} ${n===1?"person":"people"} found`:"No one found. Try part of a name or a church."):""}
+document.addEventListener("input",e=>{if(e.target.id==="pfind"){pfindQ=e.target.value;pfindApply()}});
+const peopleBar=()=>`<div class="nbar${bioSimple?"":" full"}"><input type="search" id="pfind" class="fin" placeholder="Find a person" aria-label="Find a person" value="${esc(pfindQ)}" autocomplete="off"><p class="sub" id="pfindn" role="status" style="margin:0"></p>${seg("data-vs","How to show people",[["bio:1","Simple",bioSimple],["bio:0","Full",!bioSimple]])}<div class="nctl">${sortBios()}${eraPick()}</div></div>`;
+const BIO_ABOUT=`<p class="sub">Beliefs come from each person's placements in this app. <i>Italic</i> beliefs are inferred from their church or wider teaching, not stated by them. Controversies are listed only where widely reported.</p>`;
+function tabBios(vis){const nn=newNav(),vs=nn&&bioSet==="sch"?`<div class="nbar">${seg("data-vs","How to show scholars",[["bio:1","Simple",bioSimple],["bio:0","Full",!bioSimple]])}</div>`:vSwitch("bio",bioSimple)+schSwitch();vis=sortPeople(vis);
+  if(bioSet==="sch")return vs+(bioSimple?`<p class="sub">Each scholar at a glance. Switch to Full view for positions, critics, works and sources.</p>`+schSimpleCards():tabScholars());
+  if(nn&&bioSimple)return peopleBar()+bioSimpleCards(vis);
+  if(bioSimple)return vs+sortBios()+`<p class="sub">Each person shown at a glance: dates, era, church, what they're known for and how many topics have a recorded view. Switch to Full view for beliefs, churches, critics and links.</p>`+bioSimpleCards(vis);
+  let h=nn?peopleBar()+about(BIO_ABOUT):vs+sortBios()+`<p class="sub">A short profile for each person shown. Beliefs and tags come from their placements in this app; hover the heat map for sources. Controversies are listed only where widely reported. <i>Italic</i> beliefs are inferred (from their church or wider teaching) rather than stated by the person.</p>`;
   let desk=`<div class="rl bio-desk">`,mob=`<div class="bio-mob">`;
   vis.forEach((P,q)=>{const gh=grpHead(P,vis[q-1]);desk+=gh;mob+=gh;const B=BIO[P.name]||{},L=labels(P),k=PEOPLE.indexOf(P),F=fam(P);
     const held=TOPICS.map((T,i)=>{const c=choice(P,i);return c==null?null:`<span class="tag pp${inf(P,i)?" inf":""}" data-pp="view" data-v="${i},${c}">${esc(TSHORT[i])}: ${esc(optsFor(P,i)[c].s)}</span>`}).filter(Boolean);
@@ -1214,28 +1253,36 @@ function renderCompare(){const nn=newNav(),vis=nn&&ctab==="bios"?PEOPLE.filter(e
     if(el){el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1600)}},30)}
   if(pendingScroll){const id=pendingScroll;pendingScroll=null;setTimeout(()=>{let el=document.getElementById(id);if(el&&!el.offsetParent&&/^(bio|top|rt|rp|ch|sch)-/.test(id)){el=document.getElementById(id.replace("-","m-"));if(el)el.open=true}if(el){el.scrollIntoView({behavior:"smooth",block:"start"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1600)}},30)}
   h+=pr?`<div class="src">Views come from people's own writings and statements where available. "Not found yet" means no view has been found so far. "No single view" means they don't fit one option or left it open. "Not applicable" means the question didn't exist in their time.</div></div>`:`<div class="src">Theologian views are summarised from their own writings and statements where available — see the Labels tab for source links, and hover cells for notes. "—" means no view found yet; "No single view" means they don't fit one option or left it open; "N/A" means the question didn't exist in their time. Source dots show how many independent sources were found for a placement.</div></div>`;
-  s.innerHTML=h;markNav()}
+  s.innerHTML=h;pfindApply();markNav()}
 // ================= new layout: sections, menu and settings (off by default; Settings turns it on for this device) =================
 const LAYOUT_KEY="decisionwheel_layout",CVIEWS={pair:"Two people",cwheel:"Wheel compare",tend:"Tendencies",heat:"Heat map",grid:"Grid",scatter:"Position map",tree:"Family tree",combo:"Unusual combos"},LVIEWS={churches:"Churches",read:"Reading list",labels:"Labels"};
-let lastCmp="pair",pickOpen=false;
+let lastCmp="pair",pickOpen=false,moreModes=false;
+const MDESC={pair:"See where they agree and differ",cwheel:"Two sets of views drawn on one wheel",tend:"Which way people lean on seven scales",heat:"Everyone's views, closest match first",grid:"Everyone's views in one table",scatter:"People plotted by how alike they are",tree:"People grouped by how alike they are",combo:"Pairs of views few others share",churches:"What they teach and who belongs",read:"Books for each topic and person",labels:"Terms and traditions that fit each person",scholars:"Academics, their work and their critics"};
 const newNav=()=>document.documentElement.getAttribute("data-nav")==="new";
 const secOf=()=>view==="wheel"?"wheel":view!=="compare"?"":ctab==="topics"?"topics":ctab==="bios"?"people":CVIEWS[ctab]?"compare":"";
-function markNav(){const k=secOf();document.querySelectorAll("#nh [data-sec]").forEach(b=>{const on=b.dataset.sec===k;b.classList.toggle("on",on);on?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")})}
+function markNav(){const k=secOf();document.querySelectorAll("#nh [data-sec]").forEach(b=>{const on=b.dataset.sec===k;b.classList.toggle("on",on);on?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")});histMark()}
 function navHead(){const ppl=ctab!=="topics"&&ctab!=="bios"&&ctab!=="churches",n=visible().filter(P=>P!==target);
   const eras=eraSel.size===3?"all eras":[...eraSel].map(e=>ERA_BTN[e][0]).join(", ");
   const sum=ppl?`<b>${esc(target.name)}</b> with ${n.length===0?"no one yet":n.length<=2?n.map(P=>esc(P.name)).join(" and "):n.length+" others"}`:`Showing <b>${esc(eras)}</b>`;
+  if(ctab==="topics"||ctab==="bios")return `<div class="cmp"><div class="nvh"><h2>${ctab==="topics"?"Topics":bioSet==="sch"?"Scholars":"People"}</h2>${ctab==="bios"?`<button type="button" class="mini" data-bs="${bioSet==="sch"?"people":"sch"}">${bioSet==="sch"?"Back to people":"Scholars"}</button>`:""}</div>`;
   return `<div class="cmp"><div class="nvh"><h2>${ctab==="topics"?"Topics":ctab==="bios"?"People":CVIEWS[ctab]||LVIEWS[ctab]}</h2>${CVIEWS[ctab]?'<button type="button" class="mini" data-menu="1">Change view</button>':""}</div>
   <details class="npick" id="npick"${pickOpen?" open":""}><summary><span>${sum}</span><span class="lnk" style="color:var(--teal);font-weight:600">Change</span><span class="bchev" aria-hidden="true">›</span></summary><div>${ppl?chips():eraBar()}</div></details>`}
-function goSec(k){if(k==="wheel"){setWheelFull(false);setView("wheel")}else{ctab=k==="topics"?"topics":k==="people"?"bios":lastCmp;if(k==="people"&&bioSet!=="people")bioSet="people";pickOpen=false;setView("compare")}window.scrollTo(0,0)}
-function menuHTML(){const nn=newNav(),me=PEOPLE.find(p=>p.mine),mode=document.documentElement.getAttribute("data-mode")||"auto",b=(k,l)=>`<button type="button" data-go="${k}"${view==="compare"&&ctab===k?' class="on" aria-current="page"':""}>${l}</button>`;
+// tool bar on Topics and People: which view, then sort and (only where it changes something) era
+const seg=(attr,label,L)=>`<div class="prf" role="group" aria-label="${label}">${L.map(([v,l,on])=>`<button type="button" ${attr}="${v}" class="${on?"on":""}" aria-pressed="${!!on}">${l}</button>`).join("")}</div>`;
+const eraPick=()=>`<details class="npick" id="npick"${pickOpen?" open":""}><summary><span>Eras: <b>${eraSel.size===3?"all":esc([...eraSel].map(e=>ERA_BTN[e][0]).join(", "))}</b></span><span class="bchev" aria-hidden="true">›</span></summary><div>${eraBar()}</div></details>`;
+const about=h=>`<details class="nabout"><summary>About this page <span class="bchev" aria-hidden="true">›</span></summary>${h}</details>`;
+function goSec(k){pfindQ="";if(k==="wheel"){setWheelFull(false);setView("wheel")}else{ctab=k==="topics"?"topics":k==="people"?"bios":lastCmp;if(k==="people"&&bioSet!=="people")bioSet="people";pickOpen=false;setView("compare")}window.scrollTo(0,0)}
+function menuHTML(){const nn=newNav(),me=PEOPLE.find(p=>p.mine),mode=document.documentElement.getAttribute("data-mode")||"auto",row=(a,k,l,on)=>`<button type="button" ${a}="${k}"${on?' class="on" aria-current="page"':""}>${l}<small>${MDESC[k]}</small></button>`,b=(k,l)=>row("data-go",k,l,view==="compare"&&ctab===k),mb=m=>`<button type="button" data-mode-set="${m}" aria-pressed="${m===mode}"${m===mode?' class="on"':""}>${MODE_LABEL[m]}</button>`,extra=!["auto","light","dark"].includes(mode);
   let h=`<div class="mi"><div class="mh"><h2 id="menut">${nn?"Menu":"Settings"}</h2><button type="button" class="mx" data-m="close" aria-label="Close">×</button></div>`;
   if(nn)h+=`<button type="button" class="primary" data-m="survey">${isAdmin?"Edit answers":me?"Your answers":"Take the survey"}</button>
-    <h3>Ways to compare</h3><div class="mgrid">${Object.entries(CVIEWS).map(x=>b(...x)).join("")}</div>
-    <h3>Look things up</h3><div class="mgrid">${Object.entries(LVIEWS).map(x=>b(...x)).join("")}<button type="button" data-m="scholars">Scholars</button></div>`;
-  h+=`<h3>Layout</h3><button type="button" class="msw" role="switch" aria-checked="${nn}" data-m="layout"><span>New layout<small>Four sections and one menu. Remembered on this device.</small></span><span class="sw"></span></button>
-    <h3>Colours</h3><div class="mgrid">${MODES.map(m=>`<button type="button" data-mode-set="${m}" aria-pressed="${m===mode}"${m===mode?' class="on"':""}>${MODE_LABEL[m]}</button>`).join("")}</div>${["Book styles","Colour styles"].map(g=>`<h3>${g}</h3><div class="mgrid">${THEMES.filter(x=>x[3]===g).map(x=>`<button type="button" class="thm${x[0]===mode?" on":""}" data-mode-set="${x[0]}" aria-pressed="${x[0]===mode}"><span class="thsw" aria-hidden="true">${x[4].map(c=>`<i style="background-color:${c}"></i>`).join("")}</span>${x[1]}</button>`).join("")}</div>`).join("")}`;
+    <h3>Ways to compare</h3><div class="mlist">${Object.entries(CVIEWS).map(x=>b(...x)).join("")}</div>
+    <h3>Look things up</h3><div class="mlist">${Object.entries(LVIEWS).map(x=>b(...x)).join("")}${row("data-m","scholars","Scholars",view==="compare"&&ctab==="bios"&&bioSet==="sch")}</div>`;
+  const lay=`<h3>Layout</h3><button type="button" class="msw" role="switch" aria-checked="${nn}" data-m="layout"><span>New layout<small>${nn?"Turn off to go back to the original layout on this device.":"Four sections, search and one menu. Remembered on this device."}</small></span><span class="sw"></span></button>`,
+    look=`<h3>Colours</h3><div class="mthree">${["auto","light","dark"].map(mb).join("")}</div><details class="mmore" id="mmore"${moreModes||extra?" open":""}><summary>More styles <span class="bchev" aria-hidden="true">›</span>${extra?`<i>${esc(modeName(mode).replace(/^\S+ /,""))}</i>`:""}</summary>${["Book styles","Colour styles"].map(g=>`<h3>${g}</h3><div class="mgrid">${g==="Book styles"?mb("bookworm")+mb("lamplight"):""}${THEMES.filter(x=>x[3]===g).map(x=>`<button type="button" class="thm${x[0]===mode?" on":""}" data-mode-set="${x[0]}" aria-pressed="${x[0]===mode}"><span class="thsw" aria-hidden="true">${x[4].map(c=>`<i style="background-color:${c}"></i>`).join("")}</span>${x[1]}</button>`).join("")}</div>`).join("")}</details>`;
+  if(!nn)h+=lay+look;else if(!isAdmin)h+=look+lay;
   if(isAdmin)h+=`<h3>Admin</h3><p class="mnote">${ADMIN_CFG?"This device is signed in and stays signed in until you lock it.":"Setup mode: no passphrase is set in this copy."}</p><div class="mgrid"><button type="button" data-m="log">Changelog</button><button type="button" data-m="paste">Paste a response</button><button type="button" data-m="add">Add a person</button><button type="button" data-m="admin">All admin tools</button>${ADMIN_CFG?'<button type="button" data-m="lock">Lock this device</button>':""}</div>`;
   else if(ADMIN_CFG)h+=`<h3>Admin</h3><button type="button" data-m="login" style="width:100%">Admin sign-in</button>`;
+  if(nn&&isAdmin)h+=look+lay;
   return h+`</div>`}
 const menuEl=document.getElementById("menu");
 function openMenu(){tip.style.display="none";menuEl.innerHTML=menuHTML();if(!menuEl.open)menuEl.showModal();menuEl.scrollTop=0}
@@ -1251,7 +1298,37 @@ document.addEventListener("click",e=>{if(e.target.closest("[data-menu]")){openMe
   const m=x.dataset.m;if(m==="survey"||m==="admin")openPanel(null);else if(m==="log"||m==="paste"||m==="login")openPanel(m);
   else if(m==="scholars"){ctab="bios";bioSet="sch";setView("compare");window.scrollTo(0,0)}
   else if(m==="add")openAdd();else if(m==="lock")lockAdmin()});
-document.addEventListener("toggle",e=>{if(e.target.id==="npick")pickOpen=e.target.open},true);
+document.addEventListener("toggle",e=>{if(e.target.id==="npick")pickOpen=e.target.open;else if(e.target.id==="mmore")moreModes=e.target.open},true);
+// ---- search: people, scholars, topics, views, churches and pages (new layout) ----
+const findEl=document.getElementById("find");let FIDX=null;
+// everyday words people may search for, by short topic name (TSHORT)
+const FWORDS={Millennium:"thousand years end times second coming",Rapture:"tribulation second coming end times",Revelation:"prophecy end times",Israel:"replacement theology dispensational covenant jews","Dan. 70th":"seventy weeks tribulation",Antichrist:"beast man of sin",Judgment:"hell lake of fire punishment","After death":"heaven intermediate state soul",
+  "New creation":"heaven new earth",Election:"predestination calvinism free will",Gifts:"tongues prophecy healing holy spirit cessationism charismatic",Baptism:"paedobaptism infant baby",Missions:"unevangelised never heard gospel",Security:"lose salvation once saved apostasy",Creation:"genesis evolution age of the earth",Women:"pastors elders preaching",Supper:"communion eucharist bread wine",Atonement:"cross death of christ"};
+const findIndex=()=>[...TOPICS.map((T,i)=>["Topic",T.name,T.q,"topic:"+i,TSHORT[i]+" "+(FWORDS[TSHORT[i]]||"")]),...realPeople().map(P=>["Person",P.name,[(BIO[P.name]||{}).life||(P.user?"Survey answers":""),P.church].filter(Boolean).join(" · "),"bio:"+PEOPLE.indexOf(P),(P.trad||[]).join(" ")]),
+  ...TOPICS.flatMap((T,i)=>T.opts.map((o,k)=>["View on "+T.name,o.n,o.d,"opt:"+i+"-"+k,o.s+" "+(FWORDS[TSHORT[i]]||"")])),...CHURCHES.map((C,c)=>["Church family",C.n,"","church:"+c,(C.br||[]).map(B=>B.n).join(" ")]),...SCH.map((S,i)=>["Scholar",S.name,S.life||"","sbio:"+i,""]),
+  ...Object.entries({...CVIEWS,...LVIEWS}).map(([k,l])=>["Page",l,MDESC[k],"page:"+k,""])].map(x=>({k:x[0],t:x[1],d:x[2],go:x[3],n:fold(x[1]),a:fold(x.join(" "))}));
+function findRows(q){const w=fold(q).trim().split(/\s+/).filter(Boolean);if(!w.length)return `<p>Search for a person, a topic, a view or a church. For example:</p>`+["Piper","Rapture","Hell","Baptist"].map(x=>`<button type="button" data-fq="${x}"><b>${x}</b></button>`).join("");
+  const j=w.join(" "),R=FIDX.filter(x=>w.every(y=>x.a.includes(y))).map(x=>[x.n.startsWith(j)?0:(" "+x.n).includes(" "+j)?1:w.every(y=>x.n.includes(y))?2:3,x]).sort((a,b)=>a[0]-b[0]).slice(0,30);
+  return R.length?R.map(([,x])=>`<button type="button" data-fgo="${x.go}"><b>${esc(x.t)}</b><small>${esc(x.k)}${x.d?" · "+esc(x.d):""}</small></button>`).join(""):`<p>Nothing found for “${esc(q.trim())}”. Try fewer letters or another word.</p>`}
+function openFind(){tip.style.display="none";FIDX=findIndex();findEl.innerHTML=`<div class="fh"><input type="search" class="fin" id="fq" placeholder="Search people, topics and views" aria-label="Search" autocomplete="off" enterkeyhint="go"><button type="button" class="fx" data-fx="1">Close</button></div><div class="fr" id="fr" aria-live="polite">${findRows("")}</div>`;findEl.showModal();document.getElementById("fq").focus()}
+function findGo(go){const [w,k]=go.split(":");findEl.close();pfindQ="";pickOpen=false;
+  if(w==="opt"){goTopicOpt(k);return}
+  if(w==="page")ctab=k;else if(w==="topic"){ctab="topics";topicSimple=false;pendingScroll="top-"+k}else if(w==="church"){ctab="churches";bioSet="people";chSimple=false;pendingScroll="ch-"+k}
+  else{ctab="bios";bioSimple=false;bioSet=w==="sbio"?"sch":"people";pendingScroll=(w==="sbio"?"sch-":"bio-")+k;if(w==="bio"&&!eraOK(PEOPLE[+k]))["A","H","M"].forEach(e=>eraSel.add(e))}
+  setView("compare");if(w==="page")window.scrollTo(0,0)}
+findEl.addEventListener("input",e=>{const r=document.getElementById("fr");r.innerHTML=findRows(e.target.value);r.scrollTop=0});
+findEl.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="fq"){e.preventDefault();const b=findEl.querySelector("[data-fgo]");if(b)findGo(b.dataset.fgo)}});
+findEl.addEventListener("click",e=>{if(e.target===findEl||e.target.closest("[data-fx]")){findEl.close();return}const q=e.target.closest("[data-fq]"),g=e.target.closest("[data-fgo]");
+  if(q){const i=document.getElementById("fq");i.value=q.dataset.fq;i.dispatchEvent(new Event("input",{bubbles:true}));i.focus()}else if(g)findGo(g.dataset.fgo)});
+document.addEventListener("click",e=>{if(e.target.closest("[data-find]"))openFind();else if(e.target.closest("[data-home]"))goSec("wheel")});
+document.addEventListener("keydown",e=>{if(e.key==="/"&&newNav()&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!document.querySelector("dialog[open]")&&!/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)&&!e.target.isContentEditable){e.preventDefault();openFind()}});
+// ---- the browser's Back button steps back through the pages of the new layout instead of leaving the app ----
+let hAt=0,hKey="",hBusy=false;const hY={};
+const hNow=()=>({v:view,c:ctab,b:bioSet,ts:topicSimple,tg:topicGraph,bs:bioSimple,cs:chSimple});
+function histMark(){if(hBusy||!newNav())return;const st=hNow(),k=JSON.stringify(st);if(k===hKey)return;try{history.scrollRestoration="manual";if(!hKey)history.replaceState({dw:0,st},"");else history.pushState({dw:++hAt,st},"")}catch(e){}hKey=k}
+addEventListener("scroll",()=>{if(!hBusy)hY[hAt]=scrollY},{passive:true});
+addEventListener("popstate",e=>{const h=e.state;if(!h||h.dw==null||!newNav())return;document.querySelectorAll("dialog[open]").forEach(d=>d.close());hBusy=true;hAt=h.dw;const y=hY[hAt]||0,x=h.st;hKey=JSON.stringify(x);pendingScroll=null;
+  ctab=x.c;bioSet=x.b;topicSimple=x.ts;topicGraph=x.tg;bioSimple=x.bs;chSimple=x.cs;if(x.v==="wheel")setWheelFull(false);if(CVIEWS[ctab])lastCmp=ctab;setView(x.v);window.scrollTo(0,y);requestAnimationFrame(()=>{window.scrollTo(0,y);hY[hAt]=y;hBusy=false})});
 // ================= survey =================
 let surveyFor=null,svPanel=null; // svPanel: "paste" | "pass" | "login" | "send"
 const RECIPIENT="lsm.web.contact@gmail.com"; // where visitors' "Email my answers" goes
@@ -1338,10 +1415,11 @@ const draw=()=>{if(simpleWheel()){s.innerHTML=nwheelHTML();return}s.innerHTML=re
 // ---- the new layout's wheel: short labels round the outside, the chosen topic in a card. The original animated wheel is one tap away (wheelFull) ----
 let wsel=0,wheelFull=false,wxOpen=false;
 const simpleWheel=()=>newNav()&&!wheelFull;
-function setWheelFull(on){wheelFull=on;stopLoop();cancelAnimationFrame(anim);if(on){document.documentElement.setAttribute("data-wfull","1");t=1;updateBtn();document.getElementById("selset").value=wset}else document.documentElement.removeAttribute("data-wfull");document.getElementById("wback").style.display=on&&newNav()?"":"none"}
+function setWheelFull(on){wheelFull=on;if(!owner.user&&(on||!newNav()))owner=PEOPLE.find(P=>P.self)||owner; // the original wheel only lists survey users
+  stopLoop();cancelAnimationFrame(anim);if(on){document.documentElement.setAttribute("data-wfull","1");t=1;updateBtn();document.getElementById("selset").value=wset}else document.documentElement.removeAttribute("data-wfull");document.getElementById("wback").style.display=on&&newNav()?"":"none"}
 const pickText=i=>{const k=choice(owner,i),b=blk(owner,i);return k!=null?optsFor(owner,i)[k].n:BLK[b.k]};
 function nwheelSVG(){const IDX=SETS[wset],N=IDX.length,C=204,st=2*Math.PI/N,half=st/2*.94;
-  const p=(a,r)=>[C+Math.cos(a)*r,C+Math.sin(a)*r].map(x=>x.toFixed(1)),nm=owner.name.length>9?owner.name.split(" ")[0]:owner.name;
+  const p=(a,r)=>[C+Math.cos(a)*r,C+Math.sin(a)*r].map(x=>x.toFixed(1)),nm=!owner.user?(/ of /.test(owner.name)?owner.name.split(" ")[0]:owner.name.split(" ").pop()):owner.name.length>9?owner.name.split(" ")[0]:owner.name;
   let o="";IDX.forEach((i,j)=>{const a=-Math.PI/2+j*st,T=TOPICS[i],pick=choice(owner,i),al=alsoOf(owner,i),on=i===wsel,cv=convOf(owner,i),n=T.opts.length,sp=Math.min(half*.8,.075*(n-1)),ang=k=>a+(n>1?-sp+2*sp*k/(n-1):0),fk=p(a,72);
     const line=(q,col,w,d)=>`<path d="M${q[0]}L${q[1]}" fill="none" stroke="var(--${col})" stroke-width="${w}" stroke-linecap="round"${d?' stroke-dasharray="3 5"':""}/>`;
     let g=`<path class="hit" d="M${p(a-half,40)}L${p(a-half,202)}A202 202 0 0 1 ${p(a+half,202)}L${p(a+half,40)}A40 40 0 0 0 ${p(a-half,40)}Z"/>`;
@@ -1352,15 +1430,18 @@ function nwheelSVG(){const IDX=SETS[wset],N=IDX.length,C=204,st=2*Math.PI/N,half
     const dx=Math.cos(a),up=dx<-.01,deg=a*180/Math.PI+(up?180:0),[lx,ly]=p(a,115);
     g+=`<text x="${lx}" y="${ly}" dy=".35em" font-size="14" font-weight="500" text-anchor="${up?"end":"start"}" transform="rotate(${deg.toFixed(1)} ${lx} ${ly})">${esc(TSHORT[i])}</text>`;
     o+=`<g class="wt${on?" on":""}${pick==null?" none":""}" data-wt="${i}" role="button" tabindex="${on?0:-1}" aria-pressed="${on}" aria-label="${esc(T.name)}: ${esc(pickText(i))}">${g}</g>`});
-  return `<svg class="nwheel" viewBox="0 0 408 408" role="group" aria-label="${esc(owner.name)}'s wheel: ${N} topics. Use the arrow keys to move between them.">${o}<circle cx="${C}" cy="${C}" r="36" fill="var(--ink)"/><text x="${C}" y="${C}" dy=".35em" text-anchor="middle" font-size="${nm.length>7?12:15}" font-weight="700" style="fill:var(--bg)">${esc(nm)}</text></svg>`}
+  return `<svg class="nwheel" viewBox="0 0 408 408" role="group" aria-label="${esc(owner.name)}'s wheel: ${N} topics. Use the arrow keys to move between them.">${o}<circle cx="${C}" cy="${C}" r="36" fill="var(--ink)"/><text x="${C}" y="${C}" dy=".35em" text-anchor="middle" font-size="${nm.length>9?9.5:nm.length>7?12:15}" font-weight="700" style="fill:var(--bg)">${esc(nm)}</text></svg>`}
 function nwheelCard(){const i=wsel,IDX=SETS[wset],T=TOPICS[i],pick=choice(owner,i),al=alsoOf(owner,i),cv=convOf(owner,i),b=blk(owner,i),ed=wheelEdit&&canEdit(owner),tag=ed?"button":"div";
   return `<div class="nwtop"><p class="nws">${IDX.indexOf(i)+1} of ${IDX.length}</p><button type="button" data-w="prev" aria-label="Previous topic">‹</button><button type="button" data-w="next" aria-label="Next topic">›</button></div>
     <h3>${esc(T.name)}</h3><p class="nws">${esc(T.q)}</p>
     ${b?`<p class="nwn"><b>${BLK[b.k]}.</b> ${b.k==="un"?(ed?"Tap a view below to answer.":canEdit(owner)?"Tap “Change answers” to set it.":""):esc(b.n)}</p>`:""}
-    ${optsFor(owner,i).map((o,k)=>{const d=k===pick,A=!d&&al.includes(k);return `<${tag}${ed?` type="button" data-wpick="${k}" aria-pressed="${d}"`:""} class="nwo${d?" on":A?" also":""}"><i aria-hidden="true"></i><span><b>${esc(o.n)}</b><span>${esc(o.d)}</span>${d||A?`<em><br>${d?esc(owner.name)+"'s view"+(cv?` · ${cv} out of 5 sure`:""):"Also partly held"}</em>`:""}</span></${tag}>`}).join("")}
+    ${optsFor(owner,i).map((o,k)=>{const d=k===pick,A=!d&&al.includes(k);return `<${tag}${ed?` type="button" data-wpick="${k}" aria-pressed="${d}"`:""} class="nwo${d?" on":A?" also":""}"><i aria-hidden="true"></i><span><b>${esc(o.n)}</b><span>${esc(o.d)}</span>${d||A?`<em><br>${d?esc(owner.name)+"'s view"+(cv?` · ${cv} out of 5 sure`:"")+(inf(owner,i)?", worked out from their wider teaching or church":""):"Also partly held"}</em>`:""}</span></${tag}>`}).join("")}
     <div class="nwb"><button type="button" data-w="more">Read more</button>${canEdit(owner)?`<button type="button" data-w="edit"${ed?' class="on"':""} aria-pressed="${ed}">${ed?"Done changing":"Change answers"}</button>`:""}</div>`}
-function nwheelHTML(){const U=meFirst(PEOPLE.filter(P=>P.user)),IDX=SETS[wset];if(!IDX.includes(wsel))wsel=IDX[0];const X=s.querySelector(".nwx");if(X)wxOpen=X.open;if(!canEdit(owner))wheelEdit=false;
-  return `<div class="nw"><div class="nwl"><div class="nvh"><h2>${esc(owner.name)}'s wheel</h2><select data-wsel="who" aria-label="Whose wheel">${U.map(P=>`<option value="${PEOPLE.indexOf(P)}"${P===owner?" selected":""}>${esc(P.name)}</option>`).join("")}</select></div>
+// short welcome above the wheel, until it's closed or this device has its own answers
+const introHTML=()=>isAdmin||!rolesReady||lsGet("decisionwheel_intro")==="off"||PEOPLE.some(p=>p.mine)?"":`<section class="nwi" aria-label="Welcome"><b>Where Christians agree and differ</b><p>${NT} questions on the end times, salvation and church life, with the views of ${realPeople().length} people past and present.</p><div><button type="button" class="primary" data-intro="survey">Take the survey</button><button type="button" data-intro="cmp">Compare two people</button></div><button type="button" class="nwix" data-intro="off" aria-label="Close this message">×</button></section>`;
+document.addEventListener("click",e=>{const b=e.target.closest("[data-intro]");if(!b)return;const k=b.dataset.intro;if(k==="survey")openPanel(null);else if(k==="cmp"){ctab="pair";goSec("compare")}else{lsSet("decisionwheel_intro","off");draw()}});
+function nwheelHTML(){const IDX=SETS[wset];if(!IDX.includes(wsel))wsel=IDX[0];const X=s.querySelector(".nwx");if(X)wxOpen=X.open;if(!canEdit(owner))wheelEdit=false;
+  return `<div class="nw">${introHTML()}<div class="nwl"><div class="nvh"><h2>${esc(owner.name)}'s wheel</h2><select data-wsel="who" aria-label="Whose wheel">${personOpts(owner)}</select></div>
     <p class="nws">Tap a topic to see the view and the other options.</p>${nwheelSVG()}</div>
     <div class="nwc" id="nwc" aria-live="polite">${nwheelCard()}</div>
     <details class="nwx"${wxOpen?" open":""}><summary>Key and options <span class="bchev" aria-hidden="true">›</span></summary>
@@ -1408,7 +1489,7 @@ function tabPair(){if(!cwOther||cwOther===target||!PEOPLE.includes(cwOther))cwOt
   const none={s:"There are no topics where they agree.",d:"There are no topics where they differ.",x:"Both have a recorded view on every topic."}[pairF];
   return `<div class="cmp pr"><div class="nvh"><h2>Compare</h2><span><button type="button" class="mini" id="cwswap">Swap</button><button type="button" class="mini" data-menu="1">More views</button></span></div>
     <div class="prw"><label><i></i><select id="selcwA" aria-label="First person">${personOpts(A,B)}</select></label><label><i></i><select id="selcw" aria-label="Second person">${personOpts(B,A)}</select></label></div>
-    <div class="prs"><b>${S} <small>of ${S+D}</small></b><div>${S+D?"topics where they agree":"No topics yet where both have a recorded view"}<div class="prb" aria-hidden="true">${'<i class="s"></i>'.repeat(S)}${'<i class="d"></i>'.repeat(D)}${"<i></i>".repeat(X)}</div></div></div>
+    <div class="prs"><b>${S} <small>of ${S+D}</small></b><div>${S+D?"topics agree":"No topics yet where both have a recorded view"}<div class="prb" aria-hidden="true">${'<i class="s"></i>'.repeat(S)}${'<i class="d"></i>'.repeat(D)}${"<i></i>".repeat(X)}</div>${X&&S+D?`<div class="prn">${X} not compared, as one or both have no single recorded view.</div>`:""}</div></div>
     <div class="prf" role="group" aria-label="Which topics to show">${[["all","All",NT],["s","Agree",S],["d","Differ",D],["x","No view",X]].map(([k,l,c])=>`<button type="button" data-prf="${k}" class="${pairF===k?"on":""}" aria-pressed="${pairF===k}">${l} ${c}</button>`).join("")}</div>
     ${rows||`<p class="prx">${none}</p>`}`}
 s.addEventListener("click",e=>{const b=e.target.closest("[data-prf]");if(b){pairF=b.dataset.prf;renderCompare();s.querySelector(`[data-prf="${pairF}"]`).focus({preventScroll:true})}});
@@ -1456,7 +1537,7 @@ s.addEventListener("click",e=>{
     if(w==="tread"){ctab="read";readMode="topic";pendingScroll="rt-"+k;renderCompare();return}
     const P=PEOPLE[+k];P.on=true;
     if(w==="read"){ctab="read";readMode="person";pendingScroll="rp-"+k}else if(w==="bio"){ctab="bios";bioSet="people";bioSimple=false;pendingScroll="bio-"+k}else{ctab=newNav()?"pair":"cwheel";if(P!==target)cwOther=P}
-    renderCompare();return}
+    renderCompare();if(newNav()&&ctab==="pair")window.scrollTo(0,0);return}
   const cw=e.target.closest("[data-cw]");if(cw){cwMode=cw.dataset.cw;renderCompare();return}
   const rm=e.target.closest("[data-rm]");if(rm){readMode=rm.dataset.rm;renderCompare();return}
   const vsb=e.target.closest("[data-vs]");if(vsb){const [k,v]=vsb.dataset.vs.split(":"),on=v==="1";if(k==="bio"){bioSimple=on;lsSet("decisionwheel_bioview",on?"simple":"full")}else{chSimple=on;lsSet("decisionwheel_chview",on?"simple":"full")}renderCompare();return}
@@ -1759,4 +1840,5 @@ applyTheme();
 // offline: once the app is opened from the website, it keeps working with no internet (phone or PC)
 if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))navigator.serviceWorker.register("sw.js").catch(()=>{});
 
+markNav();
 </script></body></html>
