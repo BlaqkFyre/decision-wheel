@@ -87,9 +87,16 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-28 | `652bb51` | Source links for the Millennium placements | Sixteen placements that showed only a source count now link to the source itself, each reopened and checked, with better quotes. Every Millennium placement now has a link. Swindoll's Rapture view is now in his own published words. Nobody's placement changed. Data files ?v=20261228j |
 | 2026-12-28 | `7376f39` | Source links for the Atonement placements | Twenty placements that showed only a source count now link to the source itself, each checked, with quotes in place of book titles. Every Atonement placement now has a link. Nobody's placement changed; MacDonald's is now marked inferred. Data files ?v=20261228k |
 | 2026-12-28 | `46b6a27` | Clearer topic descriptions, checked against sources | Eleven option descriptions reworded in the app and the survey, each checked against a source, plus two dates on the topic pages (Calvin's Psychopannychia; Church of England women bishops). Nobody's placement or answer changed. Data files ?v=20261228l |
-| 2026-12-28 | (next) | Stronger sources for the Molinist description | Research notes only. The Molinist wording was checked against CCEL (Molina's biography, Hodge, Berkhof) and stays as it is. Nothing in the app's data changed |
+| 2026-12-28 | `b5328b5` | Stronger sources for the Molinist description | Research notes only. The Molinist wording was checked against CCEL (Molina's biography, Hodge, Berkhof) and stays as it is. Nothing in the app's data changed |
+| 2026-12-28 | (next) | Add William Lane Craig and Kenneth Keathley | New people: William Lane Craig (12 topics) and Kenneth Keathley (3 topics), the first researched Molinists. Nobody else changed. Data files now `?v=20261228m` |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-28: Add William Lane Craig and Kenneth Keathley
+- **William Lane Craig**: Post-trib, Future individual, Eternal, Conscious, Molinist, Open but cautious, Believer's baptism, Inclusivist, Conditional security, Old earth, Memorial, Penal substitution. All from his own class transcripts and articles. Six topics stay blank, including the Millennium ("I don't have any final verdict") and Women in ministry.
+- **Kenneth Keathley**: Molinist, Perseverance (inferred, from a review of his book), Old earth. The other 15 topics stay blank.
+- Craig's profile notes three controversies: Genesis 1-11 as "mytho-history", his neo-Apollinarian view of Christ, and his defence of the command to destroy the Canaanites.
+- Churches tab: Craig under Reasonable Faith and (partial) Methodist; Keathley under the Southern Baptist Convention (partial).
 
 ### 2026-12-28: Clearer topic descriptions
 - **Rapture, Post-trib**: "The Church isn't taken away before the tribulation; rapture and return are one event."

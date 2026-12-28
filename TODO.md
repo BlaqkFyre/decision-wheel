@@ -151,7 +151,8 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [ ] Topic pages (TINFO): check the rest of the history notes and 'who holds this' lists against sources
 - [ ] Find a source on premillennialists who don't take the 1,000 years literally, then reword
 - [x] Stronger sources for the Molinist description: CCEL (Molina, Hodge, Berkhof) (28 Dec 2026)
-- [ ] Confirm Kenneth Keathley as a Molinist from his own work
+- [x] Added William Lane Craig (12 topics) and Kenneth Keathley (3); Keathley confirmed as a Molinist (28 Dec 2026)
+- [ ] Keathley: check Security against his book (chapter 6) and look for his other topics
 - [x] Source links beside the 20 Atonement placements (28 Dec 2026)
 - [ ] George MacDonald on the Atonement: Victory & restoration (inferred) or Moral influence? He refused to offer a theory
 - [x] Source links beside the 16 Millennium placements; Swindoll's own words on the Rapture (28 Dec 2026)
