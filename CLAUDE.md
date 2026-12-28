@@ -38,6 +38,7 @@ Claude: keep this prompt up to date if the repo location, live link or key files
 - Backups: git history is the backup of `index.html` and its `dw-saved` data. Data saved only in a browser (e.g. on the phone) isn't backed up until it is exported and imported into the PC copy and committed. Remind Luke of this when he mentions changes made on the phone.
 - Ask clarifying questions in the chat. Show preview images before big UI changes. Do work in small steps when asked.
 - Mobile-first, modern, uncluttered. Colour modes: Light, charcoal-grey Dark, BookWorm (parchment, serif font) and LampLight (dark leather and gold, modern font), set by `data-mode` on `<html>`. Teal accent in Light/Dark. Equal-size rounded buttons that wrap (no sideways scrolling on phones).
+- New layout (`html[data-nav=new]`, saved per device as `decisionwheel_layout`, off by default): `navHead()`, `goSec()`, `menuHTML()`, `setLayout()`. The classic layout must keep working until Luke retires it, so test both. The `#menu` dialog is also the Settings panel in the classic layout.
 - Pills: thin grey border when closed, teal when open. The views inside a topic page keep their gold border.
 
 ## Pushing from a cloud session (Claude working from GitHub, not Luke's PC)
