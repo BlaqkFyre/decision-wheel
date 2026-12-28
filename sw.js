@@ -1,9 +1,9 @@
 // Decision Wheel offline support.
 // The app page and its data files (data/*.js) are fetched fresh whenever you're online (so you always get the latest version),
 // and the last copies are kept so the app still opens with no internet.
-const CACHE = "decision-wheel-v3";
+const CACHE = "decision-wheel-v4";
 const DATA = ["./data/topics.js", "./data/people.js", "./data/research.js", "./data/reading.js", "./data/churches.js", "./data/scholars.js"];
-const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", ...DATA];
+const FILES = ["./", "./index.html", "./manifest.webmanifest?v=2", "./icon.svg?v=2", "./icon-192.png?v=2", "./icon-512.png?v=2", "./apple-touch-icon.png?v=2", ...DATA];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));

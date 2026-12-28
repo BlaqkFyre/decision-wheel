@@ -25,7 +25,7 @@ Claude: keep this prompt up to date if the repo location, live link or key files
 | `data/churches.js` | CH_STATUS, CHURCHES |
 | `data/scholars.js` | SCHOLARS, SCHOLAR_AFF: Scholars & academics (not on the wheel). Rule: academics whose work looks like scholarship, mostly non-professing or non-Christian; anyone on the wheel needs views on 3+ topics (or Luke wants them there). A scholar who reaches 3+ views also goes into PEOPLE with `scholar:true` |
 | `survey.html` | Standalone survey Luke sends to people; they email back a `DW1:…:END` code that he pastes into the app |
-| `manifest.webmanifest`, `sw.js`, `icon-*.png`, `apple-touch-icon.png` | Offline / home-screen support (service worker: network first, cached copy offline) |
+| `manifest.webmanifest`, `sw.js`, `icon.svg`, `icon-*.png`, `apple-touch-icon.png` | Offline / home-screen support (service worker: network first, cached copy offline) |
 | `TODO.md` | Plans, done list and open items. Update it with every change |
 | `RESEARCH_LOG.md` | Research method plus every source used or tried, person by person |
 | `CHANGELOG.md` | One row per commit (date, hash, title, people/topics/data changed) plus the detailed placements for each person added or changed. Also explains how backups work |
@@ -43,6 +43,7 @@ Claude: keep this prompt up to date if the repo location, live link or key files
 - New layout Compare: `tabPair()` (`ctab==="pair"`, new layout only; the classic layout falls back to `cwheel`). `--other` is the second person's colour; a new theme whose accent is brown, gold or pink should be added to its blue list.
 - Sorting on Topics and People: `SORTS`, `sortBy` (off by default; saved as `decisionwheel_sort_t` / `_p`), `topicOrder()`, `sortPeople()`. `ring(n,of,what)` draws the count badge. Topic numbers and element ids always follow the TOPICS order, whatever the sort.
 - Topics graph: `tabTopicsGraph()` (`topicGraph`, saved in `decisionwheel_topicview` as `graph`). One colour, plain HTML bars, whole app in all eras so it matches the "who holds this" pop-up.
+- Icons: `icon.svg` (tab), `icon-192/512.png`, `icon-maskable.png` (Android), `apple-touch-icon.png`. When one changes, raise its `?v=` in index.html, survey.html, manifest and sw.js, and the cache name in sw.js. The header logo is inline and uses `--teal` and `--logo`.
 - Extra themes (`THEMES` in index.html, from the Lexie and Unmuddle apps): each is an `html[data-mode=<id>]` block of the usual colour variables, and `data-paint` on `<html>` makes the drawings use those variables instead of the dark-mode invert filter. A new theme needs its id in the head script too (the dark list and the full list). The `#theme` button only cycles the five basic modes.
 - Pills: thin grey border when closed, teal when open. The views inside a topic page keep their gold border.
 
