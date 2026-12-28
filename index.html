@@ -1290,10 +1290,10 @@ function nwheelSVG(){const IDX=SETS[wset],N=IDX.length,C=204,st=2*Math.PI/N,half
   let o="";IDX.forEach((i,j)=>{const a=-Math.PI/2+j*st,T=TOPICS[i],pick=choice(owner,i),al=alsoOf(owner,i),on=i===wsel,cv=convOf(owner,i),n=T.opts.length,sp=Math.min(half*.8,.075*(n-1)),ang=k=>a+(n>1?-sp+2*sp*k/(n-1):0),fk=p(a,72);
     const line=(q,col,w,d)=>`<path d="M${q[0]}L${q[1]}" fill="none" stroke="var(--${col})" stroke-width="${w}" stroke-linecap="round"${d?' stroke-dasharray="3 5"':""}/>`;
     let g=`<path class="hit" d="M${p(a-half,40)}L${p(a-half,202)}A202 202 0 0 1 ${p(a+half,202)}L${p(a+half,40)}A40 40 0 0 0 ${p(a-half,40)}Z"/>`;
-    T.opts.forEach((_,k)=>{if(k!==pick&&!al.includes(k))g+=line([fk,p(ang(k),99)],"line",1.6)});
-    const w=cv?1.8+cv*.6:3;g+=line([p(a,42),fk],pick==null?"grey":"teal",pick==null?2:w.toFixed(1),pick==null);
-    T.opts.forEach((_,k)=>{if(k===pick)return;const A=al.includes(k),[x,y]=p(ang(k),A?88:99);if(A)g+=line([fk,[x,y]],"teal",1.8);g+=`<circle cx="${x}" cy="${y}" r="${A?4:3}" ${A?'fill="var(--bg)" stroke="var(--teal)" stroke-width="2"':'fill="var(--grey)"'}/>`});
-    if(pick!=null){const q=p(ang(pick),103);g+=line([fk,q],"teal",w.toFixed(1))+`<circle cx="${q[0]}" cy="${q[1]}" r="6.5" fill="var(--teal)"/>`}
+    T.opts.forEach((_,k)=>{if(k!==pick&&!al.includes(k))g+=line([fk,p(ang(k),99)],"line",1.3)});
+    const w=cv?1+cv*.28:1.7;g+=line([p(a,42),fk],pick==null?"grey":"teal",pick==null?1.6:w.toFixed(2),pick==null);
+    T.opts.forEach((_,k)=>{if(k===pick)return;const A=al.includes(k),[x,y]=p(ang(k),A?88:99);if(A)g+=line([fk,[x,y]],"teal",1.3);g+=`<circle cx="${x}" cy="${y}" r="${A?4:3}" ${A?'fill="var(--bg)" stroke="var(--teal)" stroke-width="2"':'fill="var(--grey)"'}/>`});
+    if(pick!=null){const q=p(ang(pick),103);g+=line([fk,q],"teal",w.toFixed(2))+`<circle cx="${q[0]}" cy="${q[1]}" r="5.8" fill="var(--teal)"/>`}
     const dx=Math.cos(a),up=dx<-.01,deg=a*180/Math.PI+(up?180:0),[lx,ly]=p(a,115);
     g+=`<text x="${lx}" y="${ly}" dy=".35em" font-size="14" font-weight="500" text-anchor="${up?"end":"start"}" transform="rotate(${deg.toFixed(1)} ${lx} ${ly})">${esc(TSHORT[i])}</text>`;
     o+=`<g class="wt${on?" on":""}${pick==null?" none":""}" data-wt="${i}" role="button" tabindex="${on?0:-1}" aria-pressed="${on}" aria-label="${esc(T.name)}: ${esc(pickText(i))}">${g}</g>`});
