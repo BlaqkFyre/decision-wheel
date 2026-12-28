@@ -606,5 +606,21 @@ Twenty placements: MacArthur, Grudem, Piper, Wright, Stott, Sproul, Keller, Pack
 - **Second check (28 Dec 2026)**: every quote was looked up again in its source before publishing. Only Origen's note changed, because it had turned his question into a flat statement.
 - **Swindoll, Fruchtenbaum**: these are ministry statements, not signed quotes. Swindoll's own words are still wanted.
 
+## Topic descriptions checked against sources (28 Dec 2026)
+Westminster and other confession texts were read in Schaff, Creeds of Christendom vol. 3: https://ccel.org/ccel/schaff/creeds3/creeds3.iv.xvii.ii.html
+- **Post-trib**: Storms, Grudem, Packer and Gregg, already quoted in the app. Some don't expect a set seven-year tribulation, so the text no longer assumes one.
+- **One people**: Westminster 7.5-6 ("both Jews and Gentiles... one and the same" covenant); Storms, "Only one people of God"; Tripp on the heirs of the promises.
+- **Daniel, Fulfilled**: Gentry, Calvin and Gill (Christ and AD 70); Athas (170-163 BCE), hence "usually".
+- **Antichrist, Historical**: Calvin, Institutes 4.7.25 ("we call the Roman Pontiff Antichrist"); Westminster 25.6 (original); Sproul and Gentry on Nero.
+- **Eternal**: Westminster 33.2 ("eternal torments... from the presence of the Lord"), citing 2 Thess 1:9.
+- **Calvinist**: Westminster 3.5 ("without any foresight of faith or good works").
+- **Molinist**: https://en.wikipedia.org/wiki/Molinism only (secondary); plato.stanford.edu is not reachable from here. Worth a stronger source.
+- **Infant**: Westminster 28.4; Augustine, Enchiridion 43 (https://www.newadvent.org/fathers/1302.htm); Aquinas III q.68 a.9 (https://www.newadvent.org/summa/4068.htm).
+- **Once saved, always saved**: Fruchtenbaum (not lost "by ceasing to believe") and Stanley, already quoted in the app. DTS and the BF&M don't go that far, hence "some say".
+- **Perseverance**: Westminster 17.1; Grudem, Systematic Theology ("only those who persevere until the end have been truly born again").
+- **Real presence**: Aquinas III q.75 (transubstantiation); https://en.wikipedia.org/wiki/Real_presence_of_Christ_in_the_Eucharist for the Lutheran and Orthodox explanations.
+- **Dates**: https://en.wikipedia.org/wiki/Psychopannychia (1534 manuscript, 1542 print); https://en.wikipedia.org/wiki/Libby_Lane (synod vote July 2014, consecrated 26 January 2015).
+- **Not changed**: Premillennial. The idea that some don't insist on a literal 1,000 years had no direct source, so "literal" stays for now.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.

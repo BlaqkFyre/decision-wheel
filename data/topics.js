@@ -10,7 +10,7 @@ const TOPICS=[
  {name:"Rapture timing",q:"When are believers caught up (1\u00a0Thess\u00a04)?",pick:0,opts:[
    {s:"Pre-trib",n:"Pre-tribulation",d:"The Church is raptured before the seven-year tribulation."},
    {s:"Mid / Pre-wrath",n:"Mid-trib / Pre-wrath",d:"Raptured partway through, before God's wrath is poured out."},
-   {s:"Post-trib",n:"Post-tribulation",d:"The Church goes through it; rapture and return are one event."}]},
+   {s:"Post-trib",n:"Post-tribulation",d:"The Church isn't taken away before the tribulation; rapture and return are one event."}]},
  {name:"Reading Revelation",q:"How do Revelation's prophecies map onto history?",pick:0,opts:[
    {s:"Futurist",n:"Futurist",d:"Most of Revelation (ch. 4–22) is still to come."},
    {s:"Preterist",n:"Preterist",d:"Much was fulfilled in the first century (AD 70); Christ's return is still future."},
@@ -19,16 +19,16 @@ const TOPICS=[
  {name:"Israel & the Church",q:"How do Israel and the Church relate in God's plan?",pick:0,also:[1],opts:[
    {s:"Distinct",n:"Distinct (Dispensational)",d:"Separate peoples; God's promises to Israel are fulfilled to Israel."},
    {s:"Progressive",n:"Progressive dispensational",d:"Distinct but closely joined in one unfolding kingdom plan."},
-   {s:"One people",n:"One people (Covenant)",d:"The Church continues Israel as the one people of God."}]},
+   {s:"One people",n:"One people (Covenant)",d:"Jews and Gentiles who trust Christ are one people of God and share the promises made to Israel."}]},
  {name:"Daniel's 70th week",q:"Is the final 'week' of Daniel\u00a09:24–27 fulfilled?",pick:0,opts:[
    {s:"Still future",n:"Still future",d:"A gap follows week 69; the 70th is the coming tribulation."},
-   {s:"Fulfilled",n:"Fulfilled in Christ",d:"Fulfilled in Christ's ministry, death and the first century."}]},
+   {s:"Fulfilled",n:"Fulfilled in Christ",d:"Already fulfilled, usually in Christ's ministry and death and the first century; not a future tribulation."}]},
  {name:"The Antichrist",q:"Who or what is the Antichrist?",pick:0,opts:[
    {s:"Future individual",n:"Future individual",d:"A single world ruler who rises in the last days."},
-   {s:"Historical",n:"Historical figure",d:"A past figure or institution (e.g. Nero, the papacy)."},
+   {s:"Historical",n:"Historical figure",d:"A figure or institution already seen in history (e.g. Nero, the papacy)."},
    {s:"Spirit / system",n:"Recurring spirit",d:"A spirit of opposition to Christ present in every age."}]},
  {name:"Final judgment",q:"What is the fate of those who reject Christ?",pick:0,opts:[
-   {s:"Eternal",n:"Eternal conscious punishment",d:"Unending, conscious separation from God."},
+   {s:"Eternal",n:"Eternal conscious punishment",d:"Unending, conscious punishment, shut out from God's presence."},
    {s:"Annihilation",n:"Annihilationism",d:"The unsaved are finally destroyed and cease to exist."},
    {s:"Universalism",n:"Universal reconciliation",d:"All are eventually reconciled to God."}]},
  {name:"After death",q:"Where are believers between death and resurrection?",pick:0,opts:[
@@ -39,23 +39,23 @@ const TOPICS=[
    {s:"Re-creation",n:"Annihilation & re-creation",d:"The present universe is burned up entirely and God creates a new one from nothing (2 Pet 3:10)."},
    {s:"Spiritual heaven",n:"Spiritual heaven",d:"Eternity is a non-earthly, heavenly existence centred on the vision of God."}]},
  {name:"Election",q:"How do God's choice and ours relate in salvation?",pick:1,opts:[
-   {s:"Calvinist",n:"Calvinist",d:"God unconditionally chooses who will be saved."},
+   {s:"Calvinist",n:"Calvinist",d:"God chooses who will be saved, not because of any faith or good works he foresaw in them."},
    {s:"Arminian",n:"Arminian",d:"God elects based on foreseen faith; grace can be resisted."},
-   {s:"Molinist",n:"Molinist",d:"God's 'middle knowledge' reconciles sovereignty and free will."}]},
+   {s:"Molinist",n:"Molinist",d:"God knows what each person would freely choose in any situation ('middle knowledge') and plans with that in view."}]},
  {name:"Spiritual gifts",q:"Do tongues, prophecy and healing continue today?",pick:1,opts:[
    {s:"Continuationist",n:"Continuationist",d:"All gifts of the Spirit continue in the Church today."},
    {s:"Open but cautious",n:"Open but cautious",d:"Open to miraculous gifts, but wary of excesses."},
    {s:"Cessationist",n:"Cessationist",d:"Miraculous sign gifts ceased with the apostles."}]},
  {name:"Baptism",q:"Who should be baptised?",pick:0,opts:[
    {s:"Believer's",n:"Believer's baptism",d:"Only those who personally profess faith."},
-   {s:"Infant",n:"Infant baptism",d:"Children of believers are baptised as covenant members."}]},
+   {s:"Infant",n:"Infant baptism",d:"Infants are baptised too: as children of the covenant (Reformed), or to wash away original sin (Catholic, Augustine)."}]},
  {name:"Missions & the unreached",q:"Can those who never hear the gospel be saved?",pick:0,opts:[
    {s:"Exclusivist",n:"Exclusivism",d:"Salvation needs conscious faith in Christ — which makes reaching the unreached urgent."},
    {s:"Inclusivist",n:"Inclusivism",d:"Some may be saved through Christ's work by responding to the light they have."},
    {s:"Hopeful agnostic",n:"Hopeful agnosticism",d:"Scripture doesn't say; trust God's justice and keep sending."}]},
  {name:"Eternal security",q:"Can a true believer lose their salvation?",pick:0,opts:[
-   {s:"OSAS",n:"Once saved, always saved",d:"Salvation can never be lost, whatever happens later in life."},
-   {s:"Perseverance",n:"Perseverance of the saints",d:"True believers are kept by God and will persevere in faith."},
+   {s:"OSAS",n:"Once saved, always saved",d:"A true believer can never lose salvation; some say not even by ceasing to believe."},
+   {s:"Perseverance",n:"Perseverance of the saints",d:"God keeps true believers in faith to the end; those who finally fall away were never truly born again."},
    {s:"Conditional",n:"Conditional security",d:"A believer can fall away and forfeit salvation."}]},
  {name:"Creation",q:"How, and how long ago, did God create?",pick:0,opts:[
    {s:"Young earth",n:"Young-earth creation",d:"Six 24-hour days, roughly 6,000–10,000 years ago."},
@@ -69,7 +69,7 @@ const TOPICS=[
  {name:"Lord's Supper",q:"What happens at the Lord's Supper?",pick:0,opts:[
    {s:"Memorial",n:"Memorial",d:"A remembrance and proclamation of Christ's death (e.g. the Brethren 'breaking of bread')."},
    {s:"Spiritual presence",n:"Spiritual presence",d:"Christ is spiritually present, nourishing believers by faith (Calvin)."},
-   {s:"Real presence",n:"Real presence",d:"Christ's body and blood are truly present in, with and under the bread and wine (Lutheran)."}]},
+   {s:"Real presence",n:"Real presence",d:"Christ's body and blood are truly present, not just symbolised. Catholics, Orthodox and Lutherans explain how in different ways."}]},
  {name:"Atonement",q:"What did Christ's death achieve, and how?",pick:null,opts:[
    {s:"Penal substitution",n:"Penal substitution",d:"Christ bore the penalty for sin in our place, satisfying God's justice."},
    {s:"Victory & restoration",n:"Christus Victor & restoration",d:"Christ defeats sin, death and the devil; his offered life cleanses and restores people and creation to God."},
@@ -154,7 +154,7 @@ const TINFO=[
      {for:["1 Cor 15:22","1 Cor 15:28","Col 1:19-20","Rom 5:18","Phil 2:10-11","1 Tim 2:4","1 Tim 4:10"],against:["Matt 25:46","Matt 7:13-14","John 3:36","2 Thess 1:9","Rev 20:15","Heb 9:27"],
       who:"Historically the Universalist Church of America (now Unitarian Universalist); some Orthodox voices (David Bentley Hart); Karl Barth (hopeful); Robin Parry ('The Evangelical Universalist')."}]},
  {about:"Whether believers who die are consciously with Christ while they wait for the resurrection of the body, or 'sleep' unconsciously until then.",
-  contro:[["Calvin's first theological work, 'Psychopannychia' (1542), argued against soul sleep.",["A"]],["Catholic purgatory is a separate debate about the same period; Protestants reject it.",["A"]],["Some modern scholars question the body–soul distinction that the conscious view assumes.",["H", "M"]]],
+  contro:[["Calvin's first theological work, 'Psychopannychia' (written 1534, printed 1542), argued against soul sleep.",["A"]],["Catholic purgatory is a separate debate about the same period; Protestants reject it.",["A"]],["Some modern scholars question the body–soul distinction that the conscious view assumes.",["H", "M"]]],
   o:[{for:["Phil 1:21-23","2 Cor 5:6-8","Luke 23:43","Luke 16:19-31","Rev 6:9-11","Matt 17:3"],against:["1 Thess 4:13-15","Eccl 9:5","Eccl 9:10","Ps 146:4","John 11:11-14"],
       who:"Nearly all churches: Catholic, Orthodox, Lutheran, Reformed (Westminster 32), Anglican, Baptist, Pentecostal."},
      {for:["Eccl 9:5","Eccl 9:10","Ps 6:5","Ps 115:17","Ps 146:4","John 11:11-14","1 Thess 4:13-16","Dan 12:2"],against:["Phil 1:23","2 Cor 5:8","Luke 23:43","Rev 6:9-10"],
@@ -216,7 +216,7 @@ const TINFO=[
      {for:["Gen 1:1-2","Isa 45:18","Jer 4:23-26","Ezek 28:12-17"],against:["Exod 20:11","Gen 1:31","Rom 5:12","Mark 10:6"],
       who:"Popularised by Thomas Chalmers (1814), G.H. Pember and the Scofield Reference Bible notes; common among dispensational teachers before the 1960s. John Sailhamer's 'historical creationism' is a related view: literal days, with the earth's age left open."}]},
  {about:"Whether women can serve as pastors and elders, or whether those roles are reserved for qualified men.",
-  contro:[["The Danvers Statement (CBMW, 1987) and 'Men, Women and Biblical Equality' (CBE, 1989) set out the two main positions.",["H"]],["The Southern Baptist Convention removed Saddleback Church in 2023 over women pastors.",["M"]],["The Church of England ordained women priests (1994) and bishops (2014).",["H", "M"]],["How to translate Junia 'among the apostles' (Rom 16:7); the 2016 debate over the eternal subordination of the Son.",["M"]]],
+  contro:[["The Danvers Statement (CBMW, 1987) and 'Men, Women and Biblical Equality' (CBE, 1989) set out the two main positions.",["H"]],["The Southern Baptist Convention removed Saddleback Church in 2023 over women pastors.",["M"]],["The Church of England ordained women priests from 1994 and voted to allow women bishops in 2014 (the first was consecrated in 2015).",["H", "M"]],["How to translate Junia 'among the apostles' (Rom 16:7); the 2016 debate over the eternal subordination of the Son.",["M"]]],
   o:[{for:["1 Tim 2:11-14","1 Tim 3:1-7","Titus 1:5-9","1 Cor 11:3","1 Cor 14:33-35","Eph 5:22-33"],against:["Gal 3:28","Acts 2:17-18","Rom 16:1-7","Judg 4:4-5","Acts 18:26"],
       who:"Southern Baptists (Baptist Faith & Message 2000), Presbyterian Church in America, OPC, Sydney Anglicans, Lutheran Church–Missouri Synod, many Brethren; Catholic and Orthodox (male priesthood, on different grounds)."},
      {for:["1 Tim 3:1-7","Acts 18:26","Rom 16:1-7","1 Cor 11:5","Acts 2:17-18"],against:["1 Tim 2:11-12","1 Cor 14:34","Gal 3:28"],

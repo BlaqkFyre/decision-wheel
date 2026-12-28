@@ -85,9 +85,23 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-28 | `bf63ec8` | Better sources for four Rapture placements | Keller, Wright, Sproul and Packer now rest on their own books and sermons. Keller was blank and is now Post-tribulation (one return). Packer is no longer marked inferred. Wright and Sproul keep their placement with stronger quotes. Data files ?v=20261228h |
 | 2026-12-28 | `f18a157` | Source links for the other Rapture placements | Twelve placements that showed only a source count now link to the source itself, each reopened and checked. Bock, Chuck Smith, Storms, Jeremiah and Gregg have better quotes. Gregg and Bar are no longer marked inferred. Nobody's placement changed. Data files ?v=20261228i |
 | 2026-12-28 | `652bb51` | Source links for the Millennium placements | Sixteen placements that showed only a source count now link to the source itself, each reopened and checked, with better quotes. Every Millennium placement now has a link. Swindoll's Rapture view is now in his own published words. Nobody's placement changed. Data files ?v=20261228j |
-| 2026-12-28 | (next) | Source links for the Atonement placements | Twenty placements that showed only a source count now link to the source itself, each checked, with quotes in place of book titles. Every Atonement placement now has a link. Nobody's placement changed; MacDonald's is now marked inferred. Data files ?v=20261228k |
+| 2026-12-28 | `7376f39` | Source links for the Atonement placements | Twenty placements that showed only a source count now link to the source itself, each checked, with quotes in place of book titles. Every Atonement placement now has a link. Nobody's placement changed; MacDonald's is now marked inferred. Data files ?v=20261228k |
+| 2026-12-28 | (next) | Clearer topic descriptions, checked against sources | Eleven option descriptions reworded in the app and the survey, each checked against a source, plus two dates on the topic pages (Calvin's Psychopannychia; Church of England women bishops). Nobody's placement or answer changed. Data files ?v=20261228l |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-28: Clearer topic descriptions
+- **Rapture, Post-trib**: "The Church isn't taken away before the tribulation; rapture and return are one event."
+- **Israel, One people**: "Jews and Gentiles who trust Christ are one people of God and share the promises made to Israel."
+- **Daniel's 70th week, Fulfilled**: "Already fulfilled, usually in Christ's ministry and death and the first century; not a future tribulation."
+- **Antichrist, Historical**: "A figure or institution already seen in history (e.g. Nero, the papacy)."
+- **Final judgment, Eternal**: "Unending, conscious punishment, shut out from God's presence."
+- **Election, Calvinist**: "God chooses who will be saved, not because of any faith or good works he foresaw in them."
+- **Election, Molinist**: "God knows what each person would freely choose in any situation ('middle knowledge') and plans with that in view."
+- **Baptism, Infant**: "Infants are baptised too: as children of the covenant (Reformed), or to wash away original sin (Catholic, Augustine)."
+- **Security, Once saved always saved**: "A true believer can never lose salvation; some say not even by ceasing to believe."
+- **Security, Perseverance**: "God keeps true believers in faith to the end; those who finally fall away were never truly born again."
+- **Lord's Supper, Real presence**: "Christ's body and blood are truly present, not just symbolised. Catholics, Orthodox and Lutherans explain how in different ways."
 
 ### 2026-12-28: Source links for the Atonement placements
 - **MacArthur, Grudem, Piper, Wright, Stott, Sproul, Keller, Packer, Irenaeus, Origen**: Atonement unchanged; book titles and summaries replaced by their own words.
