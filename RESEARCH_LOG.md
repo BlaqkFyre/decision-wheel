@@ -545,5 +545,19 @@ No option changed. A person's own books, church and ministry count as one source
 - Not placed: Lennox on those who never hear, because the only source is a critic's blog ( https://old-baptist-test.blogspot.com/2024/07/about-those-who-never-heard.html ). Comer on the Supper, because the words a search credited to him were Gerald Sittser's.
 - Worth checking later: Adeyemo is Exclusivist here, but the same 2.2 article says God will judge those who never heard by how they respond to the light he gives them. Placement left as it was.
 
+## Everyone else (stage 6, 28 Dec 2026)
+45 placements for 13 people; none for Lewis, Warren, Tsarfati or Bock. Two rounds of searching each. Links are in SOURCED in data/research.js, and every quotation was checked against its source.
+- **Books on the Internet Archive** (Stott, Bruce, Packer, Pinnock, Chandler, Jeremiah): most are library loans, so these were read as short passages through the Archive's search-inside tool, not cover to cover. Wider context wasn't seen. Tidied only for line-break hyphens and stray quote marks.
+- **Gregg**: his lecture transcripts on OpenTheo (https://opentheo.org/steve-gregg). They look machine-made, so small wording errors are possible.
+- **MacDonald**: The Hope of the Gospel and Unspoken Sermons (Project Gutenberg). Also searched: A Dish of Orts, The Miracles of Our Lord.
+- **Gentry**: https://postmillennialworldview.com. Guest posts and quoted authors were not used as his view (for example the tongues article by Anthony Faggiano).
+- **Tripp**: Ask Paul Tripp transcripts (https://www.paultripp.com).
+- **Bar**: https://eitan.bar. **Athas**: https://withmeagrepowers.wordpress.com. **Jeremiah**: https://davidjeremiah.blog.
+- **Skarsaune**: a four-part article first printed in Misjonsblad for Israel, no. 2, 2002, republished by Finn Publishing (https://www.finnpublishing.no). English translations are ours.
+- **Tsarfati**: https://beholdisrael.org/statement-of-faith/ . **Warren**: pastorrick.com devotionals, MinistryWatch and Pew interviews. **Lewis**: The World's Last Night transcript, Letters to Malcolm, The Problem of Pain, God in the Dock.
+- Tried but not readable: blogs.bible.org, bible.org, banneroftruth.org and wng.org (blocked), sermons.love (moved), several voice.dts.edu podcast pages (missing), Chandler's Revelation sermons (no transcript).
+- Judgement calls: Bar's Soul sleep and Inclusivist are inferred from single articles. Jeremiah's Election is inferred because the article defends predestination without the word Calvinist. Gregg's Antichrist is inferred because he says he can't be certain. Packer's Rapture is inferred because only part of the sentence could be read. Pinnock's Creation comes partly from a book written with Robert Brow.
+- Not placed: Athas on Israel, because he rejects both the modern-state view and the replacement view. Bock on women, because a search credited him with a complementarian comment that couldn't be opened to check. Bruce on the Millennium, because the only source is a critic working from memory.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.

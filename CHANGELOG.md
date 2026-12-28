@@ -68,9 +68,27 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-28 | `bf01a3c` | Add Charles Stanley and Chuck Swindoll | People added: Charles Stanley (1932–2023, First Baptist Atlanta, In Touch): 14 of 18 topics placed, 4 inferred. Chuck Swindoll (b. 1934, Insight for Living, Stonebriar): 15 of 18 placed, 4 inferred. Added to the Southern Baptist, Dallas Seminary and non-denominational church lists. Data files ?v=20261228a. No one else, no answers and no queue changed |
 | 2026-12-28 | `6dbbac2` | Fill blanks for the historic voices | Stage 4 of the blanks plan: 35 new placements for 7 people, each with a quote and link (8 inferred): Origen (7), Irenaeus (6), Aquinas (6), Calvin (5), Jerome (5), Augustine (3), Darby (3). Their other topics stay blank, 13 of them with a new reason. Data files ?v=20261228b. No earlier placement changed |
 | 2026-12-28 | `0273dcd` | Use period wording for writers before the Reformation | Election now reads "God's choice first" (was Calvinist) for Augustine and Aquinas, and "Free will" (was Arminian) for Irenaeus, Origen and Jerome. Same option underneath, so no placement, match, answer or survey code changed. Data files ?v=20261228c |
-| 2026-12-28 | (next) | Fill blanks for the thinnest profiles | Stage 5 of the blanks plan: 32 new placements for 7 people, each with a quote and link (7 inferred): Begg (11), Ortlund (6), McLaughlin (5), Cahn (4), Adeyemo (3), Lennox (2), Comer (1). Nothing clear was found for Phil Bray. Their other 92 blanks now say why. Data files ?v=20261228d. No earlier placement changed |
+| 2026-12-28 | `34d0624` | Fill blanks for the thinnest profiles | Stage 5 of the blanks plan: 32 new placements for 7 people, each with a quote and link (7 inferred): Begg (11), Ortlund (6), McLaughlin (5), Cahn (4), Adeyemo (3), Lennox (2), Comer (1). Nothing clear was found for Phil Bray. Their other 92 blanks now say why. Data files ?v=20261228d. No earlier placement changed |
+| 2026-12-28 | (next) | Fill blanks for everyone else | Stage 6 of the blanks plan: 45 new placements for 13 people, each with a quote and link (20 inferred): Gregg (9), Stott (6), Jeremiah (4), MacDonald, Bruce, Pinnock, Tripp, Bar and Athas (3 each), Packer, Gentry, Chandler and Skarsaune (2 each). Nothing clear was found for Lewis, Warren, Tsarfati or Bock. The 137 topics still blank all have a reason. Data files ?v=20261228e. No earlier placement changed |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-28: Fill blanks for everyone else
+- **Gregg**: Israel One people, Antichrist Historical *(inferred)*, After death Conscious, New creation Renewal, Baptism Believer's, Security Conditional, Creation Young Earth *(inferred)*, Women Complementarian, Supper Memorial *(inferred)*.
+- **Stott**: Millennium Amil, Antichrist Future individual *(inferred)*, New creation Renewal *(inferred)*, Election Calvinist *(inferred)*, Security Perseverance, Supper Spiritual presence.
+- **Jeremiah**: After death Conscious, New creation Renewal *(inferred)*, Election Calvinist *(inferred)*, Gifts Cessationist *(inferred)*.
+- **MacDonald** *(all inferred)*: After death Conscious, New creation Renewal, Creation Evolutionary.
+- **Bruce**: Israel One people, After death Conscious *(inferred)*, New creation Renewal.
+- **Pinnock**: Security Conditional, Creation Evolutionary *(inferred)*, Atonement Victory and restoration.
+- **Tripp**: Israel One people, After death Conscious, New creation Re-creation. No single view: Rapture, Reading Revelation.
+- **Bar**: After death Soul sleep *(inferred)*, New creation Renewal, Missions Inclusivist *(inferred)*. No single view: Gifts, Creation.
+- **Athas**: Reading Revelation Preterist, Antichrist Historical *(inferred)*, Election Calvinist. No single view: Israel.
+- **Packer**: Rapture Post-trib *(inferred)*, After death Conscious. No single view: Antichrist.
+- **Gentry**: After death Conscious, New creation Renewal.
+- **Chandler**: Final judgment Eternal, After death Conscious *(inferred)*. No single view: Creation.
+- **Skarsaune**: Rapture Post-trib *(inferred)*, Israel One people.
+- **Lewis**: no placement. No single view: Election.
+- **Warren, Tsarfati, Bock**: no placement; two rounds of searching found nothing clear.
 
 ### 2026-12-28: Fill blanks for the thinnest profiles
 - **Begg**: Israel One people, 70th week Still future *(inferred)*, Antichrist Future individual, After death Conscious, New creation Renewal, Election Calvinist, Gifts Cessationist *(inferred)*, Baptism Believer's, Missions Exclusivist, Security Perseverance, Supper Spiritual presence. No single view: Millennium, Reading Revelation.

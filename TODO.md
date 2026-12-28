@@ -141,7 +141,7 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Stage 4: historic voices: 35 placed, the rest left blank
 - [x] Period wording on Election for writers before the Reformation
 - [x] Stage 5: thinnest profiles: 32 placed, 92 left blank with a reason
-- [ ] Stage 6: everyone else
+- [x] Stage 6: everyone else: 45 placed, 137 left blank with a reason
 - [ ] Find own-words sources for the weak ones: Keller (Security, Supper), Chandler (Security), Wright (Millennium, Daniel 9), Sproul (Gifts), Piper (Revelation)
 - [ ] Luke to decide: add a "Gap / other" option to Creation? (would place Missler, Fruchtenbaum and Darby)
 
