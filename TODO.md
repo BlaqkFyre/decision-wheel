@@ -149,7 +149,9 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] New logo and tab icon
 - [x] Reword 11 topic descriptions and fix two dates, each checked against a source (28 Dec 2026)
 - [ ] Topic pages (TINFO): check the rest of the history notes and 'who holds this' lists against sources
-- [ ] Find a source on premillennialists who don't take the 1,000 years literally, then reword; find a stronger source for Molinist
+- [ ] Find a source on premillennialists who don't take the 1,000 years literally, then reword
+- [x] Stronger sources for the Molinist description: CCEL (Molina, Hodge, Berkhof) (28 Dec 2026)
+- [ ] Confirm Kenneth Keathley as a Molinist from his own work
 - [x] Source links beside the 20 Atonement placements (28 Dec 2026)
 - [ ] George MacDonald on the Atonement: Victory & restoration (inferred) or Moral influence? He refused to offer a theory
 - [x] Source links beside the 16 Millennium placements; Swindoll's own words on the Rapture (28 Dec 2026)
