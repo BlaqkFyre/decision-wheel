@@ -351,12 +351,12 @@ button.addbtn{margin-left:auto;border-radius:10px;padding:8px 12px}
 <div class="hint" id="hint">Hover or tap a topic for details · thicker teal spokes = stronger conviction.</div>
 <div id="s"></div>
 <div id="tip"></div>
-<script src="data/topics.js?v=20261228b"></script>
-<script src="data/people.js?v=20261228b"></script>
-<script src="data/research.js?v=20261228b"></script>
-<script src="data/reading.js?v=20261228b"></script>
-<script src="data/churches.js?v=20261228b"></script>
-<script src="data/scholars.js?v=20261228b"></script>
+<script src="data/topics.js?v=20261228c"></script>
+<script src="data/people.js?v=20261228c"></script>
+<script src="data/research.js?v=20261228c"></script>
+<script src="data/reading.js?v=20261228c"></script>
+<script src="data/churches.js?v=20261228c"></script>
+<script src="data/scholars.js?v=20261228c"></script>
 <script>
 // Data (topics, people, research, reading list, churches) lives in data/*.js, loaded just above.
 if(typeof TOPICS==="undefined"||typeof PEOPLE==="undefined"||typeof BLANKS==="undefined"||typeof READ==="undefined"||typeof CHURCHES==="undefined"){document.body.insertAdjacentHTML("afterbegin",'<p style="padding:16px;font:16px system-ui">The Decision Wheel data files (data/*.js) did not load. Keep the data folder next to index.html, then reload.</p>');throw new Error("Decision Wheel: data files missing")}
@@ -546,13 +546,16 @@ const alsoOf=(P,i)=>((P.also||{})[i]||[]).filter(k=>k!==choice(P,i));
 const convOf=(P,i)=>P.user?(P.conv||{})[i]:undefined;
 const ver=(P,i)=>P.user?null:((VER[P.name]||{})[i]||0);
 const verMark=k=>!k?"":`<span class="vm">${k>=2?"••":"•"}</span>`;
-const ABBR={"Continuationist":"Contin.","Cessationist":"Cessat.","Open but cautious":"Open/caut.","Future individual":"Future indiv.","Annihilation":"Annihil.","Universalism":"Univ.","Progressive":"Progr.","Spirit / system":"Spirit/sys.","Mid / Pre-wrath":"Mid/PW","Spiritual heaven":"Spiritual","Historical":"Histor.","Complementarian":"Comp.","Egalitarian":"Egal.","Exclusivist":"Exclus.","Inclusivist":"Inclus.","Hopeful agnostic":"Agnostic","Perseverance":"Persev.","Conditional":"Condit.","Spiritual presence":"Spiritual","Real presence":"Real","Evolutionary":"Evol.","New heavens & earth":"Renewal","Young earth":"Young","Old earth":"Old"};
+const ABBR={"God's choice first":"God's choice","Continuationist":"Contin.","Cessationist":"Cessat.","Open but cautious":"Open/caut.","Future individual":"Future indiv.","Annihilation":"Annihil.","Universalism":"Univ.","Progressive":"Progr.","Spirit / system":"Spirit/sys.","Mid / Pre-wrath":"Mid/PW","Spiritual heaven":"Spiritual","Historical":"Histor.","Complementarian":"Comp.","Egalitarian":"Egal.","Exclusivist":"Exclus.","Inclusivist":"Inclus.","Hopeful agnostic":"Agnostic","Perseverance":"Persev.","Conditional":"Condit.","Spiritual presence":"Spiritual","Real presence":"Real","Evolutionary":"Evol.","New heavens & earth":"Renewal","Young earth":"Young","Old earth":"Old"};
 const ab=t=>ABBR[t]||t;
 // ================= wheel =================
 let wset="all";
 const SETS={all:[...Array(NT).keys()],core:[...Array(12).keys()],end:[0,1,2,3,4,5,6,7,8],church:[9,10,11,12,13,14,15,16,17]};
 function geo(){const n=SETS[wset].length;return n>12?{W:1560,H:1400,CX:780,CY:620,R0:84,LR:395,n}:{W:1400,H:1080,CX:700,CY:500,R0:80,LR:345,n}}
 function stage1V(n){return n===5?[44,22,0,-22,-44]:n===4?[42,14,-14,-42]:n===3?[34,0,-34]:[30,-30]}
+// option wording for one person: pre-Reformation people get the belief, not a later party name
+const isOld=P=>!!P&&OLD_NAMES.includes(P.name);
+const optsFor=(P,i)=>isOld(P)&&OLD_OPTS[i]||TOPICS[i].opts;
 function targets(i,inline){const T=TOPICS[i],pick=choice(owner,i);const n=T.opts.length,v1=stage1V(n),res=[];
   const also=alsoOf(owner,i);
   const others=T.opts.map((_,k)=>k).filter(k=>k!==pick&&!also.includes(k)).sort((a,b)=>v1[b]-v1[a]);
@@ -597,12 +600,12 @@ function render(t,variant){
         o.push(`<circle cx="${f(x)}" cy="${f(y)}" r="${f(L(8,6.5,t))}" fill="${t===0?INK:'#fff'}" stroke="${GREY}" stroke-width="${t===0?0:2.5}"/>`)});
       o.push(`<circle cx="${f(xc)}" cy="${f(yc)}" r="${f(L(8,cv?8+cv*0.9:11,t))}" fill="${t>0.5?TEAL:INK}"/>`);
     }
-    const l1=[{txt:T.name,size:17,weight:700,fill:INK,gap:17},...wrap(T.q,wq).map(x=>({txt:x,size:13,fill:MUTED,it:1,gap:17})),{txt:T.opts.map(x=>x.s).join("  ·  "),size:13,weight:600,fill:INK,gap:19}];
+    const l1=[{txt:T.name,size:17,weight:700,fill:INK,gap:17},...wrap(T.q,wq).map(x=>({txt:x,size:13,fill:MUTED,it:1,gap:17})),{txt:optsFor(owner,i).map(x=>x.s).join("  ·  "),size:13,weight:600,fill:INK,gap:19}];
     let l2;
     if(und)l2=[{txt:T.name,size:17,weight:700,fill:INK,gap:17},{txt:"Not answered yet",size:14,weight:700,fill:GREY,gap:19},{txt:"Take the survey to set this",size:12.5,fill:MUTED,it:1,gap:16}];
-    else{const dec=T.opts[pick],con=T.opts.filter((_,k)=>k!==pick&&!AL.includes(k)).map(x=>x.s).join(", ");
+    else{const OP=optsFor(owner,i),dec=OP[pick],con=OP.filter((_,k)=>k!==pick&&!AL.includes(k)).map(x=>x.s).join(", ");
       l2=[{txt:T.name,size:17,weight:700,fill:INK,gap:17},{txt:dec.n,size:14.5,weight:700,fill:TEAL,gap:19},...wrap(dec.d,wd).map(x=>({txt:x,size:12.5,fill:INK,gap:16})),
-        ...AL.map(k=>({txt:"also holds: "+T.opts[k].n,size:12.5,weight:600,fill:TEAL,gap:17})),
+        ...AL.map(k=>({txt:"also holds: "+OP[k].n,size:12.5,weight:600,fill:TEAL,gap:17})),
         ...(cv?[{txt:"conviction "+"●".repeat(cv)+"○".repeat(5-cv),size:12,fill:TEAL,gap:16}]:[]),
         {txt:"considered: "+con,size:12,fill:GREY,gap:17}]}
     const op1=Math.max(0,1-2*t),op2=Math.max(0,2*t-1);
@@ -632,7 +635,7 @@ function labels(P){const c=i=>choice(P,i),also=alsoOf(P,3);const t=[],d=[];const
   if(c(1)!=null)t.push(["Pre-tribulationist","Mid-trib / pre-wrath","Post-tribulationist"][c(1)]);
   if(c(2)!=null)t.push(["Futurist","Partial preterist","Idealist","Historicist"][c(2)]);
   if(c(6)===1)t.push("Annihilationist");if(c(6)===2)t.push("Christian universalist");if(c(7)===1)t.push("Soul sleep");if(c(8)===0)t.push("New-creationist");
-  if(c(9)!=null)t.push(["Reformed (Calvinist)","Arminian / free-will","Molinist"][c(9)]);
+  if(c(9)!=null)t.push(isOld(P)?OLD_OPTS[9][c(9)].t:["Reformed (Calvinist)","Arminian / free-will","Molinist"][c(9)]);
   if(c(10)!=null)t.push(["Continuationist","Open but cautious","Cessationist"][c(10)]);
   if(c(12)!=null)t.push(["Exclusivist","Inclusivist","Hopeful agnostic"][c(12)]);
   if(c(13)!=null)t.push(["Eternal security (OSAS)","Perseverance of the saints","Conditional security"][c(13)]);
@@ -725,7 +728,7 @@ function tabHeat(vis){const R=target;
     TOPICS.forEach((T,i)=>{const c=choice(P,i),rc=choice(R,i);
       if(c==null){const b=blk(P,i);t+=`<td class="n n-${b.k}" title="${esc(P.name+": "+BLK[b.k]+(b.n?" — "+b.n:""))}">${BLK_SHORT[b.k]}</td>`;return}
       const same=rc!=null&&c===rc,isRef=P===R,bg=isRef?"#E4E7EB":rc==null?"#F4F5F7":same?TEAL:"#FBE3D7",fg=same&&!isRef?"#fff":INK,vk=ver(P,i);
-      t+=`<td class="${inf(P,i)?"inf":""}" style="background:${bg};color:${fg}" title="${esc(P.name+": "+T.opts[c].n+(note(P,i)?" — "+note(P,i):"")+(vk==null?"":"\nSources found: "+vk))}">${esc(ab(T.opts[c].s))}${verMark(vk)}</td>`});
+      t+=`<td class="${inf(P,i)?"inf":""}" style="background:${bg};color:${fg}" title="${esc(P.name+": "+optsFor(P,i)[c].n+(note(P,i)?" — "+note(P,i):"")+(vk==null?"":"\nSources found: "+vk))}">${esc(ab(optsFor(P,i)[c].s))}${verMark(vk)}</td>`});
     const sm=sim(R,P);t+=`<td style="background:#fff;color:${INK}">${P===R?"—":sm.n?Math.round(100*sm.f)+"%":"–"}${P===R?"":`<br><span style="font-weight:400;color:${GREY};font-size:10.5px">${sm.v}/${sm.n}</span>`}</td></tr>`});
   return t+`</table></div>`+heatLegend()}
 function tabGrid(vis){const nv=vis.length;
@@ -803,7 +806,7 @@ function tabReadPeople(vis){const P=target;
   let h=`<p class="sub">Notable books by each person shown, tagged with the topics they cover. Tags are teal where the author agrees with ${esc(P.name)} on that topic and peach where they differ. "Koorong bestseller" marks books on Koorong's current bestseller list.</p><div class="rl">`;
   let mob=`<div class="bio-mob">`;h=h.replace(/<div class="rl">$/,'<div class="rl bio-desk">');
   vis.forEach(Q=>{const B=BOOKS[Q.name];if(!B)return;const kq=PEOPLE.indexOf(Q),F=fam(Q);
-    const books=B.map(([ti,tp,k])=>`<div class="ro"><b>${esc(ti)}</b> ${bookLinks(ti,Q.name)}${k?' <span class="kbadge" title="On Koorong\'s current bestseller list">Koorong bestseller</span>':''}<div>${tp.map(i=>{const a=choice(Q,i),b=choice(P,i);const cls=(a==null||b==null||Q===P?"con":a===b?"dec":"dif")+(inf(Q,i)?" inf":"");return `<span class="rtag ${cls}" title="${esc(TOPICS[i].name)}${a!=null?": "+esc(TOPICS[i].opts[a].n):""}">${TSHORT[i]}</span>`}).join(" ")||'<span style="color:#9AA3AD">devotional / general</span>'}</div></div>`).join("");
+    const books=B.map(([ti,tp,k])=>`<div class="ro"><b>${esc(ti)}</b> ${bookLinks(ti,Q.name)}${k?' <span class="kbadge" title="On Koorong\'s current bestseller list">Koorong bestseller</span>':''}<div>${tp.map(i=>{const a=choice(Q,i),b=choice(P,i);const cls=(a==null||b==null||Q===P?"con":a===b?"dec":"dif")+(inf(Q,i)?" inf":"");return `<span class="rtag ${cls}" title="${esc(TOPICS[i].name)}${a!=null?": "+esc(optsFor(Q,i)[a].n):""}">${TSHORT[i]}</span>`}).join(" ")||'<span style="color:#9AA3AD">devotional / general</span>'}</div></div>`).join("");
     h+=`<div class="rcard" id="rp-${kq}"><div class="rt" style="display:flex;align-items:center;gap:8px">${dotH(Q)}${esc(Q.name)}<button class="lnk" data-goto="bio:${kq}" style="margin-left:auto">Bio →</button></div>${books}</div>`;
     mob+=`<details class="bpill" id="rpm-${kq}"><summary><span class="bav" style="background:${F.col};color:${F.fg}">${esc(ini(Q.name))}</span><span class="bpm"><span class="bpn">${esc(Q.name)}</span><span class="bps">${B.length} book${B.length>1?"s":""} · ${esc(B[0][0])}</span></span><span class="bchev">›</span></summary><div class="bbody">${books}<div class="ro bbtns"><button class="lnk" data-goto="bio:${kq}">Bio →</button></div></div></details>`});
   const none=vis.filter(Q=>!BOOKS[Q.name]&&!Q.user).map(Q=>esc(Q.name));
@@ -817,11 +820,11 @@ function tabReadTopic(){const P=target;let h=`<p class="sub">One overview (usual
     const body=`<div class="rov">📚 Overview: ${bookLine(R.ov,i,null)}</div>`+T.opts.map((o,k)=>{if(readMine&&k===c)return "";const tag=c==null?"":k===c?'<span class="rtag dec">Your view</span>':al.includes(k)?'<span class="rtag also">Also holds</span>':'<span class="rtag con">Considered</span>';
       return `<div class="ro"><b>${esc(o.n)}</b> ${tag}<div>${R.o[k]?bookLine(R.o[k],i,k):"—"}</div></div>`}).join("");
     h+=`<div class="rcard" id="rt-${i}"><div class="rt" style="display:flex;align-items:center">${esc(T.name)}<button class="lnk" data-goto="topic:${i}" style="margin-left:auto">Topic page →</button></div>${body}</div>`;
-    mob+=`<details class="bpill" id="rtm-${i}"><summary><span class="bav tnumbig">${i+1}</span><span class="bpm"><span class="bpn">${esc(T.name)}</span><span class="bps">${c==null?"Books for each view":esc(P.name)+": "+esc(T.opts[c].s)}</span></span><span class="bchev">›</span></summary><div class="bbody">${body}<div class="ro bbtns"><button class="lnk" data-goto="topic:${i}">Topic page →</button></div></div></details>`});
+    mob+=`<details class="bpill" id="rtm-${i}"><summary><span class="bav tnumbig">${i+1}</span><span class="bpm"><span class="bpn">${esc(T.name)}</span><span class="bps">${c==null?"Books for each view":esc(P.name)+": "+esc(optsFor(P,i)[c].s)}</span></span><span class="bchev">›</span></summary><div class="bbody">${body}<div class="ro bbtns"><button class="lnk" data-goto="topic:${i}">Topic page →</button></div></div></details>`});
   return h+`</div>`+mob+`</div>`}
 function tabLabels(vis){
   let h=`<p class="sub">Describing terms come from each person's views. "Likely traditions" combines rules about which churches hold which views with the traditions of each person's closest matches (80%+ on 7+ topics), so it updates as people are added or views change. A rough guide only.</p><div style="overflow-x:auto"><table class="lbl"><tr><th style="width:160px">Person</th><th style="width:180px">Church attended / background</th><th>Describing terms</th><th style="width:22%">Likely traditions</th><th style="width:170px">Closest matches</th></tr>`;
-  vis.forEach(P=>{const Lb=labels(P),near=closest(P),fromNear=near.filter(x=>x.f>=.8&&x.n>=7&&!x.Q.user).flatMap(x=>x.Q.trad||[]),trad=[...new Set([...Lb.d,...fromNear])];
+  vis.forEach(P=>{const Lb=labels(P),near=closest(P),fromNear=near.filter(x=>x.f>=.8&&x.n>=7&&!x.Q.user).flatMap(x=>x.Q.trad||[]),trad=isOld(P)?(P.trad||[]):[...new Set([...Lb.d,...fromNear])];
     h+=`<tr><td><span style="display:inline-flex;align-items:center;gap:8px;font-weight:700">${dotH(P)}${esc(P.name)}</span><div style="font-size:11.5px;color:${MUTED};margin-top:4px">${esc(fam(P).n)}</div></td>
       <td>${canEdit(P)?`<input class="chin" data-church="${PEOPLE.indexOf(P)}" value="${esc(P.church||"")}">`:esc(P.church||"—")}${P.src?`<div style="font-size:11px;color:${GREY};margin-top:4px">Source: ${esc(P.src)}</div>`:""}${LINKS[P.name]?`<div style="font-size:11px;margin-top:3px">${LINKS[P.name].map(([t,u])=>`<a href="${u}" target="_blank" style="color:${TEAL}">${esc(t)}</a>`).join(" · ")}</div>`:""}</td>
       <td>${Lb.t.map(x=>`<span class="tag">${esc(x)}</span>`).join("")}</td><td>${trad.map(x=>`<span class="tag" style="background:#E3F1F2">${esc(x)}</span>`).join("")}</td>
@@ -863,7 +866,7 @@ function tabCmpWheel(vis){
     let y=dy<-0.8?ly-52:dy>0.8?ly+18+(1-Math.abs(dx))*120:ly-20;
     const tag=st==="same"?` <tspan fill="${TEAL}">✓</tspan>`:st==="diff"?` <tspan fill="${OC}">≠</tspan>`:"";
     o+=`<text x="${f(lx)}" y="${f(y)}" text-anchor="${anc}" font-size="20" font-weight="700" fill="${INK}">${esc(T.name)}${tag}</text>`;
-    const parts=T.opts.map((op,k)=>{const isA=a===k,isB=pair&&b===k;const col=isA?TEAL:isB?OC:"#8A949E",wt=isA||isB?700:400;
+    const parts=(pair&&isOld(T0)&&isOld(O)?optsFor(T0,i):T.opts).map((op,k)=>{const isA=a===k,isB=pair&&b===k;const col=isA?TEAL:isB?OC:"#8A949E",wt=isA||isB?700:400;
       return `<tspan fill="${col}" font-weight="${wt}"${isB&&isA?' text-decoration="underline"':''}>${esc(op.s)}${pair?"":counts[k]?` (${counts[k]})`:""}</tspan>`});
     o+=`<text x="${f(lx)}" y="${f(y+23)}" text-anchor="${anc}" font-size="15">${parts.join('<tspan fill="#C9CFD5">  ·  </tspan>')}</text></g>`;
   });
@@ -949,7 +952,7 @@ function tabTopics(vis){const P=target;
   TOPICS.forEach((T,i)=>{const I=TINFO[i]||{o:[]},c=choice(P,i),al=alsoOf(P,i),nv=ALLP.filter(Q=>choice(Q,i)!=null).length,cntTxt=`${nv} of ${ALLP.length} people have a recorded view`;
     const opts=T.opts.map((o,k)=>{const X=I.o[k]||{},tag=c==null?"":k===c?`<span class="rtag dec">${esc(P.name)}'s view</span>`:al.includes(k)?'<span class="rtag also">Also holds</span>':"";
       const holders=PEOPLE.filter(Q=>choice(Q,i)===k&&eraOK(Q)),hw=heldWith(i,k);
-      return `<div class="topt" data-o="${i}-${k}"><div class="toh"><b>${esc(o.n)}</b> ${tag}</div><div class="tod">${esc(o.d)}</div>
+      return `<div class="topt" data-o="${i}-${k}"><div class="toh"><b>${esc(o.n)}</b> ${tag}</div><div class="tod">${esc(o.d)}${esc(oldNote(i,k)&&oldNote(i,k).slice(1)+".")}</div>
         <div class="trow"><span class="tl">Held by here (${holders.length})</span><div class="tdots">${holders.map(Q=>`<button class="tdot${inf(Q,i)?" inf":""}" data-goto="bio:${PEOPLE.indexOf(Q)}" title="${esc(Q.name)}${inf(Q,i)?" (inferred)":""} — open bio">${dotH(Q,20)}</button>`).join("")||'<span class="tmut">no one yet</span>'}</div></div>
         <div class="trow"><span class="tl">Often held with</span><div>${hw.map(x=>`<span class="tag pp" data-pp="both" data-v="${i},${k},${x.j},${x.m}">${esc(TSHORT[x.j])}: ${esc(TOPICS[x.j].opts[x.m].s)} · ${Math.round(100*x.f)}%</span>`).join("")||'<span class="tmut">not enough people yet</span>'}</div></div>
         ${X.for?`<div class="trow vfor"><span class="tl">Verses used to support it</span><div class="vlist">${X.for.map(verseLink).join("")}${verseAll(X.for)}</div></div>`:""}
@@ -959,7 +962,7 @@ function tabTopics(vis){const P=target;
     const body=`${I.about?`<div class="ro"><b>What it's about</b><div>${esc(I.about)}</div></div>`:""}${orgs?`<div class="ro"><b>Commonly held by</b> <span class="tmut">churches, denominations &amp; organisations</span>${orgs}</div>`:""}${opts}
       ${(()=>{const cs=(I.contro||[]).filter(([t,e])=>eraItemOK(e));return cs.length?`<div class="ro bcon"><b>Debates &amp; controversies</b>${cs.map(([t,e])=>`<div>• ${esc(t)} ${e.map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")}</div>`).join("")}</div>`:(I.contro&&I.contro.length?`<div class="ro bcon"><b>Debates &amp; controversies</b><div class="tmut">None in the chosen era — change the Era filter above.</div></div>`:"")})()}
       <div class="ro bbtns"><button class="lnk" data-goto="tread:${i}">Reading list →</button></div>`;
-    const yours=c==null?"":` · ${esc(P.name)}: ${esc(T.opts[c].s)}`;
+    const yours=c==null?"":` · ${esc(P.name)}: ${esc(optsFor(P,i)[c].s)}`;
     desk+=`<div class="rcard" id="top-${i}"><div class="rt" style="display:flex;align-items:center;gap:6px"><span class="tnum">${i+1}</span>${esc(T.name)}<span class="tcount" title="All eras, including survey users">${cntTxt}</span></div><div class="rov">${esc(T.q)}</div>${body}</div>`;
     mob+=`<details class="bpill" id="topm-${i}"><summary><span class="bav tnumbig">${i+1}</span><span class="bpm"><span class="bpn">${esc(T.name)}</span><span class="bps">${esc(T.opts.map(o=>o.s).join(" · "))}${yours}</span></span><span class="bchev">›</span></summary><div class="bbody"><div class="rov">${esc(T.q)}</div><div class="tcount" style="margin:0 0 6px">${cntTxt}</div>${body}</div></details>`});
   return h+desk+`</div>`+mob+`</div>`}
@@ -1018,7 +1021,7 @@ function tabBios(vis){const vs=vSwitch("bio",bioSimple);
   let h=vs+schSwitch()+`<p class="sub">A short profile for each person shown. Beliefs and tags come from their placements in this app; hover the heat map for sources. Controversies are listed only where widely reported. <i>Italic</i> beliefs are inferred (from their church or wider teaching) rather than stated by the person.</p>`;
   let desk=`<div class="rl bio-desk">`,mob=`<div class="bio-mob">`;
   vis.forEach(P=>{const B=BIO[P.name]||{},L=labels(P),k=PEOPLE.indexOf(P),F=fam(P);
-    const held=TOPICS.map((T,i)=>{const c=choice(P,i);return c==null?null:`<span class="tag pp${inf(P,i)?" inf":""}" data-pp="view" data-v="${i},${c}">${esc(TSHORT[i])}: ${esc(T.opts[c].s)}</span>`}).filter(Boolean);
+    const held=TOPICS.map((T,i)=>{const c=choice(P,i);return c==null?null:`<span class="tag pp${inf(P,i)?" inf":""}" data-pp="view" data-v="${i},${c}">${esc(TSHORT[i])}: ${esc(optsFor(P,i)[c].s)}</span>`}).filter(Boolean);
     const sub=`${esc(B.life||(P.user?"Survey user":""))} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")} · ${esc(F.n)}${P.church?" · "+esc(P.church):""}`;
     const list=(arr)=>(Array.isArray(arr)?arr:[[String(arr),""]]).map(([t,u])=>`<div>• ${esc(t)}${u?` <a href="${esc(u)}" target="_blank" rel="noopener" class="blink us">source</a>`:""}</div>`).join("");
     const chs=churchesOf(P),bl=P.user||P.self?[]:TOPICS.map((T,i)=>({i,b:blk(P,i)})).filter(x=>x.b),noted=bl.filter(x=>x.b.n),plain=bl.filter(x=>!x.b.n);
@@ -1028,7 +1031,7 @@ function tabBios(vis){const vs=vSwitch("bio",bioSimple);
       ${B.spec?`<div class="ro bspec"><b>Speciality</b><div>${esc(B.spec)}</div></div>`:""}
       ${(B.crit&&B.crit.length)?`<div class="ro bcrit"><b>Critics say</b>${list(B.crit)}</div>`:""}
       ${(B.contro&&B.contro.length)?`<div class="ro bcon"><b>Controversies</b>${list(B.contro)}</div>`:""}
-      <div class="ro"><b>Describing terms</b><div>${L.t.map(x=>`<span class="tag pp" data-pp="term" data-v="${esc(x)}">${esc(x)}</span>`).join("")||'<span style="color:#9AA3AD">not enough data yet</span>'}</div></div>
+      <div class="ro"><b>Describing terms</b><div>${L.t.map(x=>`<span class="tag pp" data-pp="term" data-v="${esc(x)}">${esc(x)}</span>`).join("")||'<span style="color:#9AA3AD">not enough data yet</span>'}</div>${isOld(P)?'<div class="tmut" style="font-size:12px;margin-top:4px">Most of these are modern names for the closest belief, not this person\'s own words.</div>':""}</div>
       <div class="ro"><b>Beliefs (${held.length} of ${NT} topics)</b>${TOPICS.some((_,i)=>inf(P,i))?' <span class="infkey">italic = inferred</span>':""}<span class="tmut" style="font-size:11.5px;margin-left:6px">${touch?"tap a belief, then \"topic page →\"":"click a belief to open its topic"}</span><div>${held.join("")||'<span style="color:#9AA3AD">none recorded yet</span>'}</div></div>
       ${blanksHtml}
       <div class="ro bbtns">${BOOKS[P.name]?`<button class="lnk" data-goto="read:${k}">Reading list →</button>`:""} <button class="lnk" data-goto="heat:${k}">Compare on wheel →</button></div>`;
@@ -1145,7 +1148,7 @@ document.getElementById("vBranch").onclick=()=>setV("branch");document.getElemen
 document.getElementById("selset").onchange=e=>{wset=e.target.value;draw()};
 document.getElementById("selowner").onchange=e=>{owner=PEOPLE[+e.target.value];draw()};
 function tipHTML(i){const T=TOPICS[i],stage2=t>=0.5,pick=choice(owner,i),al=alsoOf(owner,i),cv=convOf(owner,i);
-  return `<h4>${esc(T.name)}</h4><p class="q">${esc(T.q)}</p>`+T.opts.map((o,k)=>{const d=stage2&&k===pick,a=stage2&&!d&&al.includes(k);return `<p class="o${d?' dec':a?' also':''}"><b>${esc(o.n)}</b>${d?(inf(owner,i)?' — <i>decision (inferred)</i>':' — decision'):a?' — also holds':''}<br>${esc(o.d)}</p>`}).join("")+(stage2&&cv?`<p class="q" style="margin-top:8px">Conviction: ${cv}/5</p>`:"")+`<p class="q" style="margin-top:6px;font-size:12px">Further reading: ${esc(READ[i].ov)}</p>`}
+  return `<h4>${esc(T.name)}</h4><p class="q">${esc(T.q)}</p>`+optsFor(owner,i).map((o,k)=>{const d=stage2&&k===pick,a=stage2&&!d&&al.includes(k);return `<p class="o${d?' dec':a?' also':''}"><b>${esc(o.n)}</b>${d?(inf(owner,i)?' — <i>decision (inferred)</i>':' — decision'):a?' — also holds':''}<br>${esc(o.d)}</p>`}).join("")+(stage2&&cv?`<p class="q" style="margin-top:8px">Conviction: ${cv}/5</p>`:"")+`<p class="q" style="margin-top:6px;font-size:12px">Further reading: ${esc(READ[i].ov)}</p>`}
 s.addEventListener("mousemove",e=>{if(view!=="wheel"){tip.style.display="none";return}const g=e.target.closest(".topic");if(!g){tip.style.display="none";return}
   tip.innerHTML=tipHTML(+g.dataset.i);tip.style.display="block";const r=tip.getBoundingClientRect();let x=e.clientX+16,y=e.clientY+16;
   if(x+r.width>innerWidth-8)x=e.clientX-r.width-16;if(y+r.height>innerHeight-8)y=Math.max(8,e.clientY-r.height-16);tip.style.left=x+"px";tip.style.top=y+"px"});
@@ -1268,10 +1271,11 @@ const ORG_RULES=[[/brethren/i,/brethren/i],[/calvary chapel/i,/calvary chapel/i]
 function personText(P){const B=BIO[P.name]||{};return [(P.trad||[]).join(" "),P.church||"",P.src||"",B.known||""].join(" ")}
 function orgPeople(org){const hits=new Set();ORG_RULES.forEach(([a,b])=>{if(!a.test(org))return;
     PEOPLE.forEach(P=>{if(b?b.test(personText(P)):fam(P).n==="Historic premil")hits.add(P)})});return [...hits]}
+const oldNote=(i,c)=>OLD_OPTS[i]&&PEOPLE.some(P=>isOld(P)&&choice(P,i)===c)?`. Writers before the Reformation are shown as "${OLD_OPTS[i][c].s}"`:"";
 function ppPeople(el){const t=el.dataset.pp,v=el.dataset.v;
   if(t==="org"){const ci=CH_OF[v];return {h:v,sub:"People here linked to this church or group",L:ci!=null?[...new Set([...chPeople(CHURCHES[ci]).map(x=>x.P),...orgPeople(v)])]:orgPeople(v),ch:ci}}
   if(t==="both"){const [i,k,j,m]=v.split(",").map(Number);return {h:`${TOPICS[i].opts[k].s} + ${TSHORT[j]}: ${TOPICS[j].opts[m].s}`,sub:"People here who hold both",L:PEOPLE.filter(P=>choice(P,i)===k&&choice(P,j)===m)}}
-  if(t==="view"){const [i,c]=v.split(",").map(Number);return {h:`${TOPICS[i].name}: ${TOPICS[i].opts[c].n}`,sub:"Everyone in the app who holds this view",L:PEOPLE.filter(P=>choice(P,i)===c),topic:[i,c]}}
+  if(t==="view"){const [i,c]=v.split(",").map(Number);return {h:`${TOPICS[i].name}: ${TOPICS[i].opts[c].n}`,sub:"Everyone in the app who holds this view"+oldNote(i,c),L:PEOPLE.filter(P=>choice(P,i)===c),topic:[i,c]}}
   if(t==="chview"){const [ci,i,c]=v.split(",").map(Number),C=CHURCHES[ci],mem=[...new Set(chPeople(C).filter(x=>eraOK(x.P)).map(x=>x.P))],withV=mem.filter(P=>choice(P,i)!=null),L=withV.filter(P=>choice(P,i)===c);
     return {h:`${TOPICS[i].name}: ${TOPICS[i].opts[c].n}`,sub:`${C.n}: ${L.length} of the ${withV.length} people here with a ${TOPICS[i].name} view hold this (${PEOPLE.filter(P=>choice(P,i)===c).length} in the whole app)`,L,noCount:true}}
   if(t==="term")return {h:v,sub:"Everyone here described this way",L:PEOPLE.filter(P=>labels(P).t.includes(v))};

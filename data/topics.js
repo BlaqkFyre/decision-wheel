@@ -266,3 +266,9 @@ const ORGS=[
  [["Baptists","Plymouth Brethren","Churches of Christ","Calvary Chapel","Many Pentecostals"],["Presbyterian & Reformed","Anglican (Article 28)","Methodist"],["Roman Catholic","Eastern Orthodox","Lutheran","Anglo-Catholic Anglicans"]],
  [["Presbyterian & Reformed","Baptists","Sydney Anglicans","The Gospel Coalition","Confessional Lutherans"],["Eastern Orthodox","Many Anabaptists","Many Pentecostal preachers"],["Many mainline churches","Liberal Protestant tradition"],["Roman Catholic","Medieval scholastics (Anselm, Aquinas)"],["Wesleyan / Holiness churches","Church of the Nazarene","New England theology (historic)"]]
 ];
+// Wording for people who lived before the Reformation, so no one is given a party name from after their time. Same option numbers, so matching, counts and saved answers don't change. t = describing term
+const OLD_NAMES=["Irenaeus of Lyon","Origen","Jerome","Augustine of Hippo","Thomas Aquinas"];
+const OLD_OPTS={9:[
+  {s:"God's choice first",n:"God's choice first (unconditional election)",d:"God's choice comes first and isn't based on anything foreseen in us. Later called Calvinist.",t:"Unconditional election"},
+  {s:"Free will",n:"Free will (grace can be refused)",d:"People can accept or refuse God's grace. Later called Arminian.",t:"Free will"},
+  {s:"Middle knowledge",n:"Middle knowledge",d:"God knows what each person would freely choose. Later called Molinist.",t:"Middle knowledge"}]};

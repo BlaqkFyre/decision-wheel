@@ -18,7 +18,7 @@ Claude: keep this prompt up to date if the repo location, live link or key files
 | File | What it is |
 |---|---|
 | `index.html` | The app code (HTML, CSS and JS inline) and the saved answers in `<script id="dw-saved" type="application/json">` near the top. Loads the data files below with `<script src="data/…js?v=…">` |
-| `data/topics.js` | TOPICS, TSHORT, AXES, TINFO, ORGS |
+| `data/topics.js` | TOPICS, TSHORT, AXES, TINFO, ORGS, OLD_NAMES and OLD_OPTS (period wording; add anyone new who lived before the Reformation to OLD_NAMES) |
 | `data/people.js` | V, PEOPLE, VER, LINKS (+ later VER/LINKS additions), NEWV, BOOKS, INI, ERA_OF, BIO |
 | `data/research.js` | Research layers: ATONE (+ATONE_SRC), ATONE2, R4, ATHAS_SRC, GREGG_SRC (+GREGG_VER), R3, RESEARCH. The code that applies them, in that order, stays in index.html |
 | `data/reading.js` | READ, KOORONG, FREE, LEAN |

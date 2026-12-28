@@ -66,9 +66,16 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-27 | `9fea895` | Admin changelog in the app | Survey → Admin → Changelog lists every update, newest first, with details. Only shown in admin mode. It reads this file, so there is one copy to keep. No people, topics or answers changed |
 | 2026-12-27 | `bd7cd28` | Fill blanks for authors with free writing | Stage 3 of the blanks plan: 30 new placements for 8 people, each with a quote and link (6 inferred): Storms (9), DeYoung (8), Guzik (5), Chuck Smith (3), Walvoord (2), MacArthur, Sproul and Grudem (1 each). 15 of their topics stay blank, each with a reason. Data files ?v=20261227c. No earlier placement changed |
 | 2026-12-28 | `bf01a3c` | Add Charles Stanley and Chuck Swindoll | People added: Charles Stanley (1932–2023, First Baptist Atlanta, In Touch): 14 of 18 topics placed, 4 inferred. Chuck Swindoll (b. 1934, Insight for Living, Stonebriar): 15 of 18 placed, 4 inferred. Added to the Southern Baptist, Dallas Seminary and non-denominational church lists. Data files ?v=20261228a. No one else, no answers and no queue changed |
-| 2026-12-28 | (next) | Fill blanks for the historic voices | Stage 4 of the blanks plan: 35 new placements for 7 people, each with a quote and link (8 inferred): Origen (7), Irenaeus (6), Aquinas (6), Calvin (5), Jerome (5), Augustine (3), Darby (3). Their other topics stay blank, 13 of them with a new reason. Data files ?v=20261228b. No earlier placement changed |
+| 2026-12-28 | `6dbbac2` | Fill blanks for the historic voices | Stage 4 of the blanks plan: 35 new placements for 7 people, each with a quote and link (8 inferred): Origen (7), Irenaeus (6), Aquinas (6), Calvin (5), Jerome (5), Augustine (3), Darby (3). Their other topics stay blank, 13 of them with a new reason. Data files ?v=20261228b. No earlier placement changed |
+| 2026-12-28 | (next) | Use period wording for writers before the Reformation | Election now reads "God's choice first" (was Calvinist) for Augustine and Aquinas, and "Free will" (was Arminian) for Irenaeus, Origen and Jerome. Same option underneath, so no placement, match, answer or survey code changed. Data files ?v=20261228c |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-28: Use period wording for writers before the Reformation
+- New wording shows in the heat map, bios, wheel and popups. Where a list or option covers people from every era, the usual name stays, with a line explaining the earlier wording.
+- **Augustine** and **Aquinas**: quotes added on grace that achieves what God intends, later called irresistible grace.
+- Labels tab: "Likely traditions" no longer guesses modern denominations (such as Reformed or Methodist) for these five; it shows their own church instead.
+- Bios of these five say that the other describing terms, such as Amillennialist, are modern names.
 
 ### 2026-12-28: Fill blanks for the historic voices
 - **Origen**: Millennium Amil *(inferred)*, Israel One people *(inferred)*, Antichrist Future individual, After death Conscious, New creation Renewal, Gifts Continuationist, Security Conditional *(inferred)*. No single view: 70th week, Creation, Supper.

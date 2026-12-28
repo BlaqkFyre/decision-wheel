@@ -139,6 +139,7 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Stage 3: authors with free writing: 30 placed, 15 left blank with a reason
 - [ ] Lead: DeYoung's Daniel 9 sermon (1 Dec 2019) is audio only
 - [x] Stage 4: historic voices: 35 placed, the rest left blank
+- [x] Period wording on Election for writers before the Reformation
 - [ ] Stage 5: thinnest profiles; Stage 6: everyone else
 - [ ] Find own-words sources for the weak ones: Keller (Security, Supper), Chandler (Security), Wright (Millennium, Daniel 9), Sproul (Gifts), Piper (Revelation)
 - [ ] Luke to decide: add a "Gap / other" option to Creation? (would place Missler, Fruchtenbaum and Darby)
