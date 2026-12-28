@@ -145,7 +145,7 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [ ] Find own-words sources for the weak ones: Keller (Security, Supper), Chandler (Security), Wright (Millennium, Daniel 9), Sproul (Gifts), Piper (Revelation)
 - [x] New layout, step 1: navigation, menu and Settings (off by default)
 - [x] Colour themes based on the Lexie and Unmuddle apps
-- [ ] New layout, step 2: a wheel that can be read on a phone
+- [x] New layout, step 2: a wheel that can be read on a phone
 - [ ] New layout, step 3: simpler Compare
 - [ ] New layout: decide when to make it the default
 - [x] "Gap / other" option on Creation: Darby, Fruchtenbaum, Missler, Chuck Smith and Chandler placed

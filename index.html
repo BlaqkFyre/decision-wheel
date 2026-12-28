@@ -374,6 +374,25 @@ html[data-theme] .dot[style*="color:#1F2933"],html[data-theme] .bav[style*="colo
 html[data-paint] .topt,html[data-paint] .topt+.topt,html[data-paint] #vpop{border-color:var(--tealline)}html[data-paint] input,html[data-paint] select,html[data-paint] textarea{background:var(--surface);color:var(--ink);border-color:var(--line)}html[data-paint] a{color:var(--teal)}html[data-paint] a.vref{color:var(--ink)}html[data-paint] a.btnlink.primary{color:#fff}
 html[data-mode=paper] :is(h2,h3,.rt,.bpn,.nlogo),html[data-mode=scroll] :is(h2,h3,.rt,.bpn,.nlogo),html[data-mode=green] :is(h2,h3,.rt,.bpn,.nlogo),html[data-mode=linen] :is(h2,h3,.rt,.bpn,.nlogo){font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif}
 #menu .thm{display:flex;flex-direction:column;align-items:flex-start;gap:7px;text-align:left;padding:10px 12px}.thsw{display:flex}.thsw i{width:20px;height:20px;border-radius:50%;box-shadow:0 0 0 1.5px var(--grey);margin-right:-5px}
+/* the new layout's wheel: short labels that can be read on a phone, details in a card (nwheelHTML) */
+html[data-nav=new]:not([data-wfull]) #wheelBar,html[data-nav=new]:not([data-wfull]) #hint{display:none!important}
+.nw{width:100%;max-width:1112px;box-sizing:border-box;padding:0 16px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,430px);gap:4px 36px;align-items:start}
+.nw>.nwl{min-width:0}.nw .nvh{margin-bottom:2px}.nw .nvh h2{min-width:0;overflow-wrap:anywhere}.nw .nvh select{max-width:46%;min-height:40px;border-radius:10px;font-size:16px;padding:0 8px}
+.nw p{margin:0}.nws{color:var(--muted);font-size:14.5px;line-height:1.45}
+html[data-theme] #s svg.nwheel{filter:none!important;max-width:600px;margin:0 auto;font-family:inherit;overflow:visible;-webkit-user-select:none;user-select:none}
+.nwheel .wt{cursor:pointer;outline:none}.nwheel .wt .hit{fill:transparent}.nwheel .wt:hover .hit{fill:var(--soft)}.nwheel .wt.on .hit{fill:var(--tealsoft)}.nwheel .wt:focus-visible .hit{stroke:var(--teal);stroke-width:2}
+.nwheel text{fill:var(--ink)}.nwheel .wt.none text{fill:var(--muted)}.nwheel .wt.on text{fill:var(--tealdark);font-weight:700}
+.nwc{background:var(--soft);border-radius:18px;padding:16px 18px 18px;scroll-margin-top:70px}
+.nwtop{display:flex;align-items:center;gap:8px}.nwtop .nws{flex:1}.nwtop button{width:44px;min-height:44px;padding:0;font-size:22px;line-height:1;border:0;border-radius:12px;background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.nwc h3{margin:2px 0 4px;font-size:21px;line-height:1.25;outline:none}.nwo{display:flex;gap:12px;width:100%;box-sizing:border-box;text-align:left;margin:10px 0 0;padding:12px 14px;min-height:0;border:0;border-radius:12px;background:var(--surface);color:var(--ink);font:inherit;font-size:14.5px;line-height:1.45}
+.nwo b{display:block;font-size:15.5px;color:var(--ink)}.nwo span span{color:var(--muted)}.nwo em{font-style:normal;font-weight:600;font-size:13px;color:var(--tealdark)}.nwo.on,.nwo.also{background:var(--tealsoft)}.nwo.on span span,.nwo.also span span{color:var(--ink)}
+.nwo i{flex:none;width:18px;height:18px;margin-top:2px;box-sizing:border-box;border-radius:50%;border:2px solid var(--grey)}.nwo.on i{border:6px solid var(--teal)}.nwo.also i{border-color:var(--teal)}
+button.nwo{cursor:pointer}button.nwo:hover{box-shadow:inset 0 0 0 2px var(--tealline)}
+.nwn{margin-top:10px!important;color:var(--muted);font-size:14.5px;line-height:1.45}.nwb{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.nwb button{flex:1 1 130px;min-height:44px;border-radius:12px}
+.nwx{grid-column:1/-1;margin-top:18px;border:0;background:none}.nwx summary{cursor:pointer;color:var(--teal);font-weight:600;min-height:44px;display:flex;align-items:center;gap:8px;list-style:none}.nwx summary::-webkit-details-marker{display:none}.nwx[open] .bchev{transform:rotate(90deg)}
+.nwx label{display:block;font-size:14.5px;margin:4px 0 12px}.nwx select{display:block;margin-top:6px;min-height:44px;width:100%;max-width:360px;font-size:16px;border-radius:10px;padding:0 8px}.nwx button{min-height:44px;border-radius:12px;padding:0 16px}
+@media(max-width:820px){.nw{grid-template-columns:minmax(0,1fr);gap:8px}}
+@media(max-width:560px){html[data-theme] #s svg.nwheel{width:calc(100% + 28px);margin:0 -14px}}
 /* settings / menu panel (both layouts) and the new layout (html[data-nav=new], off by default, chosen in Settings) */
 #gear{padding:9px 11px;min-width:44px}#gear svg,#nh svg{display:block}
 #nh{display:none}
@@ -433,6 +452,7 @@ html[data-nav=new] #topbar{display:none}html[data-nav=new]{scroll-padding-top:72
   <button id="vInline">Inline style</button>
   <select id="selset" class="selref" title="Which topics to show"><option value="all">All 18 topics</option><option value="core">Original 12</option><option value="end">End times &amp; afterlife (9)</option><option value="church">Salvation, church &amp; mission (9)</option></select>
   <select id="selowner" class="selref" title="Whose wheel"></select>
+  <button id="wback" style="display:none">Back to the new wheel</button>
   <button id="wedit" style="display:none" title="Turn on to change answers by tapping spokes">✎ Edit on wheel</button>
 </div>
 <div class="hint" id="hint">Hover or tap a topic for details · thicker teal spokes = stronger conviction.</div>
@@ -1151,7 +1171,7 @@ function navHead(){const ppl=ctab!=="topics"&&ctab!=="bios"&&ctab!=="churches",n
   const sum=ppl?`<b>${esc(target.name)}</b> with ${n.length===0?"no one yet":n.length<=2?n.map(P=>esc(P.name)).join(" and "):n.length+" others"}`:`Showing <b>${esc(eras)}</b>`;
   return `<div class="cmp"><div class="nvh"><h2>${ctab==="topics"?"Topics":ctab==="bios"?"People":CVIEWS[ctab]||LVIEWS[ctab]}</h2>${CVIEWS[ctab]?'<button type="button" class="mini" data-menu="1">Change view</button>':""}</div>
   <details class="npick" id="npick"${pickOpen?" open":""}><summary><span>${sum}</span><span class="lnk" style="color:var(--teal);font-weight:600">Change</span><span class="bchev" aria-hidden="true">›</span></summary><div>${ppl?chips():eraBar()}</div></details>`}
-function goSec(k){if(k==="wheel")setView("wheel");else{ctab=k==="topics"?"topics":k==="people"?"bios":lastCmp;if(k==="people"&&bioSet!=="people")bioSet="people";pickOpen=false;setView("compare")}window.scrollTo(0,0)}
+function goSec(k){if(k==="wheel"){setWheelFull(false);setView("wheel")}else{ctab=k==="topics"?"topics":k==="people"?"bios":lastCmp;if(k==="people"&&bioSet!=="people")bioSet="people";pickOpen=false;setView("compare")}window.scrollTo(0,0)}
 function menuHTML(){const nn=newNav(),me=PEOPLE.find(p=>p.mine),mode=document.documentElement.getAttribute("data-mode")||"auto",b=(k,l)=>`<button type="button" data-go="${k}"${view==="compare"&&ctab===k?' class="on" aria-current="page"':""}>${l}</button>`;
   let h=`<div class="mi"><div class="mh"><h2 id="menut">${nn?"Menu":"Settings"}</h2><button type="button" class="mx" data-m="close" aria-label="Close">×</button></div>`;
   if(nn)h+=`<button type="button" class="primary" data-m="survey">${isAdmin?"Edit answers":me?"Your answers":"Take the survey"}</button>
@@ -1165,7 +1185,7 @@ function menuHTML(){const nn=newNav(),me=PEOPLE.find(p=>p.mine),mode=document.do
 const menuEl=document.getElementById("menu");
 function openMenu(){tip.style.display="none";menuEl.innerHTML=menuHTML();if(!menuEl.open)menuEl.showModal();menuEl.scrollTop=0}
 function openPanel(k){surveyFor=isAdmin?PEOPLE.find(P=>P.self):(PEOPLE.find(p=>p.mine)||null);svPanel=k;setView("survey");if(k==="log")loadLog();window.scrollTo(0,0)}
-function setLayout(on){lsSet(LAYOUT_KEY,on?"new":null);if(on)document.documentElement.setAttribute("data-nav","new");else document.documentElement.removeAttribute("data-nav");rerender();markNav()}
+function setLayout(on){lsSet(LAYOUT_KEY,on?"new":null);if(on)document.documentElement.setAttribute("data-nav","new");else document.documentElement.removeAttribute("data-nav");wheelEdit=false;setWheelFull(false);document.getElementById("selset").value=wset;rerender();markNav()}
 document.addEventListener("click",e=>{if(e.target.closest("[data-menu]")){openMenu();return}
   const n=e.target.closest("#nh [data-sec]");if(n){goSec(n.dataset.sec);return}
   if(e.target===menuEl){menuEl.close();return}
@@ -1258,8 +1278,56 @@ let t=0,variant="branch",anim=null,looping=false,loopTimer=null;
 const s=document.getElementById("s"),tip=document.getElementById("tip"),bPlay=document.getElementById("play"),bLoop=document.getElementById("loop");
 function ownerSel(){const el=document.getElementById("selowner");el.innerHTML=meFirst(PEOPLE.filter(P=>P.user)).map(P=>`<option value="${PEOPLE.indexOf(P)}"${P===owner?' selected':''}>${esc(P.name)}</option>`).join("")}
 let wheelEdit=false; // tapping a spoke only shows details unless editing is switched on
-const draw=()=>{s.innerHTML=render(t,variant);const b=document.getElementById("wedit");if(b){const ok=canEdit(owner);if(!ok)wheelEdit=false;
+const draw=()=>{if(simpleWheel()){s.innerHTML=nwheelHTML();return}s.innerHTML=render(t,variant);const b=document.getElementById("wedit");if(b){const ok=canEdit(owner);if(!ok)wheelEdit=false;
   b.style.display=ok?"":"none";b.classList.toggle("on",wheelEdit);b.textContent=wheelEdit?"✎ Editing: tap spokes to change · Done":"✎ Edit on wheel"}};
+// ---- the new layout's wheel: short labels round the outside, the chosen topic in a card. The original animated wheel is one tap away (wheelFull) ----
+let wsel=0,wheelFull=false,wxOpen=false;
+const simpleWheel=()=>newNav()&&!wheelFull;
+function setWheelFull(on){wheelFull=on;stopLoop();cancelAnimationFrame(anim);if(on){document.documentElement.setAttribute("data-wfull","1");t=1;updateBtn();document.getElementById("selset").value=wset}else document.documentElement.removeAttribute("data-wfull");document.getElementById("wback").style.display=on&&newNav()?"":"none"}
+const pickText=i=>{const k=choice(owner,i),b=blk(owner,i);return k!=null?optsFor(owner,i)[k].n:BLK[b.k]};
+function nwheelSVG(){const IDX=SETS[wset],N=IDX.length,C=204,st=2*Math.PI/N,half=st/2*.94;
+  const p=(a,r)=>[C+Math.cos(a)*r,C+Math.sin(a)*r].map(x=>x.toFixed(1)),nm=owner.name.length>9?owner.name.split(" ")[0]:owner.name;
+  let o="";IDX.forEach((i,j)=>{const a=-Math.PI/2+j*st,T=TOPICS[i],pick=choice(owner,i),al=alsoOf(owner,i),on=i===wsel,cv=convOf(owner,i),n=T.opts.length,sp=Math.min(half*.8,.075*(n-1)),ang=k=>a+(n>1?-sp+2*sp*k/(n-1):0),fk=p(a,72);
+    const line=(q,col,w,d)=>`<path d="M${q[0]}L${q[1]}" fill="none" stroke="var(--${col})" stroke-width="${w}" stroke-linecap="round"${d?' stroke-dasharray="3 5"':""}/>`;
+    let g=`<path class="hit" d="M${p(a-half,40)}L${p(a-half,202)}A202 202 0 0 1 ${p(a+half,202)}L${p(a+half,40)}A40 40 0 0 0 ${p(a-half,40)}Z"/>`;
+    T.opts.forEach((_,k)=>{if(k!==pick&&!al.includes(k))g+=line([fk,p(ang(k),99)],"line",1.6)});
+    const w=cv?1.8+cv*.6:3;g+=line([p(a,42),fk],pick==null?"grey":"teal",pick==null?2:w.toFixed(1),pick==null);
+    T.opts.forEach((_,k)=>{if(k===pick)return;const A=al.includes(k),[x,y]=p(ang(k),A?88:99);if(A)g+=line([fk,[x,y]],"teal",1.8);g+=`<circle cx="${x}" cy="${y}" r="${A?4:3}" ${A?'fill="var(--bg)" stroke="var(--teal)" stroke-width="2"':'fill="var(--grey)"'}/>`});
+    if(pick!=null){const q=p(ang(pick),103);g+=line([fk,q],"teal",w.toFixed(1))+`<circle cx="${q[0]}" cy="${q[1]}" r="6.5" fill="var(--teal)"/>`}
+    const dx=Math.cos(a),up=dx<-.01,deg=a*180/Math.PI+(up?180:0),[lx,ly]=p(a,115);
+    g+=`<text x="${lx}" y="${ly}" dy=".35em" font-size="14" font-weight="500" text-anchor="${up?"end":"start"}" transform="rotate(${deg.toFixed(1)} ${lx} ${ly})">${esc(TSHORT[i])}</text>`;
+    o+=`<g class="wt${on?" on":""}${pick==null?" none":""}" data-wt="${i}" role="button" tabindex="${on?0:-1}" aria-pressed="${on}" aria-label="${esc(T.name)}: ${esc(pickText(i))}">${g}</g>`});
+  return `<svg class="nwheel" viewBox="0 0 408 408" role="group" aria-label="${esc(owner.name)}'s wheel: ${N} topics. Use the arrow keys to move between them.">${o}<circle cx="${C}" cy="${C}" r="36" fill="var(--ink)"/><text x="${C}" y="${C}" dy=".35em" text-anchor="middle" font-size="${nm.length>7?12:15}" font-weight="700" style="fill:var(--bg)">${esc(nm)}</text></svg>`}
+function nwheelCard(){const i=wsel,IDX=SETS[wset],T=TOPICS[i],pick=choice(owner,i),al=alsoOf(owner,i),cv=convOf(owner,i),b=blk(owner,i),ed=wheelEdit&&canEdit(owner),tag=ed?"button":"div";
+  return `<div class="nwtop"><p class="nws">${IDX.indexOf(i)+1} of ${IDX.length}</p><button type="button" data-w="prev" aria-label="Previous topic">‹</button><button type="button" data-w="next" aria-label="Next topic">›</button></div>
+    <h3>${esc(T.name)}</h3><p class="nws">${esc(T.q)}</p>
+    ${b?`<p class="nwn"><b>${BLK[b.k]}.</b> ${b.k==="un"?(ed?"Tap a view below to answer.":canEdit(owner)?"Tap “Change answers” to set it.":""):esc(b.n)}</p>`:""}
+    ${optsFor(owner,i).map((o,k)=>{const d=k===pick,A=!d&&al.includes(k);return `<${tag}${ed?` type="button" data-wpick="${k}" aria-pressed="${d}"`:""} class="nwo${d?" on":A?" also":""}"><i aria-hidden="true"></i><span><b>${esc(o.n)}</b><span>${esc(o.d)}</span>${d||A?`<em><br>${d?esc(owner.name)+"'s view"+(cv?` · ${cv} out of 5 sure`:""):"Also partly held"}</em>`:""}</span></${tag}>`}).join("")}
+    <div class="nwb"><button type="button" data-w="more">Read more</button>${canEdit(owner)?`<button type="button" data-w="edit"${ed?' class="on"':""} aria-pressed="${ed}">${ed?"Done changing":"Change answers"}</button>`:""}</div>`}
+function nwheelHTML(){const U=meFirst(PEOPLE.filter(P=>P.user)),IDX=SETS[wset];if(!IDX.includes(wsel))wsel=IDX[0];const X=s.querySelector(".nwx");if(X)wxOpen=X.open;if(!canEdit(owner))wheelEdit=false;
+  return `<div class="nw"><div class="nwl"><div class="nvh"><h2>${esc(owner.name)}'s wheel</h2><select data-wsel="who" aria-label="Whose wheel">${U.map(P=>`<option value="${PEOPLE.indexOf(P)}"${P===owner?" selected":""}>${esc(P.name)}</option>`).join("")}</select></div>
+    <p class="nws">Tap a topic to see the view and the other options.</p>${nwheelSVG()}</div>
+    <div class="nwc" id="nwc" aria-live="polite">${nwheelCard()}</div>
+    <details class="nwx"${wxOpen?" open":""}><summary>Key and options <span class="bchev" aria-hidden="true">›</span></summary>
+      <p class="nws" style="margin-bottom:12px">A thicker line means more sure. The large dot is the view held, a ring is a view also partly held, and small grey dots are the other options. A dashed line means not answered.</p>
+      <label>Topics to show<select data-wsel="set">${[...document.getElementById("selset").options].map(x=>`<option value="${x.value}"${x.value===wset?" selected":""}>${esc(x.textContent)}</option>`).join("")}</select></label>
+      <button type="button" data-w="full">Open the original animated wheel</button></details></div>`}
+// refresh in place, so the card's scroll position and keyboard focus are kept
+function pickTopic(i,focus){wsel=i;const w=s.querySelector(".nwheel"),c=document.getElementById("nwc");if(!w||!c){draw();return}w.outerHTML=nwheelSVG();c.innerHTML=nwheelCard();if(focus)s.querySelector(focus).focus({preventScroll:true})}
+function stepTopic(d,focus){const X=SETS[wset];pickTopic(X[(X.indexOf(wsel)+d+X.length)%X.length],focus)}
+function setAnswer(i,k){owner.v[i]={c:k};if(owner.also[i])owner.also[i]=owner.also[i].filter(x=>x!==k);saveUsers(owner)}
+s.addEventListener("click",e=>{if(view!=="wheel"||!simpleWheel())return;
+  const g=e.target.closest("[data-wt]");if(g){pickTopic(+g.dataset.wt,".wt.on");return}
+  const o=e.target.closest("[data-wpick]");if(o){if(canEdit(owner)){setAnswer(wsel,+o.dataset.wpick);pickTopic(wsel,`[data-wpick="${o.dataset.wpick}"]`)}return}
+  const b=e.target.closest("[data-w]");if(!b)return;const w=b.dataset.w;
+  if(w==="prev"||w==="next")stepTopic(w==="next"?1:-1,`[data-w="${w}"]`);
+  else if(w==="edit"){wheelEdit=!wheelEdit;pickTopic(wsel,'[data-w="edit"]')}
+  else if(w==="full"){wheelEdit=false;setWheelFull(true);setView("wheel");window.scrollTo(0,0)}
+  else if(w==="more"){ctab="topics";topicSimple=false;pickOpen=false;pendingScroll="top-"+wsel;setView("compare")}});
+s.addEventListener("keydown",e=>{if(!e.target.closest||!e.target.closest("[data-wt]"))return;const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];
+  if(d){e.preventDefault();stepTopic(d,".wt.on")}else if(e.key==="Enter"||e.key===" ")e.preventDefault()});
+s.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.wsel;if(!k)return;if(k==="who"){owner=PEOPLE[+e.target.value];wheelEdit=false}else wset=e.target.value;draw();s.querySelector(`[data-wsel="${k}"]`).focus({preventScroll:true})});
+document.getElementById("wback").onclick=()=>{wheelEdit=false;setWheelFull(false);setView("wheel");window.scrollTo(0,0)};
 const ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
 function go(to,done){cancelAnimationFrame(anim);const from=t,st=performance.now(),dur=1200;
   (function step(now){const p=Math.min(1,(now-st)/dur);t=from+(to-from)*ease(p);if(p===1)t=to;draw();if(p<1)anim=requestAnimationFrame(step);else{updateBtn();done&&done()}})(st)}
