@@ -531,5 +531,19 @@ No option changed. A person's own books, church and ministry count as one source
 - Darby's Creation: he allows time before the six days and accepts fossils thousands of years old ( https://www.stempublishing.com/authors/darby/EXPOSIT/19002E.html ), so none of the three options fits.
 - Not found, after one pass through the texts above, so worth a second search: Irenaeus (Missions, Women), Origen (Missions, Women), Augustine (Women), Jerome (Revelation, Israel, New creation, Gifts, Missions, Creation, Atonement), Aquinas (Revelation, Israel, 70th week), Darby (Missions).
 
+## Thinnest profiles (stage 5, 28 Dec 2026)
+32 placements for Cahn, McLaughlin, Lennox, Begg, Comer, Ortlund and Adeyemo; none for Bray. Two rounds of searching each. Links are in SOURCED in data/research.js, and every quotation was checked against its linked page.
+- **Begg**: Truth For Life sermon transcripts, devotionals and blog (https://www.truthforlife.org).
+- **McLaughlin, Ortlund**: their own Crossway articles and tract (https://www.crossway.org); TGC's 20 quotes from Ortlund on hell.
+- **Cahn**: Charisma's reports quoting his sermons (https://mycharisma.com). His own books weren't read.
+- **Lennox**: his comments on Daniel 9, quoted at length by a third party, End Time Ready ( https://www.end-time-ready.com/studies/daniel/daniel-chapter-9-part-2/ ). The original wasn't checked. Talk transcripts at https://singjupost.com added nothing more to place.
+- **Comer**: a YouVersion plan quoting him ( https://bible.com/en-GB/reading-plans/31444-half-truths-about-heaven/day/2 ).
+- **Adeyemo**: Africa Journal of Evangelical Theology 2.2 and 16.1 (https://gospelstudies.org.uk).
+- **Bray**: Genesis Marks the Spot ep. 144 and Her Theology were read again; nothing clear on his blank topics.
+- Tried but not readable: wng.org and CBN (blocked), daneortlund.com, npchurch.org, www.monergism.com and www.thegoodbook.co.uk (not on the allowed list), ulisten.ai (too many requests), Comer's 2014 talk on the rapture (audio only: https://bridgetown.church/teachings-gospel-of-mark/cutting-room-floor-the-rapture ).
+- Judgement calls: Begg's 70th week is inferred, because he says Christ's coming fulfilled much of Daniel 9 but not all, and he doesn't expect a rebuilt temple. Begg's Gifts is inferred, because he questions today's healing gifts but still prays for healing. Begg's Supper is Spiritual presence, although he also calls the bread an emblem.
+- Not placed: Lennox on those who never hear, because the only source is a critic's blog ( https://old-baptist-test.blogspot.com/2024/07/about-those-who-never-heard.html ). Comer on the Supper, because the words a search credited to him were Gerald Sittser's.
+- Worth checking later: Adeyemo is Exclusivist here, but the same 2.2 article says God will judge those who never heard by how they respond to the light he gives them. Placement left as it was.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.

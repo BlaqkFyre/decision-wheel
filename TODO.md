@@ -36,7 +36,7 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Added Ben's emailed survey answers (26 Dec 2026)
 - [x] Added Wm's survey answers (26 Dec 2026)
 - [x] Privacy notice and consent tick in survey.html and the in-app "Send my answers" panel (27 Dec 2026)
-- [ ] Luke: check Sarah, Ben and Wm are happy for their answers to be public (they answered before the notice existed)
+- [x] Sarah, Ben and Wm are happy for their answers to be public (Luke confirmed, 28 Dec 2026)
 - [x] Visitors whose answers are published see themselves once on their own device, not twice (26 Dec 2026)
 
 ## Working with Claude
@@ -140,7 +140,8 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [ ] Lead: DeYoung's Daniel 9 sermon (1 Dec 2019) is audio only
 - [x] Stage 4: historic voices: 35 placed, the rest left blank
 - [x] Period wording on Election for writers before the Reformation
-- [ ] Stage 5: thinnest profiles; Stage 6: everyone else
+- [x] Stage 5: thinnest profiles: 32 placed, 92 left blank with a reason
+- [ ] Stage 6: everyone else
 - [ ] Find own-words sources for the weak ones: Keller (Security, Supper), Chandler (Security), Wright (Millennium, Daniel 9), Sproul (Gifts), Piper (Revelation)
 - [ ] Luke to decide: add a "Gap / other" option to Creation? (would place Missler, Fruchtenbaum and Darby)
 
