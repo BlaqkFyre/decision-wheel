@@ -577,5 +577,15 @@ Keller, Wright, Sproul and Packer. All four reject a separate rapture and teach 
 - Books were read as short passages through the Internet Archive's search-inside tool, not cover to cover. Tidied only for line-break hyphens.
 - Not opened: truthnetwork.com (Sproul lecture transcripts), www.gospelherald.com, www.ligonier.org (not on the allowed list); ntwrightpage.com posts (blocked by the site).
 
+## Source links for the other Rapture placements (28 Dec 2026)
+Bock, Chuck Smith, Storms, Jeremiah, Gregg, Bar, Guzik, Fruchtenbaum, Stanley, Swindoll, Missler and Gill. No placement changed. Links are in SOURCED in data/research.js, topic 1.
+- **Corrected quotes**: Bock's Christian Post line describes what dispensationalists hold, so it was replaced by his own words in JETS 41/3 (Sept 1998). Gregg's "may have to endure" was OpenTheo's summary, so it was replaced by his own lecture.
+- **Gregg**: his transcripts look machine-made. He says he was post-tribulational "for quite a long time", then questioned a future seven-year tribulation as well. Kept at Post-tribulation because the option says rapture and return are one event.
+- **Bar**: inferred mark removed for the same reason as Keller: he plainly teaches one return.
+- **Chuck Smith** and **Missler**: read as short passages through the Internet Archive's search-inside tool.
+- **Swindoll**: only his ministry's summaries found; still needs his own words (try Insights on Revelation).
+- **Gill**: stays inferred, because the question came after his time.
+- Not opened: sermons.love (blocked by the site), so Jeremiah now cites his own blog.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.

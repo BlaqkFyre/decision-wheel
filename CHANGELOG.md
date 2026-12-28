@@ -82,9 +82,17 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-28 | `c936466` | Move Piper to Gap / other and add a note on Adeyemo | Piper moves from Old earth to Gap / other on Creation, marked inferred, from his own words. Adeyemo stays Exclusivist on Missions, with a note about his remark on those who never hear |
 | 2026-12-28 | `caacf5c` | Make the new layout easier to use | New layout only. Search for people, topics, views and churches, using everyday words. A short welcome for first-time visitors. Menu items say what they do, and colour styles are tucked under More styles. Topics and People open with one compact tool bar and a Find a person box. Anyone's wheel can be shown, not only survey users'. A Compare button on each person. Bigger buttons. The Back button steps back through pages instead of leaving the app. No people, topics or answers changed |
 | 2026-12-28 | `1898188` | Give each person and topic a page | New layout only. A page for every person: all 18 topics, each opening to the view, the evidence and its own source links. A page for every topic: how people divide, who holds each view by name, verses for and against, and debates. Each page has its own web address to share. These replace the long Full lists there; the original layout keeps them. No people, topics or answers changed |
-| 2026-12-28 | (next) | Better sources for four Rapture placements | Keller, Wright, Sproul and Packer now rest on their own books and sermons. Keller was blank and is now Post-tribulation (one return). Packer is no longer marked inferred. Wright and Sproul keep their placement with stronger quotes. Data files ?v=20261228h |
+| 2026-12-28 | `bf63ec8` | Better sources for four Rapture placements | Keller, Wright, Sproul and Packer now rest on their own books and sermons. Keller was blank and is now Post-tribulation (one return). Packer is no longer marked inferred. Wright and Sproul keep their placement with stronger quotes. Data files ?v=20261228h |
+| 2026-12-28 | (next) | Source links for the other Rapture placements | Twelve placements that showed only a source count now link to the source itself, each reopened and checked. Bock, Chuck Smith, Storms, Jeremiah and Gregg have better quotes. Gregg and Bar are no longer marked inferred. Nobody's placement changed. Data files ?v=20261228i |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-28: Source links for the other Rapture placements
+- **Bock**: Rapture unchanged; the old quote was him describing dispensationalism, now replaced by his own statement (1998).
+- **Gregg**: Rapture unchanged, no longer *(inferred)*; the old quote was the website's summary, now replaced by his own words.
+- **Bar**: Rapture unchanged, no longer *(inferred)*.
+- **Chuck Smith, Storms, Jeremiah**: Rapture unchanged; now quoted in their own words.
+- **Guzik, Fruchtenbaum, Stanley, Swindoll, Missler, Gill**: Rapture unchanged; links added.
 
 ### 2026-12-28: Better sources for four Rapture placements
 - **Keller**: Rapture Post-tribulation (was Not found yet), from sermons in 2004 and 2016.
