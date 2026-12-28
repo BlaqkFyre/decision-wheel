@@ -150,9 +150,9 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Graph of how common each view is (Topics, Graph)
 - [x] Sorting on Topics and People, with a count ring
 - [x] New layout, step 3: simpler Compare
-- [ ] New layout: decide when to make it the default
+- [x] New layout stays off by default (Luke, 28 Dec 2026)
 - [x] "Gap / other" option on Creation: Darby, Fruchtenbaum, Missler, Chuck Smith and Chandler placed
-- [ ] Luke to decide: move Piper from Old earth to Gap / other? He leans to Sailhamer's view, which now fits both
+- [x] Piper moved from Old earth to Gap / other (inferred); Adeyemo stays Exclusivist with a note
 
 ## Admin
 - [x] Changelog panel in the admin tools, read from CHANGELOG.md (27 Dec 2026)

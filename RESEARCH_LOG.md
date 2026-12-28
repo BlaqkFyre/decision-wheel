@@ -543,14 +543,15 @@ No option changed. A person's own books, church and ministry count as one source
 - Tried but not readable: wng.org and CBN (blocked), daneortlund.com, npchurch.org, www.monergism.com and www.thegoodbook.co.uk (not on the allowed list), ulisten.ai (too many requests), Comer's 2014 talk on the rapture (audio only: https://bridgetown.church/teachings-gospel-of-mark/cutting-room-floor-the-rapture ).
 - Judgement calls: Begg's 70th week is inferred, because he says Christ's coming fulfilled much of Daniel 9 but not all, and he doesn't expect a rebuilt temple. Begg's Gifts is inferred, because he questions today's healing gifts but still prays for healing. Begg's Supper is Spiritual presence, although he also calls the bread an emblem.
 - Not placed: Lennox on those who never hear, because the only source is a critic's blog ( https://old-baptist-test.blogspot.com/2024/07/about-those-who-never-heard.html ). Comer on the Supper, because the words a search credited to him were Gerald Sittser's.
-- Worth checking later: Adeyemo is Exclusivist here, but the same 2.2 article says God will judge those who never heard by how they respond to the light he gives them. Placement left as it was.
+- Worth checking later: Adeyemo is Exclusivist here, but the same 2.2 article says God will judge those who never heard by how they respond to the light he gives them. Checked again 28 Dec 2026: the article ends by agreeing with Sider that salvation is "within the context of conscious confession of Christ", so the placement stays and the remark is now in the note.
 
 ## Gap / other option on Creation (28 Dec 2026)
 Asked for by Luke. Covers six literal days after an earlier gap or world (the gap theory), and similar views that take the days literally but leave the earth's age open.
 - **Darby**: https://www.stempublishing.com/authors/darby/EXPOSIT/19002E.html . **Missler**: khouse.org articles from 2003 and 2008. **Chuck Smith**: SermonIndex transcript on Genesis 1:1–8. **Fruchtenbaum**: MBS187, plus The Footsteps of the Messiah (see his section). **Chandler**: The Explicit Gospel, read as short passages through the Internet Archive's search-inside tool.
 - History and who holds it: https://en.wikipedia.org/wiki/Gap_creationism . Critic: https://www.equip.org/articles/the-gap-theory-of-genesis-12 (seen as a search summary only). Free book: Pember, https://archive.org/details/earthsearliestag00pemb .
 - Judgement calls: Smith is inferred because he calls the theory plausible, not his own view. Chandler is inferred because he doesn't use the gap label.
-- Not moved: Piper stays Old earth, although he leans to Sailhamer's "historical creationism", which would also fit here. Gregg stays Young earth, because he argues against the gap theory.
+- Piper: first left at Old earth, then moved here on 28 Dec 2026, marked inferred. In "What Should We Teach About Creation?" (2010, transcript: https://www.christianpost.com/news/what-should-we-teach-about-creation-54070/ ) he lists literal days with a young universe, days as ages, and Sailhamer's view, "which is where I feel at home". The original page, https://www.desiringgod.org/interviews/what-should-we-teach-about-creation , refuses automated reading.
+- Not moved: Gregg stays Young earth, because he argues against the gap theory.
 - Not opened: www.custance.org (Custance, Without Form and Void), not on the allowed list.
 
 ## Everyone else (stage 6, 28 Dec 2026)
