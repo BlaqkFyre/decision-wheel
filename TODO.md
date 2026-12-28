@@ -152,6 +152,8 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [ ] Find a source on premillennialists who don't take the 1,000 years literally, then reword
 - [x] Stronger sources for the Molinist description: CCEL (Molina, Hodge, Berkhof) (28 Dec 2026)
 - [x] Added William Lane Craig (12 topics) and Kenneth Keathley (3); Keathley confirmed as a Molinist (28 Dec 2026)
+- [x] Source links beside the 20 Baptism placements; heresy marker for Craig and Origen (28 Dec 2026)
+- [ ] Pinnock on Baptism: keep Believer's (inferred) or leave blank? Flame of Love weighs both sides
 - [ ] Keathley: check Security against his book (chapter 6) and look for his other topics
 - [x] Source links beside the 20 Atonement placements (28 Dec 2026)
 - [ ] George MacDonald on the Atonement: Victory & restoration (inferred) or Moral influence? He refused to offer a theory

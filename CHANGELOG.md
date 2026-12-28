@@ -88,9 +88,16 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-28 | `7376f39` | Source links for the Atonement placements | Twenty placements that showed only a source count now link to the source itself, each checked, with quotes in place of book titles. Every Atonement placement now has a link. Nobody's placement changed; MacDonald's is now marked inferred. Data files ?v=20261228k |
 | 2026-12-28 | `46b6a27` | Clearer topic descriptions, checked against sources | Eleven option descriptions reworded in the app and the survey, each checked against a source, plus two dates on the topic pages (Calvin's Psychopannychia; Church of England women bishops). Nobody's placement or answer changed. Data files ?v=20261228l |
 | 2026-12-28 | `b5328b5` | Stronger sources for the Molinist description | Research notes only. The Molinist wording was checked against CCEL (Molina's biography, Hodge, Berkhof) and stays as it is. Nothing in the app's data changed |
-| 2026-12-28 | (next) | Add William Lane Craig and Kenneth Keathley | New people: William Lane Craig (12 topics) and Kenneth Keathley (3 topics), the first researched Molinists. Nobody else changed. Data files now `?v=20261228m` |
+| 2026-12-28 | `685df35` | Add William Lane Craig and Kenneth Keathley | New people: William Lane Craig (12 topics) and Kenneth Keathley (3 topics), the first researched Molinists. Nobody else changed. Data files now `?v=20261228m` |
+| 2026-12-28 | (next) | Source links for Baptism, and a heresy marker | All 42 researched Baptism placements now have their own links (20 added); no placements changed. "Linked to heresy" marker on William Lane Craig and Origen, with Craig's own reply added. Data files now `?v=20261228n` |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-28: Source links for Baptism, and a heresy marker
+- **Baptism**: links and rechecked notes for Arnold Fruchtenbaum, Augustine of Hippo, Charles Stanley, Chuck Missler, Chuck Smith, Chuck Swindoll, Clark Pinnock, David Guzik, F.F. Bruce, George Athas, George MacDonald, Irenaeus of Lyon, John Calvin, John Gill, Kevin DeYoung, Origen, Oskar Skarsaune, Rick Warren, Sam Storms, Tokunboh Adeyemo.
+- **Rick Warren** is now marked inferred: nothing of his own on infants was found. **Clark Pinnock**'s note now says he weighs both sides, so Believer's is only the closest fit.
+- **Heresy marker**: shows on the people cards, the profile and beside the controversy, in both layouts. Used only where someone is tied by name to a teaching a church council condemned: William Lane Craig (neo-Apollinarian) and Origen.
+- **Craig's note corrected**: it now gives his own reply, that the Word is the soul of Christ and that this fits Chalcedon.
 
 ### 2026-12-28: Add William Lane Craig and Kenneth Keathley
 - **William Lane Craig**: Post-trib, Future individual, Eternal, Conscious, Molinist, Open but cautious, Believer's baptism, Inclusivist, Conditional security, Old earth, Memorial, Penal substitution. All from his own class transcripts and articles. Six topics stay blank, including the Millennium ("I don't have any final verdict") and Women in ministry.

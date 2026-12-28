@@ -201,6 +201,7 @@ a.btnlink.primary{background:var(--tealbg);color:#fff}
 .bchev{color:var(--grey);font-size:20px;transition:transform .2s}
 .bpill[open]{border-radius:18px}.bpill[open] .bchev{transform:rotate(90deg)}
 .bbody{padding:0 14px 14px}
+.hmk{display:inline-block;background:var(--amberbg);color:var(--amberfg);border:1px solid var(--amberline);border-radius:4px;padding:0 6px;font-size:11.5px;font-weight:700;line-height:1.5;white-space:nowrap}
 .ro.bspec{border-left:3px solid var(--teal);padding-left:8px}.ro.bcrit{border-left:3px solid #B7791F;padding-left:8px}.ro.bcon{border-left:3px solid #B8483A;padding-left:8px}
 .bbtns{display:flex;gap:8px;flex-wrap:wrap}
 @media (max-width:700px){
@@ -522,12 +523,12 @@ html[data-nav=new] .pg .topt{border:1px solid var(--line)!important;border-radiu
 <div class="hint" id="hint">Hover or tap a topic for details · thicker teal spokes = stronger conviction.</div>
 <div id="s"></div>
 <div id="tip"></div>
-<script src="data/topics.js?v=20261228m"></script>
-<script src="data/people.js?v=20261228m"></script>
-<script src="data/research.js?v=20261228m"></script>
-<script src="data/reading.js?v=20261228m"></script>
-<script src="data/churches.js?v=20261228m"></script>
-<script src="data/scholars.js?v=20261228m"></script>
+<script src="data/topics.js?v=20261228n"></script>
+<script src="data/people.js?v=20261228n"></script>
+<script src="data/research.js?v=20261228n"></script>
+<script src="data/reading.js?v=20261228n"></script>
+<script src="data/churches.js?v=20261228n"></script>
+<script src="data/scholars.js?v=20261228n"></script>
 <script>
 // Data (topics, people, research, reading list, churches) lives in data/*.js, loaded just above.
 if(typeof TOPICS==="undefined"||typeof PEOPLE==="undefined"||typeof BLANKS==="undefined"||typeof READ==="undefined"||typeof CHURCHES==="undefined"){document.body.insertAdjacentHTML("afterbegin",'<p style="padding:16px;font:16px system-ui">The Decision Wheel data files (data/*.js) did not load. Keep the data folder next to index.html, then reload.</p>');throw new Error("Decision Wheel: data files missing")}
@@ -1207,7 +1208,7 @@ const vSwitch=(k,on)=>`<div class="tabs" style="margin-top:0"><button class="min
 const fullBtn=(k,id,l)=>`<button class="lnk sfull" data-vfull="${k}:${id}">${l} →</button>`;
 function bioSimpleCards(vis){return `<div class="simgrid">${vis.map((P,q)=>{const B=BIO[P.name]||{},k=PEOPLE.indexOf(P),n=nTopics(P);
   const badges=`${P.user?'<span class="new usr">user</span>':''}${P.scholar?'<span class="new sch">scholar</span>':''}`;
-  return grpHead(P,vis[q-1])+`<div class="scard" id="sbio-${k}"><h3>${dotH(P)}<span>${esc(P.name)}${badges}</span>${personRing(P)}</h3><div class="sq">${esc(B.life||(P.user?"Survey user":""))} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")}${P.church?" · "+esc(P.church):""}</div>
+  return grpHead(P,vis[q-1])+`<div class="scard" id="sbio-${k}"><h3>${dotH(P)}<span>${esc(P.name)}${badges}</span>${personRing(P)}</h3><div class="sq">${esc(B.life||(P.user?"Survey user":""))} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")}${P.church?" · "+esc(P.church):""}${heresyTag(B)}</div>
     ${B.known?`<div class="sopt"><div class="sd" style="margin:0">${esc(B.known)}</div></div>`:""}
     ${newNav()?"":`<div class="sopt"><div class="sn"><span>Beliefs recorded</span><span class="scnt">${n} of ${NT} topics</span></div><div class="sbar"><i style="width:${Math.round(100*n/NT)}%"></i></div></div>`}
     ${newNav()?`<div class="sacts">${fullBtn("bio",k,"Open page")}${P===target?"":`<button type="button" class="lnk sfull" data-goto="cmp:${k}" aria-label="Compare ${esc(P.name)} with ${esc(target.name)}">Compare</button>`}</div>`:fullBtn("bio",k,"Full bio")}</div>`}).join("")}</div>`}
@@ -1237,8 +1238,8 @@ function tabBios(vis){const nn=newNav(),vs=nn&&bioSet==="sch"?`<div class="nbar"
   let desk=`<div class="rl bio-desk">`,mob=`<div class="bio-mob">`;
   vis.forEach((P,q)=>{const gh=grpHead(P,vis[q-1]);desk+=gh;mob+=gh;const B=BIO[P.name]||{},L=labels(P),k=PEOPLE.indexOf(P),F=fam(P);
     const held=TOPICS.map((T,i)=>{const c=choice(P,i);return c==null?null:`<span class="tag pp${inf(P,i)?" inf":""}" data-pp="view" data-v="${i},${c}">${esc(TSHORT[i])}: ${esc(optsFor(P,i)[c].s)}</span>`}).filter(Boolean);
-    const sub=`${esc(B.life||(P.user?"Survey user":""))} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")} · ${esc(F.n)}${P.church?" · "+esc(P.church):""}`;
-    const list=(arr)=>(Array.isArray(arr)?arr:[[String(arr),""]]).map(([t,u])=>`<div>• ${esc(t)}${u?` <a href="${esc(u)}" target="_blank" rel="noopener" class="blink us">source</a>`:""}</div>`).join("");
+    const sub=`${esc(B.life||(P.user?"Survey user":""))} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")} · ${esc(F.n)}${P.church?" · "+esc(P.church):""}${heresyTag(B)}`;
+    const list=(arr)=>(Array.isArray(arr)?arr:[[String(arr),""]]).map(conLine).join("");
     const chs=churchesOf(P),bl=P.user||P.self?[]:TOPICS.map((T,i)=>({i,b:blk(P,i)})).filter(x=>x.b),noted=bl.filter(x=>x.b.n),plain=bl.filter(x=>!x.b.n);
     const blanksHtml=bl.length?`<details class="ro blanks"><summary><b>Topics with no option (${bl.length})</b></summary>${noted.map(({i,b})=>`<div><b>${esc(TSHORT[i])}</b> · <i>${BLK[b.k]}</i>: ${esc(b.n)}</div>`).join("")}${["held","na","nf"].map(k=>{const l=plain.filter(x=>x.b.k===k);return l.length?`<div><i>${BLK[k]}</i>: ${l.map(x=>esc(TSHORT[x.i])).join(", ")}</div>`:""}).join("")}</details>`:"";
     const body=`${B.known?`<div class="ro"><b>Known for</b><div>${esc(B.known)}</div></div>`:""}
@@ -1496,18 +1497,21 @@ function viewText(P,i){const k=choice(P,i),b=blk(P,i),O=optsFor(P,i),al=alsoOf(P
   return `${k==null?`<p><b>${BLK[b.k]}</b></p>`:`<p><b>${esc(O[k].n)}</b>${inf(P,i)?" (worked out from their wider teaching or church)":""}</p><p>${esc(O[k].d)}</p>`}${nt?`<p class="q">${esc(nt.replace(/^\(inferred\)\s*/i,""))}</p>`:""}${al.length?`<p>Also partly holds: ${al.map(x=>esc(O[x].n)).join(", ")}</p>`:""}${cv&&k!=null?`<p class="q">${cv} out of 5 sure</p>`:""}${src.length?`<p class="vsrc">${src.length>1?"Sources":"Source"}: ${src.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("; ")}</p>`:k!=null&&!P.user?`<p class="q">${v>=2?"2 or more sources":v?"1 source":"Well known, but not yet source-checked"}</p>`:""}`}
 // ================= a page for each person and each topic (new layout). Every link to a bio or topic card lands here: see toPage =================
 let pgP=0,pgT=0,pgMove=false;
+// "heresy" as a controversy's third item marks a link to a teaching a church council condemned
+const conLine=([t,u,m])=>`<div>• ${m==="heresy"?'<span class="hmk">Linked to heresy</span> ':""}${esc(t)}${[].concat(u||[]).map(x=>` <a href="${esc(x)}" target="_blank" rel="noopener" class="blink us">source</a>`).join("")}</div>`;
+const heresyTag=B=>(B.contro||[]).some(c=>c[2]==="heresy")?' <span class="hmk" title="See Controversies in the full profile">Linked to heresy</span>':"";
 const slug=x=>fold(x).replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 function toPage(){let m;if(ctab==="bios"&&(m=/^bio-(\d+)$/.exec(pendingScroll||""))){ctab="person";pgP=+m[1];pendingScroll=null;pgMove=true}
   else if(ctab==="topics"&&(m=/^(?:top-(\d+)|opt:(\d+)-\d+)$/.exec(pendingScroll||""))){ctab="topic";pgT=+(m[1]??m[2]);if(m[1]!=null)pendingScroll=null;pgMove=true}}
 const pgBack=(k,l,x)=>`<div class="pgb"><button type="button" data-up="${k}">‹ ${l}</button><span>${x}</span></div>`;
 const pgNav=(attr,L,at,nm)=>{const a=L[at-1],b=L[at+1],B=(x,l)=>x==null?"<i></i>":`<button type="button" data-goto="${attr}:${x}"><small>${l}</small>${esc(nm(x))}</button>`;return `<nav class="pgn" aria-label="Previous and next">${B(a,"Previous")}${B(b,"Next")}</nav>`};
 function tabPerson(){const P=PEOPLE[pgP]||PEOPLE[0],k=PEOPLE.indexOf(P),B=BIO[P.name]||{},F=fam(P),L=labels(P),chs=churchesOf(P),m=sim(target,P),lk=(LINKS[P.name]||[]).filter(x=>x&&x[1]),bk=BOOKS[P.name]||[];
-  const list=a=>(Array.isArray(a)?a:[[String(a),""]]).map(([t,u])=>`<div>• ${esc(t)}${u?` <a href="${esc(u)}" target="_blank" rel="noopener" class="blink us">source</a>`:""}</div>`).join("");
+  const list=a=>(Array.isArray(a)?a:[[String(a),""]]).map(conLine).join("");
   const row=i=>{const c=choice(P,i);return `<details class="pvr"><summary><b>${esc(TOPICS[i].name)}</b>${c==null?`<span class="non">${BLK[blk(P,i).k]}</span>`:`<span>${esc(optsFor(P,i)[c].n)}${inf(P,i)?" <i>inferred</i>":""}</span>`}</summary><div class="pvd">${viewText(P,i)}<button type="button" data-goto="topic:${i}">Open this topic</button></div></details>`};
   const all=sortPeople(PEOPLE.filter(Q=>eraOK(Q)||Q===P)).map(Q=>PEOPLE.indexOf(Q)),at=all.indexOf(k),ro=(h,x)=>x?`<div class="ro"><b>${h}</b>${x}</div>`:"";
   return `<div class="cmp pg">${pgBack("bios","People",`${nTopics(P)} of ${NT} topics recorded`)}
     <div class="pgh">${dotH(P,44)}<h2 tabindex="-1">${esc(P.name)}</h2></div>
-    <p class="pgs">${[B.life||(P.user?"Survey answers":""),F.n==="Unclassified"?"":F.n,P.church].filter(Boolean).map(esc).join(" · ")} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")}</p>${B.known?`<p class="pgl">${esc(B.known)}</p>`:""}
+    <p class="pgs">${[B.life||(P.user?"Survey answers":""),F.n==="Unclassified"?"":F.n,P.church].filter(Boolean).map(esc).join(" · ")} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")}${heresyTag(B)}</p>${B.known?`<p class="pgl">${esc(B.known)}</p>`:""}
     <div class="pga">${P===target?"":`<button type="button" class="primary" data-goto="cmp:${k}">Compare with ${esc(target.name)}</button>`}<button type="button" data-pgw="${k}">See on the wheel</button></div>
     ${P!==target&&m.n?`<p class="pgs">Agrees with ${esc(target.name)} on ${m.v} of the ${m.n} topics where both have a view.</p>`:""}
     ${[["End times and afterlife",SETS.end],["Salvation, church and mission",SETS.church]].map(([h,S])=>`<h3>${h}</h3>${S.map(row).join("")}`).join("")}
