@@ -831,5 +831,17 @@ Each quote was matched to a linked page, unless noted here.
 - **John Gill**: https://ccel.org/ccel/gill/doctrinal/doctrinal.vii.xv.html
 - **John MacArthur**: https://gracechurch.org/about/doctrinal-statement ; https://en.wikipedia.org/wiki/John_MacArthur_(American_pastor)
 
+## Source links for Lord's Supper (29 Dec 2026)
+Each quote was matched to a linked page, unless noted here.
+- **Arnold Fruchtenbaum**: https://cloud.arielcontent.org/free/mbs108m.pdf
+- **Charles Stanley**: https://www.oneplace.com/ministries/in-touch/listen/the-pattern-for-what-you-believe-part-2-1232253.html
+- **Chuck Swindoll**: https://insight.org/broadcasts/series/growing-deep-in-the-christian-life
+- **F.F. Bruce**: https://www.thegospelcoalition.org/themelios/review/f-f-bruce-a-life/ ; https://en.wikipedia.org/wiki/Open_Brethren
+- **George Athas**: https://withmeagrepowers.wordpress.com/about/ ; https://en.wikisource.org/wiki/Thirty-Nine_Articles_of_Religion
+- **Irenaeus of Lyon**: https://www.newadvent.org/fathers/0103418.htm
+- **John Calvin**: https://ccel.org/ccel/calvin/institutes/institutes.vi.xviii.html
+- **John Gill**: https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/1-corinthians-10-16.html ; https://ccel.org/ccel/gill/practical/practical.iv.ii.html
+- **Oskar Skarsaune**: https://en.wikipedia.org/wiki/Oskar_Skarsaune ; https://en.wikipedia.org/wiki/MF_Norwegian_School_of_Theology,_Religion_and_Society ; https://en.wikipedia.org/wiki/Augsburg_Confession
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.
