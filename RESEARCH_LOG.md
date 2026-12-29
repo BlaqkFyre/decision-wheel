@@ -775,5 +775,20 @@ Each quote was matched to a linked page, unless noted here.
 - **Wayne Grudem**: https://archive.org/details/systematictheolo00grud_0 ; https://www.waynegrudem.com/test/2009/030109.pdf
 - Quotes from Internet Archive books (Grudem, Pinnock, Lewis, Chuck Smith) were checked with its search-inside tool, as short passages.
 
+## Source links for Gifts (29 Dec 2026)
+Each quote was matched to a linked page, unless noted here.
+- **Arnold Fruchtenbaum**: https://ariel.org/arnold-answers/theology/does-god-currently-speak-to-us-through-dreams/
+- **Chuck Missler**: https://khouse.org/personal_update/articles/2015/spiritual-gifts
+- **Chuck Smith**: https://calvarychapelmagazine.org/articles/calvary-chapel-distinctives-part-5 ; https://archive.org/details/calvarychapeldis00chuc
+- **Clark Pinnock**: https://archive.org/details/flameoflovetheol0000pinn_u1q2 ; https://gospelstudies.org.uk/biblicalstudies/pdf/eq/1999-4_311.pdf
+- **David Guzik**: https://enduringword.com/bible-commentary/1-corinthians-12/
+- **John Calvin**: https://ccel.org/ccel/calvin/institutes/institutes.vi.iv.html
+- **John Gill**: https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/1-corinthians-13-8.html ; https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/james-5-14.html
+- **Matt Chandler**: https://www.thevillagechurch.net/our-beliefs/statement-of-faith ; https://www.christianpost.com/news/matt-chandler-being-reformed-and-charismatic-feels-like-being-an-orphan-we-need-both.html
+- **Sam Storms**: https://www.samstorms.org/statement-of-faith ; https://www.samstorms.org/all-articles/post/whats-your-theology
+- **Steve Gregg**: https://www.thenarrowpath.com/biography.php
+- **Tokunboh Adeyemo**: https://dacb.org/stories/nigeria/adeyemo-tokunboh2/
+- Quotes from Internet Archive books (Grudem, Pinnock, Lewis, Chuck Smith) were checked with its search-inside tool, as short passages.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.

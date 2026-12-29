@@ -95,9 +95,15 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `2cba135` | Source links for Election | All 39 researched placements on this topic now have their own links (14 added); no placements changed. Chuck Smith is now marked inferred. Data files now `?v=20261229c` |
 | 2026-12-29 | `7727914` | Source links for Revelation | Links and rechecked notes for 14 people; no placements changed. Data version `20261229d`. |
 | 2026-12-29 | `7c5fbcd` | Source links for Final judgment | Links and rechecked notes for 14 people; no placements changed. Data version `20261229e`. |
-| 2026-12-29 | (next) | Source links for Israel | Links and rechecked notes for 13 people; no placements changed. Data version `20261229f`. |
+| 2026-12-29 | `609737e` | Source links for Israel | Links and rechecked notes for 13 people; no placements changed. Data version `20261229f`. |
+| 2026-12-29 | (next) | Source links for Gifts | Links and rechecked notes for 11 people; no placements changed. Data version `20261229g`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Source links for Gifts
+- Links and rechecked notes for Arnold Fruchtenbaum, Chuck Missler, Chuck Smith, Clark Pinnock, David Guzik, John Calvin, John Gill, Matt Chandler, Sam Storms, Steve Gregg, Tokunboh Adeyemo.
+- **Sam Storms, Chuck Smith and Steve Gregg** are now quoted in their own words, and Matt Chandler's church statement is linked.
+- **Tokunboh Adeyemo** rests on his church alone, and the note says so.
 
 ### 2026-12-29: Source links for Israel
 - Links and rechecked notes for Arnold Fruchtenbaum, Charles Stanley, Chuck Missler, Chuck Swindoll, Darrell Bock, David Guzik, David Jeremiah, Eitan Bar, John Calvin, John Gill, Kevin DeYoung, Sam Storms, Wayne Grudem.
