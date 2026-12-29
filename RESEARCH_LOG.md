@@ -702,6 +702,7 @@ Rule: tied by name to a teaching a church council condemned. Not used for views 
 - **Rick Warren**: Changed his mind after restudying Scripture. The Great Commission is 'not just for ordained men; it's for everybody'. The Southern Baptists removed Saddleback in 2023 for having a female teaching pastor. https://www.christianitytoday.com/ct/2023/march-web-only/rick-warren-russell-moore-saddleback-church-women-preaching.html
 - **Sam Storms**: 'Only qualified men may serve as Elders', and regular preaching to the gathered church is 'restricted to men'. But 'women can be pastors', because he sees pastoring as a gift, not an office. https://www.samstorms.org/enjoying-god-blog/post/a-complementarian-case-for-women-as-pastors
 - **Tim Keller**: 'I affirm and support the PCA's belief in male headship in the home and church.' His church commissioned women as deaconesses, 'but not ordained' them. https://byfaithonline.com/the-case-for-commissioning-not-ordaining-deaconesses/
+- **McLaughlin removed (29 Dec 2026, Luke's choice)**: now Not found yet on this topic.
 - **Still open**: Athas and McLaughlin have no statement of their own on church office. Chandler's 2017 sermon PDF and McLaughlin's podcast episode on women preaching (she hosts two guests who differ) weren't opened.
 
 ## Why topics are blank (stage 1, 27 Dec 2026)

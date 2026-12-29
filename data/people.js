@@ -103,7 +103,7 @@ const PEOPLE=[
   [1,"Rejects Calvinist determinism in Determined to Believe; avoids labels — closest to the free-will position."],null,null,null,null,
   [1,"Seven Days That Divide the World: Genesis leaves the age of the universe open; critiqued by young-earth reviewers."],null,null)},
  {name:"Rebecca McLaughlin",modern:true,trad:[],on:false,church:"—",src:"'Confessions of a Reluctant Complementarian' (TGC)",v:V(
-  null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[0,"Describes herself as a 'reluctant complementarian'."],null)},
+  null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)},
  {name:"Jonathan Cahn",modern:true,trad:["Messianic Jewish"],on:false,church:"Beth Israel Worship Center (Messianic)",src:"Wikipedia",v:V(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)},
  {name:"Alistair Begg",modern:true,trad:[],on:false,church:"Parkside Church, Ohio",src:"",v:V(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)},
  {name:"John Mark Comer",modern:true,trad:[],on:false,church:"Bridgetown Church (former pastor)",src:"",v:V(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)},
@@ -167,7 +167,7 @@ const NEWV={
  "Sam Storms":[null,[1],null,[1,"'A complementarian case for women as pastors': elders male, women may serve as pastors."],null],
  "Matt Chandler":[null,[1],null,[0,"Taught 'the complementary roles of men and women'; Village Church elders are men."],null]
 };
-Object.assign(VER,{"C.S. Lewis":{6:1,7:2,11:1,12:2,14:2,15:2},"J.I. Packer":{6:1,9:2,11:1,12:1,15:1},"Kevin DeYoung":{0:1,3:1,9:1,11:2,15:2},"Rick Warren":{6:1,9:1,11:1,12:1,15:2},"John Lennox":{9:2,14:2},"Rebecca McLaughlin":{15:2},
+Object.assign(VER,{"C.S. Lewis":{6:1,7:2,11:1,12:2,14:2,15:2},"J.I. Packer":{6:1,9:2,11:1,12:1,15:1},"Kevin DeYoung":{0:1,3:1,9:1,11:2,15:2},"Rick Warren":{6:1,9:1,11:1,12:1,15:2},"John Lennox":{9:2,14:2},
  "John Stott":{...VER["John Stott"],12:1},
  "Chuck Smith":{...VER["Chuck Smith"],13:1},"John MacArthur":{...VER["John MacArthur"],13:1,14:2,15:2},"J.N. Darby":{...VER["J.N. Darby"],16:2},
  "Wayne Grudem":{...VER["Wayne Grudem"],14:2,15:2},"John Piper":{...VER["John Piper"],12:2,14:2,15:2},"Jack Hayford":{...VER["Jack Hayford"],13:1,15:1,16:1},

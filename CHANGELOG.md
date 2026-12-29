@@ -90,9 +90,13 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-28 | `b5328b5` | Stronger sources for the Molinist description | Research notes only. The Molinist wording was checked against CCEL (Molina's biography, Hodge, Berkhof) and stays as it is. Nothing in the app's data changed |
 | 2026-12-28 | `685df35` | Add William Lane Craig and Kenneth Keathley | New people: William Lane Craig (12 topics) and Kenneth Keathley (3 topics), the first researched Molinists. Nobody else changed. Data files now `?v=20261228m` |
 | 2026-12-28 | `6e08be4` | Source links for Baptism, and a heresy marker | All 42 researched Baptism placements now have their own links (20 added); no placements changed. "Linked to heresy" marker on William Lane Craig and Origen, with Craig's own reply added. Data files now `?v=20261228n` |
-| 2026-12-29 | (next) | Source links for Women in ministry | All 32 researched placements on this topic now have their own links (16 added); no placements changed. Replaced a dead link for C.S. Lewis. Data files now `?v=20261229a` |
+| 2026-12-29 | `607275a` | Source links for Women in ministry | All 32 researched placements on this topic now have their own links (16 added); no placements changed. Replaced a dead link for C.S. Lewis. Data files now `?v=20261229a` |
+| 2026-12-29 | (next) | Leave McLaughlin blank on Women in ministry | Her article is about marriage, not church office. Data files now `?v=20261229b` |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Leave McLaughlin blank on Women in ministry
+- **Rebecca McLaughlin**: Women in ministry changed from Complementarian (inferred) to Not found yet, as Luke chose. The topic now has 31 researched placements.
 
 ### 2026-12-29: Source links for Women in ministry
 - Links and rechecked notes for Arnold Fruchtenbaum, C.S. Lewis, Charles Stanley, Chuck Missler, Chuck Swindoll, David Guzik, F.F. Bruce, George Athas, John Gill, John MacArthur, Kevin DeYoung, Matt Chandler, Rebecca McLaughlin, Rick Warren, Sam Storms, Tim Keller.
