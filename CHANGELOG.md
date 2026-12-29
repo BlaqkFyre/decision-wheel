@@ -98,9 +98,16 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `609737e` | Source links for Israel | Links and rechecked notes for 13 people; no placements changed. Data version `20261229f`. |
 | 2026-12-29 | `1a007fe` | Source links for Gifts | Links and rechecked notes for 11 people; no placements changed. Data version `20261229g`. |
 | 2026-12-29 | `82b14df` | Source links for Daniel | Links and rechecked notes for 10 people; no placements changed. Data version `20261229h`. |
-| 2026-12-29 | (next) | Source links for Antichrist | Links and rechecked notes for 10 people; no placements changed. Data version `20261229i`. |
+| 2026-12-29 | `4d52534` | Source links for Antichrist | Links and rechecked notes for 10 people; no placements changed. Data version `20261229i`. |
+| 2026-12-29 | (next) | Source links for Security | Links and rechecked notes for 10 people; no placements changed. Data version `20261229j`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Source links for Security
+- Links and rechecked notes for Arnold Fruchtenbaum, Augustine of Hippo, Charles Stanley, Chuck Missler, Chuck Smith, Chuck Swindoll, Jack Hayford, John Calvin, John Gill, John MacArthur.
+- **Jack Hayford** is now quoted in his own words: salvation "is not an irreversible arrangement".
+- **John MacArthur** now rests on his church's statement.
+- **Charles Stanley**: a quote from his 1990 book was removed, because it couldn't be checked. A sermon transcript is quoted instead.
 
 ### 2026-12-29: Source links for Antichrist
 - Links and rechecked notes for Arnold Fruchtenbaum, Charles Stanley, Chuck Missler, Chuck Swindoll, Darrell Bock, David Guzik, Eitan Bar, Irenaeus of Lyon, John Calvin, John Gill.

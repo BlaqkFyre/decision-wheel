@@ -818,5 +818,18 @@ Each quote was matched to a linked page, unless noted here.
 - **John Gill**: https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/2-thessalonians-2-3.html
 - **Arnold Fruchtenbaum**: wording from The Footsteps of the Messiah was checked with the Internet Archive's search-inside tool. It isn't linked, because it is an upload of an in-copyright book.
 
+## Source links for Security (29 Dec 2026)
+Each quote was matched to a linked page, unless noted here.
+- **Arnold Fruchtenbaum**: https://cloud.arielcontent.org/free/mbs102m.pdf
+- **Augustine of Hippo**: https://www.newadvent.org/fathers/15122.htm
+- **Charles Stanley**: https://www.oneplace.com/ministries/in-touch/listen/reasons-for-believing-in-eternal-security-part-2-1232138.html
+- **Chuck Missler**: https://khouse.org/personal_update/articles/2008/eternal-security-part-1
+- **Chuck Smith**: https://calvarychapelmagazine.org/articles/pastor-chuck-smith-rerelease ; https://calvarychapelmagazine.org/articles/calvary-chapel-distinctives-part-5
+- **Chuck Swindoll**: https://www.oneplace.com/ministries/insight-for-living/listen/getting-reacquainted-with-the-spirit-of-power-part-3-1285657.html
+- **Jack Hayford**: https://www.jackhayford.org/wp-content/uploads/assets/files/TheSinOfSuicidebyJackHayford.pdf ; https://en.wikipedia.org/wiki/Foursquare_Church
+- **John Calvin**: https://ccel.org/ccel/calvin/institutes/institutes.v.xxv.html
+- **John Gill**: https://ccel.org/ccel/gill/doctrinal/doctrinal.vii.xv.html
+- **John MacArthur**: https://gracechurch.org/about/doctrinal-statement ; https://en.wikipedia.org/wiki/John_MacArthur_(American_pastor)
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.
