@@ -758,5 +758,22 @@ Each quote was matched to a linked page, unless noted here.
 - **Rick Warren**: https://www.christianpost.com/news/what-rick-warren-believes-about-salvation-eternal-life.html
 - **Tim Keller**: https://gospelinlife.com/article/do-you-believe-hell-is-real/ ; https://www.christianitytoday.com/1998/07/brimstone-for-broadminded/
 
+## Source links for Israel (29 Dec 2026)
+Each quote was matched to a linked page, unless noted here.
+- **Arnold Fruchtenbaum**: https://ariel.org/about/doctrinal-statement/ ; https://ariel.org/about/dr-fruchtenbaum/
+- **Charles Stanley**: https://www.oneplace.com/ministries/in-touch/listen/salvation-in-the-tribulation-878880.html ; https://en.wikipedia.org/wiki/Charles_Stanley
+- **Chuck Missler**: https://khouse.org/personal_update/articles/2012/gods-promised-land ; https://khouse.org/personal_update/articles/2012/god-second-chance
+- **Chuck Swindoll**: https://insight.org/broadcasts/message/the-jews-forgotten-or-set-aside
+- **Darrell Bock**: https://etsjets.org/wp-content/uploads/2010/06/files_JETS-PDFs_41_41-3_41-3-pp383-398-JETS.pdf
+- **David Guzik**: https://enduringword.com/bible-commentary/romans-11/ ; https://sermonindex.net/pdf-text/pdf/d/david-guzik--the-truth-of-the-pre-tribulation-rapture-2.pdf
+- **David Jeremiah**: https://www.christianpost.com/news/the-end-times-are-here-and-began-with-the-re-establishment-of-israel-says-david-jeremiah-130010/ ; https://davidjeremiah.blog/the-144000-in-the-book-of-revelation/
+- **Eitan Bar**: https://eitan.bar/articles/romans-11-olive-tree-israels-rejection-of-christ-is-not-final/
+- **John Calvin**: https://ccel.org/ccel/calvin/institutes/institutes.iv.xi.html
+- **John Gill**: https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/ephesians-2-14.html ; https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/romans-11-26.html
+- **Kevin DeYoung**: https://clearlyreformed.org/sermon/questions-from-revelation-what-is-dispensationalism/ ; https://clearlyreformed.org/podcast/on-covenant-the-church-and-israel/
+- **Sam Storms**: https://www.samstorms.org/enjoying-god-blog/post/replacement-theology-or-inclusion-theology
+- **Wayne Grudem**: https://archive.org/details/systematictheolo00grud_0 ; https://www.waynegrudem.com/test/2009/030109.pdf
+- Quotes from Internet Archive books (Grudem, Pinnock, Lewis, Chuck Smith) were checked with its search-inside tool, as short passages.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.

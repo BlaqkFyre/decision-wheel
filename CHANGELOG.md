@@ -94,9 +94,17 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `d0137dc` | Leave McLaughlin blank on Women in ministry | Her article is about marriage, not church office. Data files now `?v=20261229b` |
 | 2026-12-29 | `2cba135` | Source links for Election | All 39 researched placements on this topic now have their own links (14 added); no placements changed. Chuck Smith is now marked inferred. Data files now `?v=20261229c` |
 | 2026-12-29 | `7727914` | Source links for Revelation | Links and rechecked notes for 14 people; no placements changed. Data version `20261229d`. |
-| 2026-12-29 | (next) | Source links for Final judgment | Links and rechecked notes for 14 people; no placements changed. Data version `20261229e`. |
+| 2026-12-29 | `7c5fbcd` | Source links for Final judgment | Links and rechecked notes for 14 people; no placements changed. Data version `20261229e`. |
+| 2026-12-29 | (next) | Source links for Israel | Links and rechecked notes for 13 people; no placements changed. Data version `20261229f`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Source links for Israel
+- Links and rechecked notes for Arnold Fruchtenbaum, Charles Stanley, Chuck Missler, Chuck Swindoll, Darrell Bock, David Guzik, David Jeremiah, Eitan Bar, John Calvin, John Gill, Kevin DeYoung, Sam Storms, Wayne Grudem.
+- **David Jeremiah** is now marked inferred: no direct statement on Israel and the church as separate peoples was found.
+- **Sam Storms**: the old quote couldn't be found, so he is quoted from his 2017 article ("I believe in inclusion theology").
+- **John Calvin, Wayne Grudem and Darrell Bock** are now quoted in their own words.
+- **John Gill**: the claim that he expected the Jewish people to return to their land was removed. The linked page doesn't clearly say it.
 
 ### 2026-12-29: Source links for Final judgment
 - Links and rechecked notes for Arnold Fruchtenbaum, Augustine of Hippo, Charles Stanley, Chuck Missler, Chuck Smith, Chuck Swindoll, Clark Pinnock, Eitan Bar, George MacDonald, John Calvin, John Gill, Origen, Rick Warren, Tim Keller.
