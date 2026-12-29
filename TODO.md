@@ -102,7 +102,7 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Data split out of index.html into `data/*.js` (topics, people, research, reading list, churches). index.html keeps the app code and saved answers. Works on the live site, offline on the phone, and when index.html is opened as a file on the PC (keep the `data` folder next to it)
 - [ ] (ongoing) Academic-source research on scholars in pairs — pairs 1–4 done (Wright+Bock, Bruce+Pinnock, Athas+Skarsaune, Packer+Grudem; 4 placements); next pair 5 Walvoord+Gentry, ask Luke first. Rule from Luke: when an author's view has changed, use their own latest known words and note the earlier view. Pairs: (Wright+Bock, Bruce+Pinnock, Athas+Skarsaune, Packer+Grudem, Walvoord+Gentry, Storms+Ortlund, Adeyemo): journals (Themelios, JETS, Tyndale Bulletin, TMSJ, SBJT, BiblicalStudies.org.uk), OpenAlex/ORCID, faculty pages; CCEL for pre-1900 voices
 - [x] Change log: CHANGELOG.md records every commit and every people/topic/data change; git history is the backup of index.html and its saved answers
-- [ ] Check topic summaries, verse lists and church lists against sources (currently general reference)
+- [ ] Check the short topic intros and verse lists against sources (still general reference; church lists were corrected 29 Dec 2026)
 - [ ] Restyle (Luke to give direction)
 - Note: "Link this file" now only updates the answers inside index.html and never its code, so an old open tab can't undo an update. After any update from Claude, reload every open Decision Wheel tab once.
 
@@ -148,7 +148,8 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] New layout, step 2: a wheel that can be read on a phone
 - [x] New logo and tab icon
 - [x] Reword 11 topic descriptions and fix two dates, each checked against a source (28 Dec 2026)
-- [ ] Topic pages (TINFO): check the rest of the history notes and 'who holds this' lists against sources
+- [x] Topic pages: all 64 debate notes checked and linked; church lists corrected (29 Dec 2026)
+- [ ] Topic pages: the 'verses used to support it' and 'verses critics raise' lists are still general reference
 - [ ] Find a source on premillennialists who don't take the 1,000 years literally, then reword
 - [x] Stronger sources for the Molinist description: CCEL (Molina, Hodge, Berkhof) (28 Dec 2026)
 - [x] Added William Lane Craig (12 topics) and Kenneth Keathley (3); Keathley confirmed as a Molinist (28 Dec 2026)

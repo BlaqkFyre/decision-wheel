@@ -884,5 +884,72 @@ Each quote was matched to a linked page, unless noted here.
 - **No single view**: Chuck Smith on Election, Clark Pinnock on Baptism. Same quotes and links as before.
 - **Not found yet**: Tokunboh Adeyemo on Gifts; George Athas, Oskar Skarsaune and F.F. Bruce on the Lord's Supper. These rested on church background alone.
 
+## Topic page debates (29 Dec 2026)
+Each note was checked against the pages listed. Church lists were checked against church pages where one was found; broad entries such as "Many Baptist churches" or "Presbyterian & Reformed" are a general picture.
+- **Millennium**: Many early Christian writers expected an earthly… https://en.wikipedia.org/wiki/Premillennialism ; https://en.wikipedia.org/wiki/Amillennialism
+- **Millennium**: Dispensational premillennialism grew from J.N. Darby's teaching… https://en.wikipedia.org/wiki/Scofield_Reference_Bible ; https://en.wikipedia.org/wiki/Edgar_C._Whisenant
+- **Millennium**: Postmillennial hope went along with 19th-century reform… https://en.wikipedia.org/wiki/Postmillennialism ; https://en.wikipedia.org/wiki/Christian_reconstructionism
+- **Rapture**: The pre-tribulation rapture is usually traced to… https://en.wikipedia.org/wiki/Rapture ; https://en.wikipedia.org/wiki/Margaret_MacDonald_(visionary)
+- **Rapture**: The Left Behind novels (1995–2007) brought the… https://en.wikipedia.org/wiki/Left_Behind
+- **Rapture**: People have set dates for the rapture… https://en.wikipedia.org/wiki/Rapture
+- **Revelation**: Preterists usually need Revelation to be written… https://en.wikipedia.org/wiki/Preterism ; https://en.wikipedia.org/wiki/Book_of_Revelation
+- **Revelation**: 'Full preterism' says every prophecy, including the… https://en.wikipedia.org/wiki/Preterism
+- **Revelation**: Reading current events into Revelation has led… https://en.wikipedia.org/wiki/Great_Disappointment ; https://en.wikipedia.org/wiki/Rapture
+- **Revelation**: Almost all Protestant Reformers, and many Protestants… https://en.wikipedia.org/wiki/Historicism_(Christianity)
+- **Israel**: Critics often call covenant views 'replacement theology'… https://en.wikipedia.org/wiki/Supersessionism ; https://en.wikipedia.org/wiki/Covenant_theology
+- **Israel**: Dispensational teaching gave Christian Zionism a strong… https://en.wikipedia.org/wiki/Christian_Zionism
+- **Israel**: 'Two covenant' theology says Jews don't need… https://www.christianitytoday.com/news/2018/february/jewish-evangelism-survey-end-times-chosen-people-rosenberg.html
+- **Israel**: What Paul means by 'all Israel will… https://learn.ligonier.org/articles/the-church-and-israel-in-the-new-testament
+- **Daniel**: Who 'confirms a covenant' in Daniel 9:27?… https://ccel.org/ccel/calvin/calcom25/calcom25.iv.xxxvi.html ; https://enduringword.com/bible-commentary/daniel-9/
+- **Daniel**: Which decree starts the count is disputed:… https://etsjets.org/wp-content/uploads/JETS_65.3_473-89_Young.pdf ; https://enduringword.com/bible-commentary/daniel-9/
+- **Daniel**: Dispensational teachers place a gap between the… https://enduringword.com/bible-commentary/daniel-9/ ; https://opentheo.org/i/4296434044511726900/the-70-weeks-of-daniel-part-2
+- **Antichrist**: Many Protestant Reformers, including Luther, Calvin and… https://en.wikipedia.org/wiki/Antichrist ; https://en.wikipedia.org/wiki/Westminster_Confession_of_Faith
+- **Antichrist**: In John's letters 'antichrist' describes anyone who… https://en.wikipedia.org/wiki/Antichrist
+- **Antichrist**: Most modern scholars link 666 (Revelation 13:18)… https://en.wikipedia.org/wiki/Number_of_the_beast
+- **Judgment**: John Stott's cautious support for annihilationism (1988)… https://en.wikipedia.org/wiki/Annihilationism
+- **Judgment**: Rob Bell's 'Love Wins' (2011) caused a… https://en.wikipedia.org/wiki/Rob_Bell
+- **Judgment**: The hope that all will be restored… https://en.wikipedia.org/wiki/Apokatastasis ; https://en.wikipedia.org/wiki/Origen
+- **After death**: John Calvin wrote an early tract, 'Psychopannychia'… https://en.wikipedia.org/wiki/Christian_mortalism
+- **After death**: Purgatory is a separate question about the… https://en.wikipedia.org/wiki/Purgatory
+- **After death**: Some modern theologians say the Bible doesn't… https://en.wikipedia.org/wiki/Christian_mortalism
+- **New creation**: Old copies of 2 Peter 3:10 differ.… https://biblehub.com/commentaries/2_peter/3-10.htm
+- **New creation**: N.T. Wright says popular talk of 'going… https://en.wikipedia.org/wiki/N._T._Wright
+- **New creation**: Christians disagree on whether the new creation… https://www.thegospelcoalition.org/essay/new-heaven-new-earth/
+- **Election**: The Synod of Dort (1618–19) rejected the… https://en.wikipedia.org/wiki/Synod_of_Dort ; https://en.wikipedia.org/wiki/Canons_of_Dort
+- **Election**: Southern Baptists still debate Calvinism. In 2012… https://www.christianitytoday.com/2012/06/baptists-sinners-prayer/
+- **Election**: The 'Young, Restless, and Reformed' movement (New… https://en.wikipedia.org/wiki/New_Calvinism
+- **Election**: Open theism says God leaves the future… https://en.wikipedia.org/wiki/Evangelical_Theological_Society ; https://en.wikipedia.org/wiki/Open_theism
+- **Gifts**: The Azusa Street revival in Los Angeles… https://en.wikipedia.org/wiki/Azusa_Street_Revival ; https://en.wikipedia.org/wiki/Charismatic_movement
+- **Gifts**: John MacArthur's 'Strange Fire' conference (2013) sharply… https://www.christianpost.com/news/strange-fire-conference-john-macarthur-calls-out-charismatic-movement-as-unfaithful.html ; https://www.christianpost.com/news/john-macarthur-responds-to-critics-who-believe-his-strange-fire-conference-is-divisive-unloving-107051/
+- **Gifts**: Some leaders today call themselves apostles and… https://en.wikipedia.org/wiki/New_Apostolic_Reformation ; https://mycharisma.com/propheticrevival/key-faith-leaders-release-endorse-prophetic-standards-statement/
+- **Baptism**: Anabaptists were heavily persecuted from the 16th… https://en.wikipedia.org/wiki/Anabaptism
+- **Baptism**: Does baptism itself bring new birth? Catholics,… https://en.wikipedia.org/wiki/Baptismal_regeneration ; https://en.wikipedia.org/wiki/Churches_of_Christ
+- **Baptism**: Churches also differ on how to baptise:… https://en.wikipedia.org/wiki/Baptism
+- **Baptism**: Baptists disagree on whether to accept members… https://www.thegospelcoalition.org/article/is-baptism-required-church-membership/
+- **Missions**: Vatican II (Lumen Gentium) and Karl Rahner's… https://en.wikipedia.org/wiki/Lumen_gentium ; https://en.wikipedia.org/wiki/Anonymous_Christian
+- **Missions**: Clark Pinnock's 'A Wideness in God's Mercy'… https://en.wikipedia.org/wiki/Clark_Pinnock ; https://en.wikipedia.org/wiki/Fate_of_the_unlearned
+- **Missions**: Those who say people must hear the… https://www.christianpost.com/news/can-people-who-have-never-heard-of-jesus-be-saved.html
+- **Security**: The 'Lordship salvation' debate: John MacArthur's 'The… https://en.wikipedia.org/wiki/Lordship_salvation_controversy ; https://en.wikipedia.org/wiki/Free_grace_theology
+- **Security**: The warnings in Hebrews (6:4–6; 10:26–29) are much debated… https://enduringword.com/bible-commentary/hebrews-6 ; https://en.wikipedia.org/wiki/Conditional_preservation_of_the_saints
+- **Security**: Can someone be saved and yet live… https://en.wikipedia.org/wiki/Free_grace_theology ; https://en.wikipedia.org/wiki/Lordship_salvation_controversy
+- **Creation**: The Scopes trial (1925), over teaching evolution… https://en.wikipedia.org/wiki/Scopes_trial
+- **Creation**: Whitcomb and Morris's 'The Genesis Flood' (1961)… https://en.wikipedia.org/wiki/The_Genesis_Flood ; https://en.wikipedia.org/wiki/Bill_Nye–Ken_Ham_debate
+- **Creation**: BioLogos, founded by Francis Collins in 2007,… https://en.wikipedia.org/wiki/BioLogos_Foundation
+- **Creation**: Bruce Waltke left Reformed Theological Seminary in… https://en.wikipedia.org/wiki/Bruce_Waltke
+- **Creation**: The gap theory reads Genesis 1:2 as… https://en.wikipedia.org/wiki/Gap_creationism
+- **Women**: Two groups set out the main positions:… https://en.wikipedia.org/wiki/Danvers_Statement ; https://en.wikipedia.org/wiki/Christians_for_Biblical_Equality
+- **Women**: The Southern Baptist Convention removed Saddleback Church… https://en.wikipedia.org/wiki/Saddleback_Church
+- **Women**: The Church of England has ordained women… https://en.wikipedia.org/wiki/Ordination_of_women_in_the_Anglican_Communion ; https://en.wikipedia.org/wiki/Libby_Lane
+- **Women**: Translators disagree on Romans 16:7: was Junia… https://en.wikipedia.org/wiki/Junia_(New_Testament_person)
+- **Women**: In 2016 complementarians argued among themselves over… https://www.christianitytoday.com/ct/2016/june-web-only/gender-trinity-proxy-war-civil-war-eternal-subordination.html
+- **Supper**: At the Marburg Colloquy (1529), Luther and… https://en.wikipedia.org/wiki/Marburg_Colloquy
+- **Supper**: The Council of Trent taught transubstantiation and… https://en.wikipedia.org/wiki/Council_of_Trent
+- **Supper**: Churches also differ on who may share… https://en.wikipedia.org/wiki/Closed_communion ; https://en.wikipedia.org/wiki/Infant_communion
+- **Atonement**: Anselm's 'Cur Deus Homo' (1094–98) explained the… https://en.wikipedia.org/wiki/Cur_Deus_Homo ; https://en.wikipedia.org/wiki/Moral_influence_theory_of_atonement ; https://en.wikipedia.org/wiki/Penal_substitution
+- **Atonement**: Gustaf Aulén's 'Christus Victor' (English edition 1931)… https://en.wikipedia.org/wiki/Christus_Victor
+- **Atonement**: In 'The Lost Message of Jesus' (2003)… https://en.wikipedia.org/wiki/Penal_substitution ; https://en.wikipedia.org/wiki/Steve_Chalke
+- **Atonement**: 'Pierced for Our Transgressions' (2007), by Steve… https://en.wikipedia.org/wiki/Penal_substitution
+- **Atonement**: A US Presbyterian (PCUSA) committee left 'In… https://www.christianitytoday.com/2013/08/wrath-of-god-in-christ-alone-blocked-pcusa-hymnal/
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.

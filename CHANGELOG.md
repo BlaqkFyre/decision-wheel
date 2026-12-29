@@ -105,9 +105,18 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `873314e` | Source links for New creation | Links and rechecked notes for 6 people; no placements changed. Data version `20261229m`. |
 | 2026-12-29 | `97ff134` | Source links for Missions | Links and rechecked notes for 6 people; no placements changed. Data version `20261229n`. |
 | 2026-12-29 | `60ade5e` | Source links for Creation | Links and rechecked notes for 3 people; no placements changed. Data version `20261229o`. |
-| 2026-12-29 | (next) | Two people to No single view, four left blank | Chuck Smith on Election and Pinnock on Baptism now show "No single view". Four church-only guesses removed. "No single view" entries can now show source links. Data version `20261229p`. |
+| 2026-12-29 | `de9a348` | Two people to No single view, four left blank | Chuck Smith on Election and Pinnock on Baptism now show "No single view". Four church-only guesses removed. "No single view" entries can now show source links. Data version `20261229p`. |
+| 2026-12-29 | (next) | Topic page debates checked and linked | All 64 debate notes reworded where needed, checked and given source links. Church and group lists corrected. Data version `20261229q`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Topic page debates checked and linked
+- **Debate notes**: all 64 now have source links, on all 18 topics.
+- **Corrected**: Steve Chalke wrote that the cross *isn't* 'a form of cosmic child abuse' (the old note said he called penal substitution that). The hymnal committee objected mainly to the word 'satisfied'. The Danvers Statement was drafted in 1987 and published in 1988. Christian Zionism is older than dispensationalism. Most modern scholars link 666 to Nero.
+- **Removed, no source found**: creation care depending on the view held, naming modern leaders as Antichrist, faith-healing scandals, Bethlehem Baptist's 2005 debate, critics of the gap theory's Hebrew, the date of 'Men, Women, and Biblical Equality'.
+- **Church lists, removed**: Evangelical Free Church (Israel, Gifts, Women), Lausanne Covenant (Judgment, Missions), Church of England (Creation), Church of the Nazarene (governmental atonement), Pentecostal preachers (Christus Victor), mainline churches (moral influence), creation care groups (New creation).
+- **Church lists, added**: Newfrontiers (soft complementarian), Lutheran Church–Missouri Synod (papacy as Antichrist).
+- **Calvary Chapel**: Election now 'no single view' and Gifts now 'Open but cautious', to match its own wording and Chuck Smith.
 
 ### 2026-12-29: Two people to No single view, four left blank
 All chosen by Luke.
