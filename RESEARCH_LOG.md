@@ -863,5 +863,15 @@ Each quote was matched to a linked page, unless noted here.
 - **John MacArthur**: https://www.gty.org/library/sermons-library/66-82/the-new-heaven-and-the-new-earth-part-3
 - **Arnold Fruchtenbaum**: wording from The Footsteps of the Messiah was checked with the Internet Archive's search-inside tool. It isn't linked, because it is an upload of an in-copyright book.
 
+## Source links for Missions (29 Dec 2026)
+Each quote was matched to a linked page, unless noted here.
+- **Arnold Fruchtenbaum**: https://cloud.arielcontent.org/free/mbs034m.pdf
+- **Clark Pinnock**: https://archive.org/details/flameoflovetheol0000pinn_u1q2 ; https://en.wikipedia.org/wiki/Clark_Pinnock
+- **J.I. Packer**: https://www.christianitytoday.com/1986/01/good-pagans-and-gods-kingdom-sensitive-christians-would/ ; https://www.thegospelcoalition.org/article/what-about-those-who-havent-heard/
+- **John Gill**: https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/romans-10-14.html ; https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/romans-2-12.html
+- **John Piper**: https://www.christianpost.com/news/can-people-who-have-never-heard-of-jesus-be-saved.html ; https://www.thegospelcoalition.org/reviews/jesus-way-god/
+- **Rick Warren**: https://www.christianpost.com/news/what-rick-warren-believes-about-salvation-eternal-life.html
+- Quotes from Internet Archive books (Grudem, Pinnock, Lewis, Chuck Smith) were checked with its search-inside tool, as short passages.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.

@@ -102,9 +102,15 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `989e263` | Source links for Security | Links and rechecked notes for 10 people; no placements changed. Data version `20261229j`. |
 | 2026-12-29 | `cc05a70` | Source links for Lord's Supper | Links and rechecked notes for 9 people; no placements changed. Data version `20261229k`. |
 | 2026-12-29 | `4ad70d3` | Source links for After death | Links and rechecked notes for 7 people; no placements changed. Data version `20261229l`. |
-| 2026-12-29 | (next) | Source links for New creation | Links and rechecked notes for 6 people; no placements changed. Data version `20261229m`. |
+| 2026-12-29 | `873314e` | Source links for New creation | Links and rechecked notes for 6 people; no placements changed. Data version `20261229m`. |
+| 2026-12-29 | (next) | Source links for Missions | Links and rechecked notes for 6 people; no placements changed. Data version `20261229n`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Source links for Missions
+- Links and rechecked notes for Arnold Fruchtenbaum, Clark Pinnock, J.I. Packer, John Gill, John Piper, Rick Warren.
+- **J.I. Packer** is now quoted from his own 1986 article. "Pessimistic agnosticism" was other writers' label, so it was removed.
+- **John Piper** is now quoted in his own words.
 
 ### 2026-12-29: Source links for New creation
 - Links and rechecked notes for Arnold Fruchtenbaum, Charles Stanley, Chuck Swindoll, Irenaeus of Lyon, John Gill, John MacArthur.
