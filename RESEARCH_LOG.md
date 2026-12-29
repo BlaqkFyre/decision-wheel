@@ -884,6 +884,42 @@ Each quote was matched to a linked page, unless noted here.
 - **No single view**: Chuck Smith on Election, Clark Pinnock on Baptism. Same quotes and links as before.
 - **Not found yet**: Tokunboh Adeyemo on Gifts; George Athas, Oskar Skarsaune and F.F. Bruce on the Lord's Supper. These rested on church background alone.
 
+## Topic verse lists checked (29 Dec 2026)
+Each entry was matched by script to pages on its topic, then the surrounding text was read. An entry stays if a page discusses that verse on that question; that includes pages by the other side answering it. A few rest only on Wikipedia or on an opponent's summary, so these lists show verses in the debate, not a ranking of the best arguments.
+
+Pages used: Wikipedia topic pages; Berkhof, Boettner, Boyce, Gill, Calvin and Anselm on ccel.org; The Gospel Coalition essays, commentaries and Themelios; Ligonier; Sam Storms; Enduring Word; The Master's Seminary Journal; CBMW; Answers in Genesis; Henry Center; Reasonable Faith; New Advent. GotQuestions did not answer automated requests and Theopedia could not be reached, so neither was used.
+
+| View | List | Removed | Added | Source or reason |
+|---|---|---|---|---|
+| Millennium: Premillennial | critics | Matt 13:30 | Matt 13:39-40 | Wenkel, Midwestern Journal of Theology 7.2 (the "two-age" argument against an earthly millennium) |
+| Millennium: Amillennial | for | Eph 2:6 | - | No amillennial source found that uses it |
+| Millennium: Postmillennial | critics | 2 Tim 3:13 | - | Berkhof cites 2 Tim 3:1-6 only |
+| Reading Revelation: Preterist | critics | Rev 20:11-15, Acts 1:11, 2 Pet 3:10-13 | Rev 19:11-21, 2 Tim 2:17-18 | Themelios critique of postmillennialism (Rev 19); Wikipedia, Preterism (2 Tim 2, against full preterism) |
+| Reading Revelation: Idealist | for | Rev 1:20, Rev 17:9, Dan 7:17 | Rev 17:1-6 | Venema, Ligonier: idealists read Babylon in Rev 17 as recurring opposition |
+| Reading Revelation: Idealist | critics | Rev 1:19, Rev 1:1 | Rev 1:3, Rev 22:10 | Missler: Revelation calls itself prophecy |
+| Reading Revelation: Historicist | for | Rev 1:19, Rev 4:1, 2 Thess 2:3-8 | Dan 8:14, 2 Thess 2:3-9, Rev 13:1-8, Rev 17:1-6 | Wikipedia, Historicism; Venema, Ligonier |
+| Reading Revelation: Historicist | critics | Acts 1:7, Matt 24:36 | - | No source found |
+| Israel and the Church: Distinct | for | Jer 31:35-37 | Deut 30:1-10 | TGC essay, Dispensational Theology |
+| Israel and the Church: Progressive | for | Acts 15:14-17, Luke 1:32-33 | Acts 2:30-36, Ps 110:1 | Thomas, TMSJ 6/2, on Bock's use of Peter's Pentecost sermon and Ps 110 |
+| Israel and the Church: One people | critics | Jer 31:35-37 | - | No source found |
+| Daniel's 70th week: Still future | critics | Heb 10:18 | Matt 27:51 | Gentry, Postmillennialism and Daniel's 70th Week; Storms, Daniel 9 |
+| Daniel's 70th week: Fulfilled | for | Heb 10:12-18, Gal 4:4 | Heb 9:26 | Gentry and Storms, as above |
+| New creation: Spiritual heaven | for | Col 3:1-2, 1 Pet 1:4, Heb 11:16 | - | No source found using them for a non-physical heaven |
+| Spiritual gifts: Open but cautious | for | 1 Cor 12:11 | 1 Cor 14:29 | Carson and Turner, via Wikipedia, Cessationism versus continuationism |
+| Baptism: Infant | for | Mark 10:14 | Matt 19:13-14 | Calvin, Institutes 4.16 uses Matthew's account |
+| Those who never hear: Exclusivist | for | 1 John 5:12 | John 3:36 | Themelios, The Hopelessness of the Unevangelized; TGC essay on exclusivism |
+| Those who never hear: Hopeful agnostic | for | Deut 29:29, Rom 11:33, Luke 12:47-48, Acts 4:12 | Acts 10:34-35, Rom 10:12-13 | Packer, quoted in TGC, What About Those Who Haven't Heard? |
+| Creation: Young earth | for | Gen 7:19-20 | Gen 8:21 | Mortenson, Answers in Genesis |
+| Creation: Old earth | for | Job 38:4-7 | - | Used for the gap view instead |
+| Creation: Evolutionary | for | Job 38:4-7, Ps 139:13 | Heb 1:3, Ps 104:14-21, Job 38:41 | Henry Center, Preserving the Particularity of Divine Intervention |
+| Creation: Gap | for | - | Job 38:4-7 | Wikipedia, Gap creationism |
+| Atonement: Penal substitution | critics | Hos 6:6, Luke 15:20-24 | - | No source found |
+| Atonement: Moral influence | for | John 15:13, Phil 2:5-8, 1 John 4:9-10 | 1 John 3:16, 1 John 4:7-12 | TGC, What Makes a Full Atonement Full |
+| Atonement: Satisfaction | for | - | John 6:38 | Anselm, Cur Deus Homo 1.9 |
+| Atonement: Governmental | for | 2 Pet 3:9, Isa 42:21, 1 Tim 2:6, Heb 2:9 | Heb 2:17, 1 John 2:2 | Wikipedia, Governmental theory of atonement |
+
+Intros: the checkable claims were confirmed. "Antichrist" is used only in John's letters (Wikipedia, Antichrist); historicism was once very common and few hold it today (TGC commentary on Revelation; Wikipedia, Historicism); Scripture uses several pictures of the atonement (TGC, History of Theories of the Atonement). The rest only state the question.
+
 ## Church-only guesses removed (29 Dec 2026)
 Luke's choice. The earlier entries in this log are kept as a record, but these are no longer placed: Adeyemo, Athas, Bruce, MacDonald and Skarsaune on Baptism; Athas on Women; Keller on Eternal security. No statement of their own was found. Keller on Baptism and the Supper followed the same day; his article on the Supper couldn't be opened, so check it if it becomes available.
 

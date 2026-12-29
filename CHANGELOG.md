@@ -108,9 +108,15 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `de9a348` | Two people to No single view, four left blank | Chuck Smith on Election and Pinnock on Baptism now show "No single view". Four church-only guesses removed. "No single view" entries can now show source links. Data version `20261229p`. |
 | 2026-12-29 | `a3c299d` | Topic page debates checked and linked | All 64 debate notes reworded where needed, checked and given source links. Church and group lists corrected. Data version `20261229q`. |
 | 2026-12-29 | `616e5e9` | Seven church-only guesses left blank | Seven placements that rested only on church background are now "Not found yet". Data version `20261229r`. |
-| 2026-12-29 | (next) | Keller on Baptism and the Supper left blank | Both rested only on his church (PCA). Data version `20261229s`. |
+| 2026-12-29 | `483ed9b` | Keller on Baptism and the Supper left blank | Both rested only on his church (PCA). Data version `20261229s`. |
+| 2026-12-29 | (next) | Topic verse lists checked against sources | 46 verse entries with no support for that view removed, 30 sourced ones added; topic intros checked, no change needed. Data version `20261229t`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Topic verse lists checked against sources
+- Every entry in "Verses used to support it" and "Verses critics raise" (534) was compared with published pages on that topic. 26 lists changed: 46 entries removed and 30 added. The full list, with the source for each change, is in RESEARCH_LOG.md.
+- The 18 topic intros were compared with the same pages; no wording needed to change.
+- No one's recorded view changed.
 
 ### 2026-12-29: Keller on Baptism and the Supper left blank
 - **Tim Keller**: Baptism (was Infant) and the Lord's Supper (was Spiritual presence) now say "Not found yet". Both rested only on his church, the PCA.
