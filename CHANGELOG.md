@@ -113,9 +113,15 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `7410f2e` | New person form with an automatic quote check | New page (newperson.html) for adding someone with exact quotes and links; a free GitHub check opens each link, confirms the words are there, and builds the app's data. The app also reads people added this way. No one added yet |
 | 2026-12-29 | `185ef60` | Eight more placements for historic people | Placed: Darby (Missions), Augustine and Origen (Women), Jerome (Gifts, Creation), Aquinas (Revelation, Israel), MacDonald (Supper). All but Darby's are inferred |
 | 2026-12-29 | `3d429a2` | Add a person from just a name | Type a name, pick the right person from the matches, and dates, church, schools and books are filled in, in both Add a person and the New person form |
-| 2026-12-29 | (next) | Wikipedia is only a cross-check, and three sources strengthened | New people need a page of their own that the check opens, Wikipedia's facts are only suggestions, and Keathley, MacDonald and Chandler now rest on better sources |
+| 2026-12-29 | `26014f5` | Wikipedia is only a cross-check, and three sources strengthened | New people need a page of their own that the check opens, Wikipedia's facts are only suggestions, and Keathley, MacDonald and Chandler now rest on better sources |
+| 2026-12-29 | (next) | Mark L. Strauss added with the form | First person added through the New person form: Women in ministry and Atonement, both in his own words |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Mark L. Strauss added with the form
+- Author of Four Portraits, One Jesus. **Women in ministry**: Soft complementarian. **Atonement**: Penal substitution (closest fit).
+- His file is in `people/`. GitHub's check opens the links, then builds `data/newpeople.js`. He appears once it passes.
+- The other 16 topics are blank: nothing of his own found yet.
 
 ### 2026-12-29: Wikipedia is only a cross-check, and three sources strengthened
 - **New person form**: Wikipedia's facts are listed to check, each with a Use button, and never filled in. Books still come from the Open Library catalogue.
