@@ -531,6 +531,18 @@ No option changed. A person's own books, church and ministry count as one source
 - Darby's Creation: he allows time before the six days and accepts fossils thousands of years old ( https://www.stempublishing.com/authors/darby/EXPOSIT/19002E.html ), so none of the three options fits.
 - Not found, after one pass through the texts above, so worth a second search: Irenaeus (Missions, Women), Origen (Missions, Women), Augustine (Women), Jerome (Revelation, Israel, New creation, Gifts, Missions, Creation, Atonement), Aquinas (Revelation, Israel, 70th week), Darby (Missions).
 
+## Historic voices, second search (29 Dec 2026)
+Full texts were searched: CCEL's Early Church Fathers volumes (anf01, anf04, anf09, npnf101-105, npnf203, npnf206), 98 questions of the Summa (New Advent), about 400 files of Darby's Collected Writings, and five Project Gutenberg texts by MacDonald. Every quote was then found on its linked page by tools/check-people.mjs. Each placement rests on one source.
+- **Darby, Missions: Exclusivism.** Letters 2:347 (1879), a direct answer to the question. https://www.stempublishing.com/authors/darby/letters/52347E.html
+- **Augustine, Women: Complementarian *(inferred)*.** Letter 169, listing Paul's rules in 1 Corinthians 14. https://ccel.org/ccel/schaff/npnf101/npnf101.vii.1.CLXIX.html . Also seen, not used: On Marriage and Concupiscence 1 (husbands and wives); On Heresies 27 (women priests among the Pepuzians), search summary only.
+- **Origen, Women: Complementarian *(inferred)*.** Fragment on 1 Corinthians 14, Kovacs's translation as quoted on a blog. https://womeninthechurch.co.uk/2015/03/16/origen-on-1-corinthians-14-re-montanists/ . A Pepperdine thesis with a stronger quotation refused the download.
+- **Jerome, Gifts: Continuationist *(inferred)*.** Against Vigilantius 10, about miracles at martyrs' tombs, so not about tongues or prophecy. https://www.newadvent.org/fathers/3010.htm
+- **Jerome, Creation: Young-earth *(inferred)*.** The year count that closes his Chronicle. https://www.tertullian.org/fathers/jerome_chronicle_03_part2.htm
+- **Aquinas, Revelation: Idealist *(inferred)*.** Supplement 77 a.2 (compiled after his death from his earlier work). https://www.newadvent.org/summa/5077.htm
+- **Aquinas, Israel: One people *(inferred)*.** III q.8 a.3. https://www.newadvent.org/summa/4008.htm . Scholars disagree on how far he taught that the Church replaces Israel.
+- **MacDonald, Supper: Memorial *(inferred)*.** https://www.gutenberg.org/cache/epub/9103/pg9103.txt ; https://www.gutenberg.org/cache/epub/10375/pg10375.txt
+- **Left blank**: Jerome on Missions (Letters 60 and 133 leave it to God) and on the Atonement (only Scripture's own phrases found). Irenaeus on Missions: a search summary says Tiessen's book finds he never pictured people without a chance to believe; the book wasn't read. Irenaeus on Women: nothing. Origen on Missions: Against Celsus 4.7 is about holy people in every generation, not those who never hear. MacDonald: nothing clear on his other topics.
+
 ## Thinnest profiles (stage 5, 28 Dec 2026)
 32 placements for Cahn, McLaughlin, Lennox, Begg, Comer, Ortlund and Adeyemo; none for Bray. Two rounds of searching each. Links are in SOURCED in data/research.js, and every quotation was checked against its linked page.
 - **Begg**: Truth For Life sermon transcripts, devotionals and blog (https://www.truthforlife.org).

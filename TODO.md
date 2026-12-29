@@ -143,6 +143,7 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Stage 3: authors with free writing: 30 placed, 15 left blank with a reason
 - [ ] Lead: DeYoung's Daniel 9 sermon (1 Dec 2019) is audio only
 - [x] Stage 4: historic voices: 35 placed, the rest left blank
+- [x] Historic voices, second search (29 Dec): 8 more placed. Still blank: Jerome (5 topics), Irenaeus (2), Origen (1), Aquinas (1), MacDonald (12)
 - [x] Period wording on Election for writers before the Reformation
 - [x] Stage 5: thinnest profiles: 32 placed, 92 left blank with a reason
 - [x] Stage 6: everyone else: 45 placed, 137 left blank with a reason
