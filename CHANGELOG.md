@@ -106,9 +106,16 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `97ff134` | Source links for Missions | Links and rechecked notes for 6 people; no placements changed. Data version `20261229n`. |
 | 2026-12-29 | `60ade5e` | Source links for Creation | Links and rechecked notes for 3 people; no placements changed. Data version `20261229o`. |
 | 2026-12-29 | `de9a348` | Two people to No single view, four left blank | Chuck Smith on Election and Pinnock on Baptism now show "No single view". Four church-only guesses removed. "No single view" entries can now show source links. Data version `20261229p`. |
-| 2026-12-29 | (next) | Topic page debates checked and linked | All 64 debate notes reworded where needed, checked and given source links. Church and group lists corrected. Data version `20261229q`. |
+| 2026-12-29 | `a3c299d` | Topic page debates checked and linked | All 64 debate notes reworded where needed, checked and given source links. Church and group lists corrected. Data version `20261229q`. |
+| 2026-12-29 | (next) | Seven church-only guesses left blank | Seven placements that rested only on church background are now "Not found yet". Data version `20261229r`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Seven church-only guesses left blank
+Each was marked "inferred" and rested only on the person's church or college. Each now says "Not found yet", with the reason.
+- **Baptism**: Adeyemo, Bruce (were Believer's); Athas, MacDonald, Skarsaune (were Infant).
+- **Women in ministry**: Athas (was Complementarian).
+- **Eternal security**: Tim Keller (was Perseverance).
 
 ### 2026-12-29: Topic page debates checked and linked
 - **Debate notes**: all 64 now have source links, on all 18 topics.

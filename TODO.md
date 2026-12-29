@@ -172,6 +172,8 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Source links beside the 3 Creation placements (29 Dec 2026)
 - [x] Pinnock on Baptism: now "No single view" (Luke, 29 Dec 2026)
 - [x] Church-only guesses left blank: Adeyemo on Gifts; Athas, Skarsaune and Bruce on the Supper (Luke, 29 Dec 2026)
+- [x] Seven more church-only guesses left blank: five on Baptism, Athas on Women, Keller on Security (Luke, 29 Dec 2026)
+- [ ] Keller on Baptism and the Supper still rest on his church (PCA) alone: blank them, or find his own words
 - [ ] Keathley: check Security against his book (chapter 6) and look for his other topics
 - [x] Source links beside the 20 Atonement placements (28 Dec 2026)
 - [ ] George MacDonald on the Atonement: Victory & restoration (inferred) or Moral influence? He refused to offer a theory

@@ -884,6 +884,9 @@ Each quote was matched to a linked page, unless noted here.
 - **No single view**: Chuck Smith on Election, Clark Pinnock on Baptism. Same quotes and links as before.
 - **Not found yet**: Tokunboh Adeyemo on Gifts; George Athas, Oskar Skarsaune and F.F. Bruce on the Lord's Supper. These rested on church background alone.
 
+## Church-only guesses removed (29 Dec 2026)
+Luke's choice. The earlier entries in this log are kept as a record, but these are no longer placed: Adeyemo, Athas, Bruce, MacDonald and Skarsaune on Baptism; Athas on Women; Keller on Eternal security. No statement of their own was found. Still placed from church background: Keller on Baptism and the Supper (PCA).
+
 ## Topic page debates (29 Dec 2026)
 Each note was checked against the pages listed. Church lists were checked against church pages where one was found; broad entries such as "Many Baptist churches" or "Presbyterian & Reformed" are a general picture.
 - **Millennium**: Many early Christian writers expected an earthly… https://en.wikipedia.org/wiki/Premillennialism ; https://en.wikipedia.org/wiki/Amillennialism
