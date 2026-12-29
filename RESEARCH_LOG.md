@@ -790,5 +790,19 @@ Each quote was matched to a linked page, unless noted here.
 - **Tokunboh Adeyemo**: https://dacb.org/stories/nigeria/adeyemo-tokunboh2/
 - Quotes from Internet Archive books (Grudem, Pinnock, Lewis, Chuck Smith) were checked with its search-inside tool, as short passages.
 
+## Source links for Daniel (29 Dec 2026)
+Each quote was matched to a linked page, unless noted here.
+- **Arnold Fruchtenbaum**: https://ariel.org/about/doctrinal-statement/
+- **Charles Stanley**: https://www.oneplace.com/ministries/in-touch/listen/the-pattern-for-what-you-believe-part-3-1232254.html
+- **Chuck Missler**: https://khouse.org/personal_update/articles/1994/pentecost-may
+- **Chuck Swindoll**: https://insight.org/broadcasts/message/more-misery-than-we-can-imagine
+- **David Guzik**: https://enduringword.com/bible-commentary/daniel-9/ ; https://sermonindex.net/pdf-text/pdf/d/david-guzik--the-truth-of-the-pre-tribulation-rapture-2.pdf
+- **George Athas**: https://jhsonline.org/index.php/jhs/article/view/6231 ; https://withmeagrepowers.wordpress.com/2021/10/04/covid-vaccines-and-the-mark-of-the-beast/
+- **Irenaeus of Lyon**: https://www.newadvent.org/fathers/0103525.htm
+- **John Gill**: https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/daniel-9-27.html
+- **R.C. Sproul**: https://learn.ligonier.org/devotionals/olivet-discourse ; https://learn.ligonier.org/series/last-days-according-to-jesus/the-destruction-of-jerusalem
+- **Steve Gregg**: https://opentheo.org/i/4296434044511726900/the-70-weeks-of-daniel-part-2
+- **George Athas**: the journal's site now shows an anti-bot check, so the article wasn't re-read this time. The quote was read and logged when Athas was added (see that section). His blog (abomination of desolation, 167 BC) agrees.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.

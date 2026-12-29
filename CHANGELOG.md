@@ -96,9 +96,15 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `7727914` | Source links for Revelation | Links and rechecked notes for 14 people; no placements changed. Data version `20261229d`. |
 | 2026-12-29 | `7c5fbcd` | Source links for Final judgment | Links and rechecked notes for 14 people; no placements changed. Data version `20261229e`. |
 | 2026-12-29 | `609737e` | Source links for Israel | Links and rechecked notes for 13 people; no placements changed. Data version `20261229f`. |
-| 2026-12-29 | (next) | Source links for Gifts | Links and rechecked notes for 11 people; no placements changed. Data version `20261229g`. |
+| 2026-12-29 | `1a007fe` | Source links for Gifts | Links and rechecked notes for 11 people; no placements changed. Data version `20261229g`. |
+| 2026-12-29 | (next) | Source links for Daniel | Links and rechecked notes for 10 people; no placements changed. Data version `20261229h`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Source links for Daniel
+- Links and rechecked notes for Arnold Fruchtenbaum, Charles Stanley, Chuck Missler, Chuck Swindoll, David Guzik, George Athas, Irenaeus of Lyon, John Gill, R.C. Sproul, Steve Gregg.
+- **R.C. Sproul** is now marked inferred: his AD 70 reading is of the Olivet Discourse, and no statement of his on the 70 weeks themselves was found.
+- **David Guzik and Chuck Missler** are now quoted from their pages on Daniel 9.
 
 ### 2026-12-29: Source links for Gifts
 - Links and rechecked notes for Arnold Fruchtenbaum, Chuck Missler, Chuck Smith, Clark Pinnock, David Guzik, John Calvin, John Gill, Matt Chandler, Sam Storms, Steve Gregg, Tokunboh Adeyemo.
