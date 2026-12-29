@@ -103,9 +103,15 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `cc05a70` | Source links for Lord's Supper | Links and rechecked notes for 9 people; no placements changed. Data version `20261229k`. |
 | 2026-12-29 | `4ad70d3` | Source links for After death | Links and rechecked notes for 7 people; no placements changed. Data version `20261229l`. |
 | 2026-12-29 | `873314e` | Source links for New creation | Links and rechecked notes for 6 people; no placements changed. Data version `20261229m`. |
-| 2026-12-29 | (next) | Source links for Missions | Links and rechecked notes for 6 people; no placements changed. Data version `20261229n`. |
+| 2026-12-29 | `97ff134` | Source links for Missions | Links and rechecked notes for 6 people; no placements changed. Data version `20261229n`. |
+| 2026-12-29 | (next) | Source links for Creation | Links and rechecked notes for 3 people; no placements changed. Data version `20261229o`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Source links for Creation
+- Links and rechecked notes for C.S. Lewis, John Gill, John MacArthur.
+- **John Gill**: the old quote "almost six thousand years" wasn't his wording. He says the world "has not, as yet, run out six thousand years".
+- **C.S. Lewis** is now quoted exactly, from The Problem of Pain.
 
 ### 2026-12-29: Source links for Missions
 - Links and rechecked notes for Arnold Fruchtenbaum, Clark Pinnock, J.I. Packer, John Gill, John Piper, Rick Warren.

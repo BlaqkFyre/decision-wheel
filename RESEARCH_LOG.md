@@ -873,5 +873,12 @@ Each quote was matched to a linked page, unless noted here.
 - **Rick Warren**: https://www.christianpost.com/news/what-rick-warren-believes-about-salvation-eternal-life.html
 - Quotes from Internet Archive books (Grudem, Pinnock, Lewis, Chuck Smith) were checked with its search-inside tool, as short passages.
 
+## Source links for Creation (29 Dec 2026)
+Each quote was matched to a linked page, unless noted here.
+- **C.S. Lewis**: https://archive.org/details/problemofpain0000lewi_j4p4 ; https://en.wikipedia.org/wiki/The_Problem_of_Pain
+- **John Gill**: https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/genesis-1-5.html ; https://ccel.org/ccel/gill/doctrinal/doctrinal.iv.i.html
+- **John MacArthur**: https://gracechurch.org/about/doctrinal-statement ; https://en.wikipedia.org/wiki/John_MacArthur_(American_pastor)
+- Quotes from Internet Archive books (Grudem, Pinnock, Lewis, Chuck Smith) were checked with its search-inside tool, as short passages.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.
