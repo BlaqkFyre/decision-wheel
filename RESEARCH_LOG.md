@@ -853,5 +853,15 @@ Each quote was matched to a linked page, unless noted here.
 - **John Calvin**: https://ccel.org/ccel/calvin/institutes/institutes.v.xxvi.html ; https://en.wikipedia.org/wiki/John_Calvin
 - **John Gill**: https://ccel.org/ccel/gill/doctrinal/doctrinal.viii.iii.html
 
+## Source links for New creation (29 Dec 2026)
+Each quote was matched to a linked page, unless noted here.
+- **Arnold Fruchtenbaum**: https://cloud.arielcontent.org/free/mbs107m.pdf
+- **Charles Stanley**: https://www.oneplace.com/ministries/in-touch/listen/the-pattern-for-what-you-believe-part-3-1232254.html
+- **Chuck Swindoll**: https://insight.org/broadcasts/message/heaven-at-last
+- **Irenaeus of Lyon**: https://www.newadvent.org/fathers/0103536.htm
+- **John Gill**: https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/revelation-21-1.html
+- **John MacArthur**: https://www.gty.org/library/sermons-library/66-82/the-new-heaven-and-the-new-earth-part-3
+- **Arnold Fruchtenbaum**: wording from The Footsteps of the Messiah was checked with the Internet Archive's search-inside tool. It isn't linked, because it is an upload of an in-copyright book.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.
