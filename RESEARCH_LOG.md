@@ -723,5 +723,23 @@ Rule: tied by name to a teaching a church council condemned. Not used for views 
 - **Tim Keller**: 'Those who freely come to God are those whom God has freely chosen'. He says this is 'clearly taught in God's Word'. https://www.thegospelcoalition.org/article/3-objections-to-the-doctrine-of-election/
 - **Not used**: a 2009 Leadership interview where a search result quotes Chandler as "unapologetically Reformed" (page not reachable). Gregg's OpenTheo page only gave a machine-made summary of the talk.
 
+## Source links for Revelation (29 Dec 2026)
+Each quote was matched to a linked page, unless noted here.
+- **Arnold Fruchtenbaum**: https://ariel.org/about/doctrinal-statement/ ; https://cloud.arielcontent.org/free/mbs107m.pdf
+- **Charles Stanley**: https://www.oneplace.com/ministries/in-touch/listen/salvation-in-the-tribulation-878880.html ; https://www.oneplace.com/ministries/in-touch/listen/the-second-coming-of-christ-878903.html ; https://www.oneplace.com/ministries/in-touch/listen/satans-last-fling-878904.html
+- **Chuck Missler**: https://archive.org/details/SupplementalNotesTheRaptureChristianitysMostPreposterousBeliefMissler ; https://khouse.org/personal_update/articles/2022/book-revelation
+- **Chuck Swindoll**: https://insight.org/broadcasts/message/the-apocalypse-in-panorama
+- **Darrell Bock**: https://www.christianpost.com/news/interview-with-a-premillennialist-dr-darrell-bock.html
+- **David Guzik**: https://enduringword.com/bible-commentary/revelation-1/ ; https://enduringword.com/bible-commentary/revelation-6/
+- **David Jeremiah**: https://davidjeremiah.blog/the-revelation-prophecy-timeline/ ; https://www.christianpost.com/news/the-end-times-are-here-and-began-with-the-re-establishment-of-israel-says-david-jeremiah-130010/
+- **Eitan Bar**: https://eitan.bar/articles/how-should-the-book-of-revelation-be-read/
+- **Irenaeus of Lyon**: https://www.newadvent.org/fathers/0103530.htm ; https://www.newadvent.org/fathers/0103535.htm
+- **John Calvin**: https://ccel.org/ccel/calvin/institutes/institutes.v.xxvi.html ; https://ccel.org/ccel/calvin/calcom42/calcom42.vii.iv.ii.html ; https://en.wikipedia.org/wiki/Historicism_(Christianity)
+- **John Gill**: https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/revelation-4-1.html ; https://gospelstudies.org.uk/biblicalstudies/pdf/eusebeia/05_033.pdf
+- **Origen**: https://www.newadvent.org/fathers/04124.htm
+- **Steve Gregg**: https://www.thenarrowpath.com/biography.php
+- **Wayne Grudem**: https://www.waynegrudem.com/test/2009/032209.pdf ; https://www.waynegrudem.com/test/2009/030109.pdf
+- **Arnold Fruchtenbaum**: wording from The Footsteps of the Messiah was checked with the Internet Archive's search-inside tool. It isn't linked, because it is an upload of an in-copyright book.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.
