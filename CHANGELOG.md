@@ -93,9 +93,15 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `607275a` | Source links for Women in ministry | All 32 researched placements on this topic now have their own links (16 added); no placements changed. Replaced a dead link for C.S. Lewis. Data files now `?v=20261229a` |
 | 2026-12-29 | `d0137dc` | Leave McLaughlin blank on Women in ministry | Her article is about marriage, not church office. Data files now `?v=20261229b` |
 | 2026-12-29 | `2cba135` | Source links for Election | All 39 researched placements on this topic now have their own links (14 added); no placements changed. Chuck Smith is now marked inferred. Data files now `?v=20261229c` |
-| 2026-12-29 | (next) | Source links for Revelation | Links and rechecked notes for 14 people; no placements changed. Data version `20261229d`. |
+| 2026-12-29 | `7727914` | Source links for Revelation | Links and rechecked notes for 14 people; no placements changed. Data version `20261229d`. |
+| 2026-12-29 | (next) | Source links for Final judgment | Links and rechecked notes for 14 people; no placements changed. Data version `20261229e`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Source links for Final judgment
+- Links and rechecked notes for Arnold Fruchtenbaum, Augustine of Hippo, Charles Stanley, Chuck Missler, Chuck Smith, Chuck Swindoll, Clark Pinnock, Eitan Bar, George MacDonald, John Calvin, John Gill, Origen, Rick Warren, Tim Keller.
+- **Chuck Smith and Tim Keller** are now quoted from pages people can open. Chuck Smith teaches that hell (Hades) is emptied, but the lost then go to Gehenna.
+- **Origen**: the note now says he offered restoration as something to discuss, not settled doctrine.
 
 ### 2026-12-29: Source links for Revelation
 - Links and rechecked notes for Arnold Fruchtenbaum, Charles Stanley, Chuck Missler, Chuck Swindoll, Darrell Bock, David Guzik, David Jeremiah, Eitan Bar, Irenaeus of Lyon, John Calvin, John Gill, Origen, Steve Gregg, Wayne Grudem.

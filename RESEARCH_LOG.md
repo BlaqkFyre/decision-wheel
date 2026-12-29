@@ -741,5 +741,22 @@ Each quote was matched to a linked page, unless noted here.
 - **Wayne Grudem**: https://www.waynegrudem.com/test/2009/032209.pdf ; https://www.waynegrudem.com/test/2009/030109.pdf
 - **Arnold Fruchtenbaum**: wording from The Footsteps of the Messiah was checked with the Internet Archive's search-inside tool. It isn't linked, because it is an upload of an in-copyright book.
 
+## Source links for Final judgment (29 Dec 2026)
+Each quote was matched to a linked page, unless noted here.
+- **Arnold Fruchtenbaum**: https://ariel.org/about/doctrinal-statement/ ; https://cloud.arielcontent.org/free/mbs107m.pdf
+- **Augustine of Hippo**: https://www.newadvent.org/fathers/120121.htm
+- **Charles Stanley**: https://www.oneplace.com/ministries/in-touch/listen/the-pattern-for-what-you-believe-part-3-1232254.html
+- **Chuck Missler**: https://khouse.org/personal_update/articles/2003/what-happens-when-you-die
+- **Chuck Smith**: https://www.sermonindex.net/speakers/chuck-smith/through-the-bible-luke-16-17/
+- **Chuck Swindoll**: https://insight.org/about/essential-beliefs
+- **Clark Pinnock**: https://en.wikipedia.org/wiki/Clark_Pinnock ; https://gospelstudies.org.uk/biblicalstudies/pdf/eq/1999-4_311.pdf
+- **Eitan Bar**: https://eitan.bar/articles/eternal-conscious-torment/
+- **George MacDonald**: https://www.gutenberg.org/cache/epub/9057/pg9057.txt ; https://en.wikipedia.org/wiki/George_MacDonald
+- **John Calvin**: https://ccel.org/ccel/calvin/institutes/institutes.v.xxvi.html
+- **John Gill**: https://ccel.org/ccel/gill/doctrinal/doctrinal.viii.x.html
+- **Origen**: https://ccel.org/ccel/schaff/anf04/anf04.vi.v.ii.vi.html ; https://en.wikipedia.org/wiki/Origen
+- **Rick Warren**: https://www.christianpost.com/news/what-rick-warren-believes-about-salvation-eternal-life.html
+- **Tim Keller**: https://gospelinlife.com/article/do-you-believe-hell-is-real/ ; https://www.christianitytoday.com/1998/07/brimstone-for-broadminded/
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.
