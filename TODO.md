@@ -165,6 +165,7 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Source links beside the 10 Antichrist placements (29 Dec 2026)
 - [x] Source links beside the 10 Security placements (29 Dec 2026)
 - [x] Source links beside the 9 Lord's Supper placements (29 Dec 2026)
+- [x] Source links beside the 7 After death placements (29 Dec 2026)
 - [ ] Pinnock on Baptism: keep Believer's (inferred) or leave blank? Flame of Love weighs both sides
 - [ ] Keathley: check Security against his book (chapter 6) and look for his other topics
 - [x] Source links beside the 20 Atonement placements (28 Dec 2026)

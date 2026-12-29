@@ -100,9 +100,14 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `82b14df` | Source links for Daniel | Links and rechecked notes for 10 people; no placements changed. Data version `20261229h`. |
 | 2026-12-29 | `4d52534` | Source links for Antichrist | Links and rechecked notes for 10 people; no placements changed. Data version `20261229i`. |
 | 2026-12-29 | `989e263` | Source links for Security | Links and rechecked notes for 10 people; no placements changed. Data version `20261229j`. |
-| 2026-12-29 | (next) | Source links for Lord's Supper | Links and rechecked notes for 9 people; no placements changed. Data version `20261229k`. |
+| 2026-12-29 | `cc05a70` | Source links for Lord's Supper | Links and rechecked notes for 9 people; no placements changed. Data version `20261229k`. |
+| 2026-12-29 | (next) | Source links for After death | Links and rechecked notes for 7 people; no placements changed. Data version `20261229l`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Source links for After death
+- Links and rechecked notes for Arnold Fruchtenbaum, Augustine of Hippo, Charles Stanley, Chuck Missler, Chuck Swindoll, John Calvin, John Gill.
+- **Augustine and John Calvin** are now quoted in their own words.
 
 ### 2026-12-29: Source links for Lord's Supper
 - Links and rechecked notes for Arnold Fruchtenbaum, Charles Stanley, Chuck Swindoll, F.F. Bruce, George Athas, Irenaeus of Lyon, John Calvin, John Gill, Oskar Skarsaune.

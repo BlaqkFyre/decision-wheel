@@ -843,5 +843,15 @@ Each quote was matched to a linked page, unless noted here.
 - **John Gill**: https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/1-corinthians-10-16.html ; https://ccel.org/ccel/gill/practical/practical.iv.ii.html
 - **Oskar Skarsaune**: https://en.wikipedia.org/wiki/Oskar_Skarsaune ; https://en.wikipedia.org/wiki/MF_Norwegian_School_of_Theology,_Religion_and_Society ; https://en.wikipedia.org/wiki/Augsburg_Confession
 
+## Source links for After death (29 Dec 2026)
+Each quote was matched to a linked page, unless noted here.
+- **Arnold Fruchtenbaum**: https://ariel.org/about/doctrinal-statement/ ; https://cloud.arielcontent.org/free/mbs104m.pdf
+- **Augustine of Hippo**: https://www.newadvent.org/fathers/1302.htm
+- **Charles Stanley**: https://www.oneplace.com/ministries/in-touch/listen/the-pattern-for-what-you-believe-part-3-1232254.html
+- **Chuck Missler**: https://khouse.org/personal_update/articles/2003/what-happens-when-you-die
+- **Chuck Swindoll**: https://insight.org/about/essential-beliefs
+- **John Calvin**: https://ccel.org/ccel/calvin/institutes/institutes.v.xxvi.html ; https://en.wikipedia.org/wiki/John_Calvin
+- **John Gill**: https://ccel.org/ccel/gill/doctrinal/doctrinal.viii.iii.html
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.
