@@ -97,9 +97,15 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `7c5fbcd` | Source links for Final judgment | Links and rechecked notes for 14 people; no placements changed. Data version `20261229e`. |
 | 2026-12-29 | `609737e` | Source links for Israel | Links and rechecked notes for 13 people; no placements changed. Data version `20261229f`. |
 | 2026-12-29 | `1a007fe` | Source links for Gifts | Links and rechecked notes for 11 people; no placements changed. Data version `20261229g`. |
-| 2026-12-29 | (next) | Source links for Daniel | Links and rechecked notes for 10 people; no placements changed. Data version `20261229h`. |
+| 2026-12-29 | `82b14df` | Source links for Daniel | Links and rechecked notes for 10 people; no placements changed. Data version `20261229h`. |
+| 2026-12-29 | (next) | Source links for Antichrist | Links and rechecked notes for 10 people; no placements changed. Data version `20261229i`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Source links for Antichrist
+- Links and rechecked notes for Arnold Fruchtenbaum, Charles Stanley, Chuck Missler, Chuck Swindoll, Darrell Bock, David Guzik, Eitan Bar, Irenaeus of Lyon, John Calvin, John Gill.
+- **Chuck Missler**: a claim dated 2000 about a seven-year covenant was removed, because no linked page has it.
+- **Irenaeus**: his words are now quoted exactly ("an apostate and a robber").
 
 ### 2026-12-29: Source links for Daniel
 - Links and rechecked notes for Arnold Fruchtenbaum, Charles Stanley, Chuck Missler, Chuck Swindoll, David Guzik, George Athas, Irenaeus of Lyon, John Gill, R.C. Sproul, Steve Gregg.

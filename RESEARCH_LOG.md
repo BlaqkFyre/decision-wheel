@@ -804,5 +804,19 @@ Each quote was matched to a linked page, unless noted here.
 - **Steve Gregg**: https://opentheo.org/i/4296434044511726900/the-70-weeks-of-daniel-part-2
 - **George Athas**: the journal's site now shows an anti-bot check, so the article wasn't re-read this time. The quote was read and logged when Athas was added (see that section). His blog (abomination of desolation, 167 BC) agrees.
 
+## Source links for Antichrist (29 Dec 2026)
+Each quote was matched to a linked page, unless noted here.
+- **Arnold Fruchtenbaum**: https://cloud.arielcontent.org/free/mbs107m.pdf
+- **Charles Stanley**: https://www.oneplace.com/ministries/in-touch/listen/the-pattern-for-what-you-believe-part-3-1232254.html ; https://www.oneplace.com/ministries/in-touch/listen/the-second-coming-of-christ-878903.html
+- **Chuck Missler**: https://khouse.org/personal_update/articles/1997/red-heifer
+- **Chuck Swindoll**: https://insight.org/broadcasts/message/more-misery-than-we-can-imagine
+- **Darrell Bock**: https://www.christianpost.com/news/interview-with-a-premillennialist-dr-darrell-bock.html
+- **David Guzik**: https://enduringword.com/bible-commentary/revelation-13/ ; https://enduringword.com/bible-commentary/2-thessalonians-2/
+- **Eitan Bar**: https://eitan.bar/articles/how-should-the-book-of-revelation-be-read/
+- **Irenaeus of Lyon**: https://www.newadvent.org/fathers/0103525.htm
+- **John Calvin**: https://ccel.org/ccel/calvin/institutes/institutes.vi.viii.html ; https://ccel.org/ccel/calvin/calcom42/calcom42.vii.iv.ii.html
+- **John Gill**: https://www.biblestudytools.com/commentaries/gills-exposition-of-the-bible/2-thessalonians-2-3.html
+- **Arnold Fruchtenbaum**: wording from The Footsteps of the Messiah was checked with the Internet Archive's search-inside tool. It isn't linked, because it is an upload of an in-copyright book.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.
