@@ -25,7 +25,7 @@ Claude: keep this prompt up to date if the repo location, live link or key files
 | `data/churches.js` | CH_STATUS, CHURCHES |
 | `data/scholars.js` | SCHOLARS, SCHOLAR_AFF: Scholars & academics (not on the wheel). Rule: academics whose work looks like scholarship, mostly non-professing or non-Christian; anyone on the wheel needs views on 3+ topics (or Luke wants them there). A scholar who reaches 3+ views also goes into PEOPLE with `scholar:true` |
 | `survey.html` | Standalone survey Luke sends to people; they email back a `DW1:…:END` code that he pastes into the app |
-| `newperson.html` | New person form: quotes and links per topic, saved as `people/<name>.json` through GitHub |
+| `newperson.html` | New person form: quotes and links per topic, saved as `people/<name>.json` through GitHub. Also reopens someone added with it, to add more views (`newperson.html#Name`) |
 | `people/*.json`, `people/rules.js` | One file per person added with the form; the rules shared by the form and the checker |
 | `tools/check-people.mjs`, `.github/workflows/check-people.yml` | Opens each link, confirms the quote is there, builds `data/newpeople.js`. After renaming a topic or view, run `node tools/check-people.mjs --build` (names must match) |
 | `data/newpeople.js` | `NEWPEOPLE`, built from `people/`. Never edit by hand |

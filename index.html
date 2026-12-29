@@ -522,14 +522,14 @@ html[data-nav=new] .pg .topt{border:1px solid var(--line)!important;border-radiu
 <div class="hint" id="hint">Hover or tap a topic for details · thicker teal spokes = stronger conviction.</div>
 <div id="s"></div>
 <div id="tip"></div>
-<script src="data/topics.js?v=20261229x"></script>
-<script src="data/people.js?v=20261229x"></script>
-<script src="data/research.js?v=20261229x"></script>
-<script src="data/reading.js?v=20261229x"></script>
-<script src="data/churches.js?v=20261229x"></script>
-<script src="data/scholars.js?v=20261229x"></script>
-<script src="data/newpeople.js?v=20261229x"></script>
-<script src="data/lookup.js?v=20261229x"></script>
+<script src="data/topics.js?v=20261229y"></script>
+<script src="data/people.js?v=20261229y"></script>
+<script src="data/research.js?v=20261229y"></script>
+<script src="data/reading.js?v=20261229y"></script>
+<script src="data/churches.js?v=20261229y"></script>
+<script src="data/scholars.js?v=20261229y"></script>
+<script src="data/newpeople.js?v=20261229y"></script>
+<script src="data/lookup.js?v=20261229y"></script>
 <script>
 // Data (topics, people, research, reading list, churches) lives in data/*.js, loaded just above.
 if(typeof TOPICS==="undefined"||typeof PEOPLE==="undefined"||typeof BLANKS==="undefined"||typeof READ==="undefined"||typeof CHURCHES==="undefined"){document.body.insertAdjacentHTML("afterbegin",'<p style="padding:16px;font:16px system-ui">The Decision Wheel data files (data/*.js) did not load. Keep the data folder next to index.html, then reload.</p>');throw new Error("Decision Wheel: data files missing")}
@@ -1521,7 +1521,7 @@ function tabPerson(){const P=PEOPLE[pgP]||PEOPLE[0],k=PEOPLE.indexOf(P),B=BIO[P.
   return `<div class="cmp pg">${pgBack("bios","People",`${nTopics(P)} of ${NT} topics recorded`)}
     <div class="pgh">${dotH(P,44)}<h2 tabindex="-1">${esc(P.name)}</h2></div>
     <p class="pgs">${[B.life||(P.user?"Survey answers":""),F.n==="Unclassified"?"":F.n,P.church].filter(Boolean).map(esc).join(" · ")} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")}${heresyTag(B)}</p>${B.known?`<p class="pgl">${esc(B.known)}</p>`:""}
-    <div class="pga">${P===target?"":`<button type="button" class="primary" data-goto="cmp:${k}">Compare with ${esc(target.name)}</button>`}<button type="button" data-pgw="${k}">See on the wheel</button></div>
+    <div class="pga">${P===target?"":`<button type="button" class="primary" data-goto="cmp:${k}">Compare with ${esc(target.name)}</button>`}<button type="button" data-pgw="${k}">See on the wheel</button>${isAdmin&&typeof NEWPEOPLE!=="undefined"&&NEWPEOPLE.some(p=>p.name===P.name)?`<button type="button" data-pgadd="${k}">Add more views</button>`:""}</div>
     ${P!==target&&m.n?`<p class="pgs">Agrees with ${esc(target.name)} on ${m.v} of the ${m.n} topics where both have a view.</p>`:""}
     ${[["End times and afterlife",SETS.end],["Salvation, church and mission",SETS.church]].map(([h,S])=>`<h3>${h}</h3>${S.map(row).join("")}`).join("")}
     <h3>About ${esc(P.name)}</h3><div class="pgx">
@@ -1550,6 +1550,7 @@ function tabTopicPage(){const i=pgT,T=TOPICS[i],I=TINFO[i]||{o:[]},P=target,c=ch
     <h3>Options</h3><div class="nctl">${eraPick()}<label class="pgs" style="margin:0">Open verses in ${bibleSel()}</label></div><div style="margin-top:10px">${about(topicAbout(P))}</div>
     ${pgNav("topic",order,order.indexOf(i),x=>TOPICS[x].name)}`}
 s.addEventListener("click",e=>{let b=e.target.closest("[data-up]");if(b){const k=b.dataset.up;if(hAt>0&&hTab[hAt-1]===k)history.back();else goSec(k==="bios"?"people":"topics");return}
+  b=e.target.closest("[data-pgadd]");if(b){location.href="newperson.html#"+encodeURIComponent(PEOPLE[+b.dataset.pgadd].name);return}
   b=e.target.closest("[data-pgw]");if(b){owner=PEOPLE[+b.dataset.pgw];wheelEdit=false;goSec("wheel");return}
   b=e.target.closest("[data-tov]");if(b){const c=s.querySelector(`.topt[data-o="${b.dataset.tov}"]`);c.scrollIntoView({behavior:"smooth",block:"start"});return}
   b=e.target.closest("[data-who]");if(b){const k=b.dataset.who;whoOpen.add(k);renderCompare();const x=s.querySelector(`.topt[data-o="${k}"] .who button:nth-child(7)`);if(x)x.focus({preventScroll:true})}});

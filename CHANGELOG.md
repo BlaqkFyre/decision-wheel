@@ -115,9 +115,15 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `3d429a2` | Add a person from just a name | Type a name, pick the right person from the matches, and dates, church, schools and books are filled in, in both Add a person and the New person form |
 | 2026-12-29 | `26014f5` | Wikipedia is only a cross-check, and three sources strengthened | New people need a page of their own that the check opens, Wikipedia's facts are only suggestions, and Keathley, MacDonald and Chandler now rest on better sources |
 | 2026-12-29 | `a0919a2` | Mark L. Strauss added with the form | First person added through the New person form: Women in ministry and Atonement, both in his own words |
-| 2026-12-29 | (next) | Mark L. Strauss researched, and ideas for the form | Mark L. Strauss: After death and New creation added, Final judgment and Election marked "no single view", Atonement better sourced |
+| 2026-12-29 | `5d8315a` | Mark L. Strauss researched, and ideas for the form | Mark L. Strauss: After death and New creation added, Final judgment and Election marked "no single view", Atonement better sourced |
+| 2026-12-29 | (next) | New person form: where to look, shared sources and adding more views | No people or views changed |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: New person form: where to look, shared sources and adding more views
+- **Where to look**: one-tap Google searches for their interviews, sermons, CV, video lessons, commentaries and faith statement. Each topic also has its own search, across the web or just their site. Interviews come first, with a reminder to check it's their own view.
+- **One source, several topics**: type a source once, tap the topics it covers, then add their words in each. A new source can also reuse one already added.
+- **Add more views**: someone added with the form can be opened again, from the form or (for the admin) from their page in the new layout. Their name stays fixed, and saving opens their existing file on GitHub.
 
 ### 2026-12-29: Mark L. Strauss researched, and ideas for the form
 - **After death**: Conscious with Christ. **New creation**: Renewal. Both in his own words, from a 2023 podcast transcript and a video lesson script.

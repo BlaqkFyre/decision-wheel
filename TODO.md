@@ -20,15 +20,15 @@ Old copies in Downloads (`decision_wheel.html`, `decision_wheel_TODO.md`) are no
 - [x] Find someone from just a name, pick from matches, and fill in base facts (Wikipedia, Wikidata, Open Library)
 - [x] Wikipedia is only a cross-check: its facts are suggestions, and the person's own page must back them up
 - [ ] Mark L. Strauss: 12 topics still blank. Leads: his 2009 article on the Holy Spirit, his 2024 talk on Revelation, and the audio messages on his website
-- New person form, ideas from researching Strauss (proposed, best first):
-  - [ ] "Where to look" step: one-tap searches for their name with each topic, their CV, podcast transcripts, video lesson scripts and commentaries
-  - [ ] One source, several topics: paste a link once, then add a quote for each topic it covers
-  - [ ] Ask "Where do you stand on...?" sources first: for Strauss one podcast interview gave 4 topics, and book reviews gave none
-  - [ ] Let a person already in the app be reopened to add more views
+- New person form, ideas from researching Strauss (best first):
+  - [x] "Where to look" step: one-tap searches for their name with each topic, their CV, podcast transcripts, video lesson scripts and commentaries
+  - [x] One source, several topics: paste a link once, then add a quote for each topic it covers
+  - [x] Ask "Where do you stand on...?" sources first: for Strauss one podcast interview gave 4 topics, and book reviews gave none
+  - [x] Let a person already in the app be reopened to add more views
   - [ ] Add "Searched, not found", with where you looked, so nobody repeats the search
   - [ ] Allow a second page about them (school or CV), so roles and dates can be confirmed
   - [ ] Warn about other people with the same name
-  - [ ] Remind: is this their own view, or are they explaining someone else's?
+  - [x] Remind: is this their own view, or are they explaining someone else's?
 - [ ] Try it once for real on GitHub: save a person from the form, read the check's comment, merge
 
 ## Goal: live research from the site (free sources only, no paid AI)
