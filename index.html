@@ -522,14 +522,14 @@ html[data-nav=new] .pg .topt{border:1px solid var(--line)!important;border-radiu
 <div class="hint" id="hint">Hover or tap a topic for details · thicker teal spokes = stronger conviction.</div>
 <div id="s"></div>
 <div id="tip"></div>
-<script src="data/topics.js?v=20261229v"></script>
-<script src="data/people.js?v=20261229v"></script>
-<script src="data/research.js?v=20261229v"></script>
-<script src="data/reading.js?v=20261229v"></script>
-<script src="data/churches.js?v=20261229v"></script>
-<script src="data/scholars.js?v=20261229v"></script>
-<script src="data/newpeople.js?v=20261229v"></script>
-<script src="data/lookup.js?v=20261229v"></script>
+<script src="data/topics.js?v=20261229w"></script>
+<script src="data/people.js?v=20261229w"></script>
+<script src="data/research.js?v=20261229w"></script>
+<script src="data/reading.js?v=20261229w"></script>
+<script src="data/churches.js?v=20261229w"></script>
+<script src="data/scholars.js?v=20261229w"></script>
+<script src="data/newpeople.js?v=20261229w"></script>
+<script src="data/lookup.js?v=20261229w"></script>
 <script>
 // Data (topics, people, research, reading list, churches) lives in data/*.js, loaded just above.
 if(typeof TOPICS==="undefined"||typeof PEOPLE==="undefined"||typeof BLANKS==="undefined"||typeof READ==="undefined"||typeof CHURCHES==="undefined"){document.body.insertAdjacentHTML("afterbegin",'<p style="padding:16px;font:16px system-ui">The Decision Wheel data files (data/*.js) did not load. Keep the data folder next to index.html, then reload.</p>');throw new Error("Decision Wheel: data files missing")}
@@ -545,7 +545,7 @@ function wrap(s,max){const w=s.split(" "),out=[];let l="";for(const x of w){if((
 // people added with the form (newperson.html): data/newpeople.js is built by tools/check-people.mjs once their quotes are found
 (typeof NEWPEOPLE==="undefined"?[]:NEWPEOPLE).forEach(p=>{if(PEOPLE.some(q=>q.name===p.name))return;
   PEOPLE.push({name:p.name,trad:p.trad,on:false,church:p.church,src:"",v:[],modern:p.eras.length===1&&p.eras[0]==="M"});
-  ERA_OF[p.name]=p.eras;BIO[p.name]={life:p.life,era:"",known:p.known+(p.studied?` Studied at: ${p.studied}.`:""),spec:"",contro:[]};BOOKS[p.name]=(p.books||[]).map(b=>[b,[]]);LINKS[p.name]=p.wiki?[["Wikipedia: "+p.name,p.wiki]]:[];
+  ERA_OF[p.name]=p.eras;BIO[p.name]={life:p.life,era:"",known:p.known+(p.studied?` Studied at: ${p.studied}.`:""),spec:"",contro:[]};BOOKS[p.name]=(p.books||[]).map(b=>[b,[]]);LINKS[p.name]=[p.about&&["About them: "+new URL(p.about).hostname.replace(/^www\./,""),p.about],p.wiki&&["Wikipedia: "+p.name,p.wiki]].filter(Boolean);
   if(p.old)OLD_NAMES.push(p.name);SOURCED[p.name]=p.views;BLANKS[p.name]=p.blanks;
   const F=p.family&&CHURCHES.find(f=>f.id===p.family[0]);if(F)(F.people=F.people||[]).push([p.name,p.family[1],p.family[2]])});
 // Luke's starting answers come from the original wheel picks
@@ -1803,7 +1803,7 @@ function applyAdded(){fixAdded();
     if(!P){P={name:a.name,added:true,trad:[],on:false,church:"",src:"",v:TOPICS.map(()=>({c:null})),also:{},conv:{}};PEOPLE.push(P)}
     P.src="Added by Luke"+(a.book?" after seeing "+a.book:"");const o=a.ol||{},f=a.facts||{};P.church=f.church||"";P.trad=f.trad||[];
     const life=o.birth&&o.death?`${yearOf(o.birth)}–${yearOf(o.death)}`:o.birth?`b. ${yearOf(o.birth)}`:"";
-    BIO[a.name]={life:f.life||life,era:"",known:f.known?[f.known,f.studied&&`Studied at: ${f.studied}.`,f.worked&&`Worked at: ${f.worked}.`].filter(Boolean).join(" "):[a.wiki&&a.wiki.desc,a.wiki&&a.wiki.extract].filter(Boolean).join(" — ")||(o.top?"Author of "+o.top+".":"Not looked up yet."),
+    BIO[a.name]={life:f.life||life,era:"",known:f.known?["Not confirmed yet, from Wikipedia:",f.known,f.studied&&`Studied at: ${f.studied}.`,f.worked&&`Worked at: ${f.worked}.`].filter(Boolean).join(" "):[a.wiki&&a.wiki.desc,a.wiki&&a.wiki.extract].filter(Boolean).join(" — ")||(o.top?"Author of "+o.top+".":"Not looked up yet."),
       spec:[a.book&&"Seen: "+a.book,a.notes&&"Luke's note: "+a.notes].filter(Boolean).join(" · "),contro:[]};
     BOOKS[a.name]=(a.books||[]).map(([t])=>[t,[]]);
     LINKS[a.name]=[a.wiki&&["Wikipedia: "+a.wiki.title,a.wiki.url],f.wd&&["Wikidata: "+a.name,"https://www.wikidata.org/wiki/"+f.wd],a.ol&&["Open Library: "+a.ol.name,"https://openlibrary.org/authors/"+a.ol.key],
@@ -1812,7 +1812,7 @@ function applyAdded(){fixAdded();
 let addBox=null,addCands=null;
 function openAdd(prefill){if(!isAdmin)return;if(!addBox){addBox=document.createElement("div");addBox.id="addp";document.body.appendChild(addBox);addBox.addEventListener("click",addClick);addBox.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="ap_name")findPerson()})}
   addBox.innerHTML=`<div class="mbox" role="dialog" aria-label="Add a person"><div class="vph"><h3 style="margin:0">Add a person</h3><button class="vpx" data-a="close" aria-label="Close">×</button></div>
-   <p class="sub" style="margin:4px 0 10px">A name is enough. Pick the right person from the matches, and their dates, church, schools and books are filled in. No internet? Save now and look them up later.</p>
+   <p class="sub" style="margin:4px 0 10px">A name is enough. Pick the right person and their books and basic facts are saved as unconfirmed. No internet? Save now and look them up later.</p>
    <label class="aplab">Name<input id="ap_name" class="chin" autocomplete="off" value="${esc(prefill&&prefill.name||"")}"></label>
    <label class="aplab">Book or source you saw <span class="tmut">(optional, helps confirm)</span><input id="ap_book" class="chin" autocomplete="off" value="${esc(prefill&&prefill.book||"")}"></label>
    <label class="aplab">Notes <span class="tmut">(optional)</span><textarea id="ap_notes" class="chin" rows="2">${esc(prefill&&prefill.notes||"")}</textarea></label>
@@ -1849,9 +1849,9 @@ async function findPerson(opt){opt=opt||{};const name=document.getElementById("a
       <label class="aplab" style="margin-top:8px">Author's name<input id="ap_auth" class="chin" autocomplete="off"></label>
       <div class="btngrid"><button class="primary" data-a="author" data-t="${esc(title)}">Look up this author</button><button data-a="notbook">It's a person — show results</button></div></div>`;return}
   const queued=pre&&pre.kind==="queue"?pre.entry:null;
-  if(!people.length){res.innerHTML=`<p class="err">${R.failed?"The lookup sites couldn't be reached. Try again in a minute, or save without checking.":"No one found. Check the spelling, or save without checking."}</p>`;return}
+  if(!people.length){res.innerHTML=`<p class="err">${R.failed||R.partial?"The lookup sites couldn't be reached. Try again in a minute, or save without checking.":"No one found. Check the spelling, or save without checking."}</p>`;return}
   addCands={people,name,book};
-  res.innerHTML=`${queued?`<div class="apnote"><b>${esc(queued.name)}</b> is already in your queue. Picking a match fills in that entry, not a second copy.</div>`:""}<div class="ctlh" style="margin-top:12px">Which one is it?</div>
+  res.innerHTML=`${queued?`<div class="apnote"><b>${esc(queued.name)}</b> is already in your queue. Picking a match fills in that entry, not a second copy.</div>`:""}<div class="ctlh" style="margin-top:12px">Which one is it?</div>${R.partial?`<div class="apnote">Wikipedia couldn't be reached to help tell these apart. Pick from the library list, or press Find them again in a minute.</div>`:""}
    ${people.map((p,i)=>`<button class="apm" data-a="pick" data-i="${i}"><b>${esc(p.name)}</b> <span class="tmut">${esc([p.life,p.desc].filter(Boolean).join(" · "))}</span>${p.extract?`<span class="apx">${esc(p.extract.slice(0,150))}${p.extract.length>150?"…":""}</span>`:p.ol&&p.ol.top?`<span class="apx">Best known: ${esc(p.ol.top)}</span>`:""}</button>`).join("")}
    <p class="tmut" style="font-size:12px;margin:6px 0 0">None of these? Add a book or a middle name and search again, or save without checking.</p>`}
 let findRun=0;
@@ -1863,7 +1863,7 @@ async function confirmPerson(i){const c=addCands,p=c&&c.people[i],res=document.g
   const saved=savePerson({name,book:c.book,notes:document.getElementById("ap_notes").value.trim(),confirmed:true,facts:f,wiki:p.wiki&&{...p.wiki,desc:p.desc,extract:p.extract},ol:p.ol,books:f.books,alt,bsrc:carryWorks});
   if(saved)document.getElementById("ap_res").innerHTML=`<div class="apnote"><b>${esc(saved)}${f.life?` (${esc(f.life)})`:""} is saved.</b> ${esc(f.known)}
     <ul class="apf">${[["Tradition",f.trad.join(", ")||f.religion],["Studied at",f.studied],["Worked at",f.worked],["Books",f.books.slice(0,4).map(b=>b[0]).join("; ")]].map(([k,v])=>`<li><b>${k}:</b> ${v?esc(v):'<span class="tmut">not found</span>'}</li>`).join("")}</ul>
-    <span class="tmut">From Wikipedia, Wikidata and Open Library, so check it. Their views still need a quote and a link.</span>
+    <span class="tmut">Not confirmed yet. Books are from the Open Library catalogue and the rest is from Wikipedia. When you add their views, you confirm it from their own page.</span>
     <div class="btngrid" style="margin-top:8px"><button data-a="views" data-n="${esc(saved)}">Add their views</button></div></div>`}
 function clearAddForm(){document.getElementById("ap_res").innerHTML="";["ap_name","ap_book","ap_notes"].forEach(id=>document.getElementById(id).value="");carryWorks=[];renderQueue()}
 function savePerson(a){a.saved=Date.now();

@@ -1004,3 +1004,15 @@ Each note was checked against the pages listed. Church lists were checked agains
 
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.
+
+## Keathley, MacDonald and Chandler rechecked (29 Dec 2026)
+- **Kenneth Keathley, Security**: "Does Anyone Really Know If They Are Saved?", JOTGES 15:1 (Spring 2002), section IV, https://faithalone.org/wp-content/uploads/2021/04/keathley.pdf . Four points: assurance rests only on Christ's work; assurance is of the essence of faith; saving faith perseveres; rewards follow. He names it a variant of tests-of-genuineness, so Perseverance is confirmed.
+- **George MacDonald, Atonement**: "Justice", Unspoken Sermons, https://www.gutenberg.org/ebooks/9057 . "Did he not foil and slay evil..." and "making me at one with God and my fellows". Still inferred, because he declines to give a theory.
+- **Matt Chandler, Security**: https://www.thevillagechurch.net/our-beliefs/statement-of-faith . Still inferred: the statement doesn't mention perseverance by name.
+
+## Mark L. Strauss (29 Dec 2026)
+- **Who he is**: https://marklstrauss.com/about-me . Birth year 1959 from Wikipedia and the Internet Archive's library record, not on his own page.
+- **Women in ministry**: "Is There Such a Thing as a Complegalitarian?" (PDF linked from https://marklstrauss.com/articles ).
+- **Atonement**: his TGC commentary on Mark 10:45, https://www.thegospelcoalition.org/commentary/mark/ . Four Portraits, One Jesus also says Jesus "interprets his death as a substitutionary payment or sacrifice for his people" (seen in the Internet Archive's search, page not shown, so not cited).
+- **Not used**: a 2016 National Geographic article on hell is by a different Mark Strauss, a journalist. In Mark 13 he takes the abomination of desolation as AD 70, but says nothing there on Daniel's 70th week. Four Portraits mentions a "coming world ruler" (Antichrist), but only a cut-off excerpt could be seen.
+- **Not found**: the other 16 topics.

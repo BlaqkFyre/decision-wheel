@@ -18,6 +18,8 @@ Old copies in Downloads (`decision_wheel.html`, `decision_wheel_TODO.md`) are no
 ## Adding new people without paid AI
 - [x] New person form (newperson.html) with an automatic quote check on GitHub
 - [x] Find someone from just a name, pick from matches, and fill in base facts (Wikipedia, Wikidata, Open Library)
+- [x] Wikipedia is only a cross-check: its facts are suggestions, and the person's own page must back them up
+- [ ] Mark L. Strauss: only 2 views so far. Look for his other topics (his podcast on the afterlife, Four Portraits, Jesus Behaving Badly)
 - [ ] Try it once for real on GitHub: save a person from the form, read the check's comment, merge
 
 ## Goal: live research from the site (free sources only, no paid AI)
@@ -181,7 +183,8 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Seven more church-only guesses left blank: five on Baptism, Athas on Women, Keller on Security (Luke, 29 Dec 2026)
 - [x] Keller on Baptism and the Supper left blank (Luke, 29 Dec 2026)
 - [ ] Keller: read his article on the Lord's Supper if it can be opened
-- [ ] Keathley: check Security against his book (chapter 6) and look for his other topics
+- [x] Keathley: Security checked against his own 2002 article (29 Dec 2026)
+- [ ] Keathley: look for his other topics
 - [x] Source links beside the 20 Atonement placements (28 Dec 2026)
 - [ ] George MacDonald on the Atonement: Victory & restoration (inferred) or Moral influence? He refused to offer a theory
 - [x] Source links beside the 16 Millennium placements; Swindoll's own words on the Rapture (28 Dec 2026)

@@ -112,9 +112,18 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `5aa8238` | Topic verse lists checked against sources | 46 verse entries with no support for that view removed, 30 sourced ones added; topic intros checked, no change needed. Data version `20261229t`. |
 | 2026-12-29 | `7410f2e` | New person form with an automatic quote check | New page (newperson.html) for adding someone with exact quotes and links; a free GitHub check opens each link, confirms the words are there, and builds the app's data. The app also reads people added this way. No one added yet |
 | 2026-12-29 | `185ef60` | Eight more placements for historic people | Placed: Darby (Missions), Augustine and Origen (Women), Jerome (Gifts, Creation), Aquinas (Revelation, Israel), MacDonald (Supper). All but Darby's are inferred |
-| 2026-12-29 | (next) | Add a person from just a name | Type a name, pick the right person from the matches, and dates, church, schools and books are filled in, in both Add a person and the New person form |
+| 2026-12-29 | `3d429a2` | Add a person from just a name | Type a name, pick the right person from the matches, and dates, church, schools and books are filled in, in both Add a person and the New person form |
+| 2026-12-29 | (next) | Wikipedia is only a cross-check, and three sources strengthened | New people need a page of their own that the check opens, Wikipedia's facts are only suggestions, and Keathley, MacDonald and Chandler now rest on better sources |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Wikipedia is only a cross-check, and three sources strengthened
+- **New person form**: Wikipedia's facts are listed to check, each with a Use button, and never filled in. Books still come from the Open Library catalogue.
+- **Their own page** (new, required): their website, church or school. The check opens it, looks for their name, and lists any date, school or role it doesn't mention. Wikipedia isn't accepted there or as a source for a view.
+- **Add a person**: Wikipedia's facts are marked "Not confirmed yet". If Wikipedia can't be reached, it now says so.
+- **Kenneth Keathley, Security**: stays Perseverance, now in his own words instead of a reviewer's.
+- **George MacDonald, Atonement**: stays Christus Victor & restoration (inferred), now with a quote that says it: Christ "foil[ed] and sl[ew] evil".
+- **Matt Chandler, Security**: stays Perseverance (inferred), now from his church's statement. It was the only placement resting on Wikipedia alone.
 
 ### 2026-12-29: Add a person from just a name
 - **data/lookup.js** (new): searches Wikipedia, Wikidata and Open Library, lists up to six people, then gathers base facts for the one picked. Free, no AI, no account.

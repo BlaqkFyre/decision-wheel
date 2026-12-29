@@ -45,13 +45,18 @@ export async function checkSource(s,name){
   if(!g.texts)return s.seen===true?{ok:true,how:"hand",detail:g.why}:{ok:false,detail:`Couldn't open the page (${g.why}). Open it yourself: if the words are there, tick "I saw these words on the page".`};
   if(!findQuote(g.texts,s.quote)){const near=nearest(g.texts[0],s.quote);return {ok:false,detail:"The page opened, but those exact words aren't on it."+(near?` The closest text is: "${near}"`:"")}}
   const last=norm(name).split(" ").pop();return {ok:true,how:g.archived?"archive":"page",detail:norm(g.texts[0]).includes(last)?"":"Their name isn't on this page, so make sure it's really them."}}
+// their own page must name them; facts it doesn't mention are listed so they can be checked by hand
+export async function checkAbout(p){const g=await page(p.about);if(!g.texts)return p.aboutSeen===true?{ok:true,how:"hand",detail:g.why,not:[]}:{ok:false,detail:`Couldn't open their page (${g.why}). Open it yourself: if it says who they are, tick "This page says who they are".`};
+  const T=g.texts.map(t=>" "+norm(t)+" "),has=x=>T.some(t=>t.includes(" "+norm(x)+" ")),n=norm(p.name).split(" ");if(!has(n[n.length-1])||!T.some(t=>n[0].length<2||t.includes(" "+n[0])))return {ok:false,detail:"Their name isn't on that page."};
+  const facts=[...(R.str(p.life).match(/\d{3,4}/g)||[]).map(y=>["Dates",y]),...R.str(p.studied).split(";").map(x=>["Studied at",x.replace(/\(.*?\)/g,"").trim()]),["Church or role",R.str(p.church).replace(/^.*\b(?:at|of) (?=[A-Z])/,"")]].filter(x=>x[1]);
+  return {ok:true,not:facts.filter(x=>!has(x[1])).map(x=>x.join(": ")),yes:facts.filter(x=>has(x[1])).map(x=>x.join(": "))}}
 // ---- files ----
 export const files=()=>fs.existsSync(at("people"))?fs.readdirSync(at("people")).filter(f=>f.endsWith(".json")).sort():[];
 export function build(list,D){const out=list.map(p=>{const views={},blanks={};
     Object.entries(p.views||{}).forEach(([t,v])=>{const i=D.topics.findIndex(x=>x.name===t),S=v.sources||[],ref=x=>R.str(x.title)+(x.where?`, ${R.str(x.where)}`:""),s=S.filter(x=>R.str(x.url)).map(x=>[ref(x),R.str(x.url)]),
         books=S.filter(x=>!R.str(x.url)).map(ref),n=R.note(v)+(books.length?` (${books.join("; ")})`:""); // a printed book has no link, so it's named in the note
       if(v.blank)blanks[i]=[v.blank,n,s];else views[i]={c:D.topics[i].opts.findIndex(o=>o.n===v.pick),n,s,k:S.length}});
-    return {name:R.str(p.name),trad:p.tradition.map(R.str).filter(Boolean),church:R.str(p.church),life:R.str(p.life),known:R.str(p.known),eras:p.eras,...(p.beforeReformation?{old:true}:{}),...(p.wiki?{wiki:p.wiki}:{}),...(R.str(p.studied)?{studied:R.str(p.studied)}:{}),...(p.books&&p.books.length?{books:p.books.map(R.str).filter(Boolean)}:{}),...(p.family?{family:[p.family.id,p.family.status,R.str(p.family.note)]}:{}),views,blanks}});
+    return {name:R.str(p.name),trad:p.tradition.map(R.str).filter(Boolean),church:R.str(p.church),life:R.str(p.life),known:R.str(p.known),eras:p.eras,...(p.beforeReformation?{old:true}:{}),about:R.str(p.about),...(p.wiki?{wiki:p.wiki}:{}),...(R.str(p.studied)?{studied:R.str(p.studied)}:{}),...(p.books&&p.books.length?{books:p.books.map(R.str).filter(Boolean)}:{}),...(p.family?{family:[p.family.id,p.family.status,R.str(p.family.note)]}:{}),views,blanks}});
   return HEAD+"const NEWPEOPLE=["+out.map(p=>"\n "+JSON.stringify(p).replace(/</g,"\\u003c").replace(/\u2028|\u2029/g," ")).join(",")+"\n];\n"}
 // text from a file goes into a GitHub comment, so switch off mentions, links and formatting
 const md=s=>String(s).replace(/[\r\n]+/g," ").replace(/@/g,"@\u200b").replace(/[\\`*_[\]<>|#]/g,c=>"\\"+c);
@@ -62,7 +67,7 @@ async function main(){const a=process.argv.slice(2),ri=a.indexOf("--report"),rep
     if(f!==R.key(p.name)+".json")c.errors.push(["who",`Name the file ${R.key(p.name)}.json`]);
     if(c.errors.length)bad.push(f);else list.push(p);
     if(onlyBuild&&!c.errors.length||pick.length&&!pick.includes(f)&&!c.errors.length)continue;
-    const rows=[];let n=0,no=c.errors.length;
+    const rows=[];let n=0,no=c.errors.length;if(!onlyBuild&&!no){const a=await checkAbout(p);if(!a.ok)no++;rows.push(`- ${!a.ok?"❌":a.how==="hand"?"✋":"✅"} **Their own page:** ${!a.ok?md(a.detail):a.how==="hand"?"Not checked automatically. You ticked that it says who they are.":"names them"+(a.yes.length?" and confirms "+md(a.yes.join("; ")):"")+"."}`,...(a.not||[]).map(x=>`- ⚠️ Not on their own page, so check it or take it out: ${md(x)}`))}
     if(!onlyBuild&&!c.errors.length)for(const [t,v] of Object.entries(p.views||{})){const S=await Promise.all((v.sources||[]).map(s=>checkSource(s,p.name)));
       S.forEach((r,i)=>{n++;if(!r.ok)no++;const s=v.sources[i];
         rows.push(`- ${!r.ok?"❌":r.how==="hand"?"✋":r.detail?"⚠️":"✅"} **${md(t)}: ${md(v.pick||"no single view")}** (${md(s.title)}). ${!r.ok?md(r.detail):r.how==="hand"?"Not checked automatically"+(r.detail?` (${md(r.detail)})`:"")+". You ticked that you saw the words yourself.":(r.how==="archive"?"The words are on a saved copy of the page. ":"The words are on the page. ")+md(r.detail)}`)})}

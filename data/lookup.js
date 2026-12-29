@@ -16,7 +16,7 @@ const FAITH=/theolog|pastor|preacher|minister|clergy|priest|bishop|christian|bib
 const TRAD=[["baptist",/baptist/i,"Baptist"],["reformed",/presbyterian|church of scotland|reformed (church|christian)|calvinis/i,"Reformed"],["anglican",/anglican|church of england|episcopal/i,"Anglican"],["lutheran",/lutheran/i,"Lutheran"],["methodist",/methodis|wesleyan|nazarene/i,"Methodist"],["catholic",/catholic/i,"Roman Catholic"],["orthodox",/(eastern|greek|russian) orthodox/i,"Eastern Orthodox"],["pentecostal",/pentecostal|assemblies of god/i,"Pentecostal"],["charismatic",/charismatic|vineyard/i,"Charismatic"],["calvary",/calvary chapel/i,"Calvary Chapel"],["messianic",/messianic/i,"Messianic Jewish"],["anabaptist",/mennonite|anabaptis/i,"Anabaptist"],["brethren",/brethren/i,"Brethren"],["congregational",/congregationalis/i,"Congregationalist"],["restoration",/adventis|churches of christ/i,"Restorationist"]];
 const bare=s=>String(s||"").replace(/\s*\([^()]*\d{3,4}[^()]*\)\s*/g," ").trim(); // dates are shown separately
 const cut=(t,n)=>{t=String(t||"").replace(/[<>\s]+/g," ").replace(/[‘’]{2,}/g,"").trim();if(t.length<=n)return t;const s=t.slice(0,n),i=s.lastIndexOf(". ");return i>40?s.slice(0,i+1):s.slice(0,s.lastIndexOf(" "))+"…"};
-// name -> {people:[best first], pages:[other Wikipedia pages, e.g. books], failed:true if nothing could be reached}
+// name -> {people:[best first], pages:[other Wikipedia pages, e.g. books], failed:true if nothing could be reached, partial:true if Wikipedia or Wikidata couldn't, so matches may be missing}
 async function find(name,hint){const q=enc(name),nk=key(name),last=nk.split(" ").pop(),hk=key(hint);
   const [w,d,o]=await Promise.all([get(WP+`action=query&generator=search&gsrsearch=${q}&gsrlimit=8&prop=pageprops|description|extracts|info&ppprop=wikibase_item&exintro=1&explaintext=1&exsentences=3&exlimit=8&inprop=url`),
     get(WD+`action=wbsearchentities&search=${q}&language=en&type=item&limit=8`),get(OL+`search/authors.json?q=${q}&limit=8`)]);
@@ -34,7 +34,7 @@ async function find(name,hint){const q=enc(name),nk=key(name),last=nk.split(" ")
   rest.slice(0,same.length?1:3).forEach(a=>people.push({id:null,name:a.name,desc:a.top?`Author of ${a.top}`:"Author",life:[a.birth,a.death].filter(Boolean).join("–"),birth:null,death:null,extract:"",wiki:null,ol:a,books:a.count}));
   const score=p=>(key(p.name)===nk?3:0)+(FAITH.test(p.desc+" "+p.extract)?4:0)+(p.e&&(p.e.claims||{}).P140?1:0)+(p.id?3:0)+(p.wiki?1:0)+(hk&&key(p.extract+" "+((p.ol||p.olMaybe||{}).top||"")).includes(hk)?5:0);
   people.forEach(p=>p.score=score(p));people.sort((a,b)=>b.score-a.score);
-  return {people:people.slice(0,6),pages:pages.filter(p=>!(ent[p.id]&&human(ent[p.id]))),failed:!w&&!d&&!o}}
+  return {people:people.slice(0,6),pages:pages.filter(p=>!(ent[p.id]&&human(ent[p.id]))),failed:!w&&!d&&!o,partial:!w||!d||!!ids.length&&!E}}
 // the chosen match -> base facts, ready to show and edit
 async function facts(p){const e=p.e||{},Q=P=>vals(e,P).map(v=>v.id).filter(Boolean).slice(0,6),want=[...new Set([...Q("P140"),...Q("P69"),...Q("P108")])];
   const [L,W,B]=await Promise.all([want.length?get(WD+`action=wbgetentities&ids=${want.join("|")}&props=labels&languages=en`):null,

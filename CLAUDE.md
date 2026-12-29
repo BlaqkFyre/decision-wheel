@@ -29,7 +29,7 @@ Claude: keep this prompt up to date if the repo location, live link or key files
 | `people/*.json`, `people/rules.js` | One file per person added with the form; the rules shared by the form and the checker |
 | `tools/check-people.mjs`, `.github/workflows/check-people.yml` | Opens each link, confirms the quote is there, builds `data/newpeople.js`. After renaming a topic or view, run `node tools/check-people.mjs --build` (names must match) |
 | `data/newpeople.js` | `NEWPEOPLE`, built from `people/`. Never edit by hand |
-| `data/lookup.js` | `PersonLookup.find(name)` and `.facts(match)`: matches and base facts from Wikipedia, Wikidata and Open Library. Shared by Add a person and `newperson.html` |
+| `data/lookup.js` | `PersonLookup.find(name)` and `.facts(match)`: matches and base facts from Wikipedia, Wikidata and Open Library. Shared by Add a person and `newperson.html`. Luke doesn't want to rely on Wikipedia: use it to cross-check, never as the only source |
 | `manifest.webmanifest`, `sw.js`, `icon.svg`, `icon-*.png`, `apple-touch-icon.png` | Offline / home-screen support (service worker: network first, cached copy offline) |
 | `TODO.md` | Plans, done list and open items. Update it with every change |
 | `RESEARCH_LOG.md` | Research method plus every source used or tried, person by person |

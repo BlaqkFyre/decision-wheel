@@ -23,6 +23,10 @@ function check(p,ctx){const errors=[],warnings=[],E=(w,t)=>errors.push([w,t]),W=
   if(!Array.isArray(p.tradition)||!p.tradition.some(str))E("who","Add at least one tradition (e.g. Baptist).");
   else if(p.tradition.length>5||p.tradition.some(t=>typeof t!=="string"||t.length>40))E("who","Use up to five short traditions.");
   long(p.studied,200,"Studied at");if(p.books!==undefined&&(!Array.isArray(p.books)||p.books.length>10||p.books.some(b=>typeof b!=="string"||b.length>140)))E("who","List up to ten books, one on each line.");
+  // someone's own page backs up who they are; Wikipedia is only a cross-check
+  const ab=str(p.about)?link(str(p.about)):null;if(!ab)E("who","Add a link to their own page (their website, church or school).");
+  else if(/(^|\.)(wikipedia|wikidata|wikimedia)\.org$/.test(ab.hostname))E("who","Wikipedia is only a cross-check. Link their own page, or their church's or school's.");
+  else if(isSearch(ab))E("who","That's a search or AI chat page. Link their own page.");
   if(p.wiki&&!(link(p.wiki)&&/^https:\/\/[a-z-]+\.wikipedia\.org\/wiki\//.test(p.wiki)))E("who","The Wikipedia link doesn't look right.");
   if(p.beforeReformation&&!eras.includes("A"))E("who","Someone from before the Reformation needs \"Before 1900\" ticked.");
   if(p.family){if(!(ctx.families||[]).some(f=>f.id===p.family.id))E("who","That church family isn't in the app.");if(!STATUS[p.family.status])E("who","Say how they relate to that church family.")}
@@ -41,7 +45,7 @@ function check(p,ctx){const errors=[],warnings=[],E=(w,t)=>errors.push([w,t]),W=
       const u=str(s.url)?link(s.url):null;
       if(s.kind!=="book"||str(s.url)){if(!u)E(t,n+"add the full link, starting with https://");else{
         if(isSearch(u))E(t,n+"that's a search or AI chat page. Link the page where the words appear.");
-        else if(v.basis==="own"&&/(^|\.)wikipedia\.org$/.test(u.hostname))W(t,n+"Wikipedia is someone else describing them, unless it quotes them.");
+        else if(/(^|\.)wikipedia\.org$/.test(u.hostname))E(t,n+"Wikipedia can't be a source. Link the page it quotes.");
         if(seen.has(u.href))E(t,n+"the same link is used twice.");seen.add(u.href)}}
       if(s.kind!=="web"){if(!str(s.where))E(t,n+(s.kind==="book"?"add the page number or chapter.":"add the time in the recording (e.g. 12:40)."));
         if(s.seen!==true)E(t,n+"tick that you checked the words yourself. This kind can't be checked automatically.")}})});
@@ -50,6 +54,6 @@ function check(p,ctx){const errors=[],warnings=[],E=(w,t)=>errors.push([w,t]),W=
 // the note shown in the app: the words themselves first, so it can't drift from the source
 function note(v){const q=str(((v.sources||[])[0]||{}).quote).replace(/^["'“‘]+|["'”’]+$/g,""),n=str(v.note);
   if(v.blank)return [n,q&&`'${q}'`].filter(Boolean).join(" ");
-  return (v.basis==="signed"?"(inferred) From a statement of faith they wrote or signed: ":v.basis==="others"?"As others describe it: ":"")+`'${q}'`+(n?" "+n:"")}
+  return (v.basis==="signed"?"(inferred) From a statement of faith they wrote or signed: ":v.basis==="others"?"As others describe it: ":"")+`'${q}'`+(n?(/[.!?…]$/.test(q)?" ":". ")+n:"")}
 g.PersonRules={ERAS,BASIS,KINDS,STATUS,str,words,key,link,check,note};
 })(globalThis);
