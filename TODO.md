@@ -153,6 +153,8 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Stronger sources for the Molinist description: CCEL (Molina, Hodge, Berkhof) (28 Dec 2026)
 - [x] Added William Lane Craig (12 topics) and Kenneth Keathley (3); Keathley confirmed as a Molinist (28 Dec 2026)
 - [x] Source links beside the 20 Baptism placements; heresy marker for Craig and Origen (28 Dec 2026)
+- [x] Source links beside the 16 Women in ministry placements (29 Dec 2026)
+- [ ] McLaughlin on Women in ministry: keep Complementarian (inferred) or leave blank? Her article is only about marriage
 - [ ] Pinnock on Baptism: keep Believer's (inferred) or leave blank? Flame of Love weighs both sides
 - [ ] Keathley: check Security against his book (chapter 6) and look for his other topics
 - [x] Source links beside the 20 Atonement placements (28 Dec 2026)

@@ -89,9 +89,16 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-28 | `46b6a27` | Clearer topic descriptions, checked against sources | Eleven option descriptions reworded in the app and the survey, each checked against a source, plus two dates on the topic pages (Calvin's Psychopannychia; Church of England women bishops). Nobody's placement or answer changed. Data files ?v=20261228l |
 | 2026-12-28 | `b5328b5` | Stronger sources for the Molinist description | Research notes only. The Molinist wording was checked against CCEL (Molina's biography, Hodge, Berkhof) and stays as it is. Nothing in the app's data changed |
 | 2026-12-28 | `685df35` | Add William Lane Craig and Kenneth Keathley | New people: William Lane Craig (12 topics) and Kenneth Keathley (3 topics), the first researched Molinists. Nobody else changed. Data files now `?v=20261228m` |
-| 2026-12-28 | (next) | Source links for Baptism, and a heresy marker | All 42 researched Baptism placements now have their own links (20 added); no placements changed. "Linked to heresy" marker on William Lane Craig and Origen, with Craig's own reply added. Data files now `?v=20261228n` |
+| 2026-12-28 | `6e08be4` | Source links for Baptism, and a heresy marker | All 42 researched Baptism placements now have their own links (20 added); no placements changed. "Linked to heresy" marker on William Lane Craig and Origen, with Craig's own reply added. Data files now `?v=20261228n` |
+| 2026-12-29 | (next) | Source links for Women in ministry | All 32 researched placements on this topic now have their own links (16 added); no placements changed. Replaced a dead link for C.S. Lewis. Data files now `?v=20261229a` |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Source links for Women in ministry
+- Links and rechecked notes for Arnold Fruchtenbaum, C.S. Lewis, Charles Stanley, Chuck Missler, Chuck Swindoll, David Guzik, F.F. Bruce, George Athas, John Gill, John MacArthur, Kevin DeYoung, Matt Chandler, Rebecca McLaughlin, Rick Warren, Sam Storms, Tim Keller.
+- **Rebecca McLaughlin** is now marked inferred: her "Reluctant Complementarian" article is about marriage, not church office.
+- **C.S. Lewis**: the old link to his essay no longer worked, so it now points to a copy on the Vatican laity office's site.
+- **Chuck Swindoll**: the note now says which source is a summary of his sermon and which is by another writer.
 
 ### 2026-12-28: Source links for Baptism, and a heresy marker
 - **Baptism**: links and rechecked notes for Arnold Fruchtenbaum, Augustine of Hippo, Charles Stanley, Chuck Missler, Chuck Smith, Chuck Swindoll, Clark Pinnock, David Guzik, F.F. Bruce, George Athas, George MacDonald, Irenaeus of Lyon, John Calvin, John Gill, Kevin DeYoung, Origen, Oskar Skarsaune, Rick Warren, Sam Storms, Tokunboh Adeyemo.
