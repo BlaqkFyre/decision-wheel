@@ -19,15 +19,15 @@ Old copies in Downloads (`decision_wheel.html`, `decision_wheel_TODO.md`) are no
 - [x] New person form (newperson.html) with an automatic quote check on GitHub
 - [x] Find someone from just a name, pick from matches, and fill in base facts (Wikipedia, Wikidata, Open Library)
 - [x] Wikipedia is only a cross-check: its facts are suggestions, and the person's own page must back them up
-- [ ] Mark L. Strauss: 12 topics still blank. Leads: his 2009 article on the Holy Spirit, his 2024 talk on Revelation, and the audio messages on his website
+- [ ] Mark L. Strauss: 12 topics still blank. His audio teaching is the best lead (Dropbox folders linked from https://marklstrauss.com/audio-messages-podcasts): Revelation (36 talks), 1 Corinthians (gifts, Lord's Supper), Romans (Israel, election), Hebrews (falling away), Genesis (creation) and a theology series. Someone needs to listen: note the time in the recording and add it as Video or audio
 - New person form, ideas from researching Strauss (best first):
   - [x] "Where to look" step: one-tap searches for their name with each topic, their CV, podcast transcripts, video lesson scripts and commentaries
   - [x] One source, several topics: paste a link once, then add a quote for each topic it covers
   - [x] Ask "Where do you stand on...?" sources first: for Strauss one podcast interview gave 4 topics, and book reviews gave none
   - [x] Let a person already in the app be reopened to add more views
-  - [ ] Add "Searched, not found", with where you looked, so nobody repeats the search
-  - [ ] Allow a second page about them (school or CV), so roles and dates can be confirmed
-  - [ ] Warn about other people with the same name
+  - [x] Add "Searched, not found", with where you looked, so nobody repeats the search
+  - [x] Allow a second page about them (school or CV), so roles and dates can be confirmed
+  - [x] Warn about other people with the same name
   - [x] Remind: is this their own view, or are they explaining someone else's?
 - [ ] Try it once for real on GitHub: save a person from the form, read the check's comment, merge
 

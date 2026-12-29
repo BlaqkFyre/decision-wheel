@@ -522,14 +522,14 @@ html[data-nav=new] .pg .topt{border:1px solid var(--line)!important;border-radiu
 <div class="hint" id="hint">Hover or tap a topic for details · thicker teal spokes = stronger conviction.</div>
 <div id="s"></div>
 <div id="tip"></div>
-<script src="data/topics.js?v=20261229y"></script>
-<script src="data/people.js?v=20261229y"></script>
-<script src="data/research.js?v=20261229y"></script>
-<script src="data/reading.js?v=20261229y"></script>
-<script src="data/churches.js?v=20261229y"></script>
-<script src="data/scholars.js?v=20261229y"></script>
-<script src="data/newpeople.js?v=20261229y"></script>
-<script src="data/lookup.js?v=20261229y"></script>
+<script src="data/topics.js?v=20261229z"></script>
+<script src="data/people.js?v=20261229z"></script>
+<script src="data/research.js?v=20261229z"></script>
+<script src="data/reading.js?v=20261229z"></script>
+<script src="data/churches.js?v=20261229z"></script>
+<script src="data/scholars.js?v=20261229z"></script>
+<script src="data/newpeople.js?v=20261229z"></script>
+<script src="data/lookup.js?v=20261229z"></script>
 <script>
 // Data (topics, people, research, reading list, churches) lives in data/*.js, loaded just above.
 if(typeof TOPICS==="undefined"||typeof PEOPLE==="undefined"||typeof BLANKS==="undefined"||typeof READ==="undefined"||typeof CHURCHES==="undefined"){document.body.insertAdjacentHTML("afterbegin",'<p style="padding:16px;font:16px system-ui">The Decision Wheel data files (data/*.js) did not load. Keep the data folder next to index.html, then reload.</p>');throw new Error("Decision Wheel: data files missing")}
@@ -545,7 +545,7 @@ function wrap(s,max){const w=s.split(" "),out=[];let l="";for(const x of w){if((
 // people added with the form (newperson.html): data/newpeople.js is built by tools/check-people.mjs once their quotes are found
 (typeof NEWPEOPLE==="undefined"?[]:NEWPEOPLE).forEach(p=>{if(PEOPLE.some(q=>q.name===p.name))return;
   PEOPLE.push({name:p.name,trad:p.trad,on:false,church:p.church,src:"",v:[],modern:p.eras.length===1&&p.eras[0]==="M"});
-  ERA_OF[p.name]=p.eras;BIO[p.name]={life:p.life,era:"",known:p.known+(p.studied?` Studied at: ${p.studied}.`:""),spec:"",contro:[]};BOOKS[p.name]=(p.books||[]).map(b=>[b,[]]);LINKS[p.name]=[p.about&&["About them: "+new URL(p.about).hostname.replace(/^www\./,""),p.about],p.wiki&&["Wikipedia: "+p.name,p.wiki]].filter(Boolean);
+  ERA_OF[p.name]=p.eras;BIO[p.name]={life:p.life,era:"",known:p.known+(p.studied?` Studied at: ${p.studied}.`:""),spec:"",contro:[]};BOOKS[p.name]=(p.books||[]).map(b=>[b,[]]);LINKS[p.name]=[...[p.about,p.about2].map(u=>u&&["About them: "+new URL(u).hostname.replace(/^www\./,""),u]),p.wiki&&["Wikipedia: "+p.name,p.wiki]].filter(Boolean);
   if(p.old)OLD_NAMES.push(p.name);SOURCED[p.name]=p.views;BLANKS[p.name]=p.blanks;
   const F=p.family&&CHURCHES.find(f=>f.id===p.family[0]);if(F)(F.people=F.people||[]).push([p.name,p.family[1],p.family[2]])});
 // Luke's starting answers come from the original wheel picks

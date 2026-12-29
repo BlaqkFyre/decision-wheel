@@ -116,9 +116,16 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `26014f5` | Wikipedia is only a cross-check, and three sources strengthened | New people need a page of their own that the check opens, Wikipedia's facts are only suggestions, and Keathley, MacDonald and Chandler now rest on better sources |
 | 2026-12-29 | `a0919a2` | Mark L. Strauss added with the form | First person added through the New person form: Women in ministry and Atonement, both in his own words |
 | 2026-12-29 | `5d8315a` | Mark L. Strauss researched, and ideas for the form | Mark L. Strauss: After death and New creation added, Final judgment and Election marked "no single view", Atonement better sourced |
-| 2026-12-29 | (next) | New person form: where to look, shared sources and adding more views | No people or views changed |
+| 2026-12-29 | `06b440c` | New person form: where to look, shared sources and adding more views | No people or views changed |
+| 2026-12-29 | (next) | New person form: searched but not found, a second page and same-name warnings | Mark L. Strauss: notes on where the 12 blank topics were searched, and Bethel's staff page added |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: New person form: searched but not found, a second page and same-name warnings
+- **Searched, not found**: a new answer for a topic, with a note on where you looked. The app shows "Not found yet" with that note.
+- **A second page** about someone (their school, church or CV). The check uses both pages to confirm dates, schools and roles, and either one is enough if the other won't open.
+- **Same names**: the form lists other people found with the same name, and warns if someone with a similar name is already in the app.
+- **Mark L. Strauss**: 12 blank topics now say where he was searched for. No views added: his 36 talks on Revelation and other teaching are audio only.
 
 ### 2026-12-29: New person form: where to look, shared sources and adding more views
 - **Where to look**: one-tap Google searches for their interviews, sermons, CV, video lessons, commentaries and faith statement. Each topic also has its own search, across the web or just their site. Interviews come first, with a reminder to check it's their own view.

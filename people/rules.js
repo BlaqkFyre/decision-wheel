@@ -4,6 +4,7 @@
 const ERAS={A:"Before 1900",H:"1900 to 2005",M:"Since 2005"};
 const BASIS={own:"Their own words",signed:"A statement of faith they wrote or signed",others:"Someone else describing their view"};
 const KINDS={web:"Web page or PDF",book:"Printed book",media:"Video or audio"};
+const BLANK={held:"No single view",na:"Doesn't apply",nf:"Searched, not found"};
 const STATUS={m:"Member or leader",p:"Partial ties",l:"Left",b:"Background"};
 const str=x=>typeof x==="string"?x.replace(/\s+/g," ").trim():"";
 const words=s=>str(s).split(" ").filter(w=>/[\p{L}\p{N}]/u.test(w)).length;
@@ -18,6 +19,8 @@ function check(p,ctx){const errors=[],warnings=[],E=(w,t)=>errors.push([w,t]),W=
   const name=str(p.name);if(name.split(" ").length<2&&name.length<4)E("who","Add their full name.");long(name,80,"The name");
   if(name&&!key(name))E("who","The name needs some letters from A to Z.");
   if((ctx.names||[]).some(n=>key(n)===key(name)))E("who",`${name} is already in the app.`);
+  const ends=n=>{const w=key(n).split("-");return w.length>1?w[0]+" "+w[w.length-1]:""},like=(ctx.names||[]).filter(n=>key(n)!==key(name)&&ends(n)&&ends(n)===ends(name));
+  if(like.length)W("who",`${like.join(" and ")} ${like.length>1?"are":"is"} already in the app with a similar name. Make sure this is someone else.`);
   const eras=Array.isArray(p.eras)?p.eras:[];if(!eras.length||eras.some(e=>!ERAS[e]))E("who","Tick when they lived or taught.");
   if(!str(p.known))E("who","Say who they are in a sentence.");long(p.known,500,"Who they are");long(p.church,160,"Church or role");long(p.life,80,"Dates");
   if(!Array.isArray(p.tradition)||!p.tradition.some(str))E("who","Add at least one tradition (e.g. Baptist).");
@@ -27,6 +30,9 @@ function check(p,ctx){const errors=[],warnings=[],E=(w,t)=>errors.push([w,t]),W=
   const ab=str(p.about)?link(str(p.about)):null;if(!ab)E("who","Add a link to their own page (their website, church or school).");
   else if(/(^|\.)(wikipedia|wikidata|wikimedia)\.org$/.test(ab.hostname))E("who","Wikipedia is only a cross-check. Link their own page, or their church's or school's.");
   else if(isSearch(ab))E("who","That's a search or AI chat page. Link their own page.");
+  if(str(p.about2)){const a2=link(str(p.about2));if(!a2)E("who","The second page's link doesn't look right. Start with https://");
+    else if(/(^|\.)(wikipedia|wikidata|wikimedia)\.org$/.test(a2.hostname)||isSearch(a2))E("who","The second page can't be Wikipedia, a search or an AI chat.");
+    else if(ab&&a2.href===ab.href)E("who","The second page is the same as the first.")}
   if(p.wiki&&!(link(p.wiki)&&/^https:\/\/[a-z-]+\.wikipedia\.org\/wiki\//.test(p.wiki)))E("who","The Wikipedia link doesn't look right.");
   if(p.beforeReformation&&!eras.includes("A"))E("who","Someone from before the Reformation needs \"Before 1900\" ticked.");
   if(p.family){if(!(ctx.families||[]).some(f=>f.id===p.family.id))E("who","That church family isn't in the app.");if(!STATUS[p.family.status])E("who","Say how they relate to that church family.")}
@@ -35,7 +41,7 @@ function check(p,ctx){const errors=[],warnings=[],E=(w,t)=>errors.push([w,t]),W=
   const views=p.views&&typeof p.views==="object"&&!Array.isArray(p.views)?p.views:{};let placed=0;
   Object.entries(views).forEach(([t,v])=>{const T=ctx.topics.find(x=>x.name===t);if(!T){E(t,"This topic isn't in the app.");return}
     if(!v||typeof v!=="object"){E(t,"Nothing was filled in.");return}
-    if(v.blank){if(!["held","na"].includes(v.blank))E(t,"Choose a view or a reason.");if(!str(v.note))E(t,"Say why in a short note.")}
+    if(v.blank){if(typeof v.blank!=="string"||!Object.hasOwn(BLANK,v.blank))E(t,"Choose a view or a reason.");if(!str(v.note))E(t,v.blank==="nf"?"Say where you looked.":"Say why in a short note.")}
     else{placed++;if(!T.opts.some(o=>o.n===v.pick))E(t,"Choose one of the listed views.");if(!BASIS[v.basis])E(t,"Say whose words these are.")}
     if(str(v.note).length>300)E(t,"Keep the note under 300 letters.");
     const S=Array.isArray(v.sources)?v.sources:[];if(!S.length&&!v.blank)E(t,"Add a source.");if(S.length>4)E(t,"Use up to four sources.");
@@ -55,5 +61,5 @@ function check(p,ctx){const errors=[],warnings=[],E=(w,t)=>errors.push([w,t]),W=
 function note(v){const q=str(((v.sources||[])[0]||{}).quote).replace(/^["'“‘]+|["'”’]+$/g,""),n=str(v.note);
   if(v.blank)return [n,q&&`'${q}'`].filter(Boolean).join(" ");
   return (v.basis==="signed"?"(inferred) From a statement of faith they wrote or signed: ":v.basis==="others"?"As others describe it: ":"")+`'${q}'`+(n?(/[.!?…]$/.test(q)?" ":". ")+n:"")}
-g.PersonRules={ERAS,BASIS,KINDS,STATUS,str,words,key,link,check,note};
+g.PersonRules={ERAS,BASIS,BLANK,KINDS,STATUS,str,words,key,link,check,note};
 })(globalThis);
