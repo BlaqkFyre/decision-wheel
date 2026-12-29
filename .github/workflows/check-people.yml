@@ -1,0 +1,64 @@
+# Checks a new person's file (people/*.json): opens each link, confirms the quoted words are there, and builds data/newpeople.js if they are.
+# The app only shows people from data/newpeople.js, so someone whose check fails never appears on the live site.
+name: Check new person
+on:
+  pull_request:
+    paths: ["people/**", "tools/check-people.mjs"]
+  push:
+    branches: [main]
+    paths: ["people/*.json"]
+permissions:
+  contents: read
+concurrency:
+  group: check-people-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      pages: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HEAD_REF: ${{ github.head_ref || github.ref_name }}
+      PR: ${{ github.event.pull_request.number }}
+      BEFORE: ${{ github.event.pull_request.base.sha || github.event.before }}
+      SAME_REPO: ${{ github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+      - name: Open the links and look for the words
+        id: check
+        run: |
+          command -v pdftotext >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q poppler-utils; } >/dev/null
+          git fetch -q "https://github.com/$GITHUB_REPOSITORY.git" main
+          mapfile -t F < <(git diff --name-only --diff-filter=AMR "$(git merge-base "$BEFORE" HEAD || echo FETCH_HEAD)" HEAD -- 'people/*.json')
+          # nothing new to check (e.g. someone was removed): just rebuild
+          [ ${#F[@]} -gt 0 ] || F=(--build)
+          set +e
+          node tools/check-people.mjs "${F[@]}" --report "$RUNNER_TEMP/report.md"
+          code=$?
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+      - name: Write the result on the pull request
+        if: env.PR != '' && env.SAME_REPO == 'true'
+        run: gh pr comment "$PR" --body-file "$RUNNER_TEMP/report.md" --edit-last --create-if-none
+      - name: Save the app's data
+        if: steps.check.outputs.code == '0' && env.SAME_REPO == 'true'
+        run: |
+          [ -n "$(git status --porcelain data/newpeople.js)" ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/newpeople.js
+          git commit -q -m "Build data/newpeople.js from people/"
+          git push -q origin "HEAD:refs/heads/$HEAD_REF"
+          # a commit made here doesn't start a site update by itself
+          if [ "$GITHUB_EVENT_NAME" = push ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null; fi
+      - name: Stop if something needs fixing
+        if: steps.check.outputs.code != '0'
+        run: echo "Something needs fixing. See the list above or on the pull request." && exit 1

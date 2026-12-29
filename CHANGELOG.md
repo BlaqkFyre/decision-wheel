@@ -109,9 +109,17 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `a3c299d` | Topic page debates checked and linked | All 64 debate notes reworded where needed, checked and given source links. Church and group lists corrected. Data version `20261229q`. |
 | 2026-12-29 | `616e5e9` | Seven church-only guesses left blank | Seven placements that rested only on church background are now "Not found yet". Data version `20261229r`. |
 | 2026-12-29 | `483ed9b` | Keller on Baptism and the Supper left blank | Both rested only on his church (PCA). Data version `20261229s`. |
-| 2026-12-29 | (next) | Topic verse lists checked against sources | 46 verse entries with no support for that view removed, 30 sourced ones added; topic intros checked, no change needed. Data version `20261229t`. |
+| 2026-12-29 | `5aa8238` | Topic verse lists checked against sources | 46 verse entries with no support for that view removed, 30 sourced ones added; topic intros checked, no change needed. Data version `20261229t`. |
+| 2026-12-29 | (next) | New person form with an automatic quote check | New page (newperson.html) for adding someone with exact quotes and links; a free GitHub check opens each link, confirms the words are there, and builds the app's data. The app also reads people added this way. No one added yet |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: New person form with an automatic quote check
+- **newperson.html**: who they are, then for each topic the view, whose words, the exact quote, title and link. Draft kept on the device. Opens from the Admin menu (New person form) and from "Add views" in the Add a person queue.
+- **people/rules.js**: the rules, shared by the form and the checker. Every view needs a quote of 5 to 70 words and a source. Search pages and AI chats aren't accepted. A statement of faith is marked *(inferred)*.
+- **tools/check-people.mjs** and **.github/workflows/check-people.yml**: open each link (web page or PDF, or a saved copy on archive.org) and look for the words. If all are found, build data/newpeople.js.
+- **sw.js**: the survey and the new form now keep their own offline copies. Before, opening the survey could replace the app's saved offline page.
+- No placements changed.
 
 ### 2026-12-29: Topic verse lists checked against sources
 - Every entry in "Verses used to support it" and "Verses critics raise" (534) was compared with published pages on that topic. 26 lists changed: 46 entries removed and 30 added. The full list, with the source for each change, is in RESEARCH_LOG.md.

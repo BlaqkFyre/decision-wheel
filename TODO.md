@@ -15,6 +15,10 @@ Old copies in Downloads (`decision_wheel.html`, `decision_wheel_TODO.md`) are no
 - [ ] Open the site on the phone once, sign in as admin, Add to Home Screen
 - [x] Test on desktop (Chrome/Edge) and on mobile, online and offline (Luke, 16 Oct: all good)
 
+## Adding new people without paid AI
+- [x] New person form (newperson.html) with an automatic quote check on GitHub
+- [ ] Try it once for real on GitHub: save a person from the form, read the check's comment, merge
+
 ## Goal: live research from the site (free sources only, no paid AI)
 Use case: in a shop, scan or type a book or author, get a quick report, saved for Luke to verify. Stated views (an author's own words) still come from research sessions with Claude; the site does identity, books, papers and inferred views.
 - [ ] Look up by book barcode (ISBN) or title: phone camera scan (Android Chrome has a built-in barcode reader; iPhone needs a small library), then Open Library / Google Books to get the exact author

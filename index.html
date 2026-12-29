@@ -523,12 +523,13 @@ html[data-nav=new] .pg .topt{border:1px solid var(--line)!important;border-radiu
 <div class="hint" id="hint">Hover or tap a topic for details · thicker teal spokes = stronger conviction.</div>
 <div id="s"></div>
 <div id="tip"></div>
-<script src="data/topics.js?v=20261229t"></script>
-<script src="data/people.js?v=20261229t"></script>
-<script src="data/research.js?v=20261229t"></script>
-<script src="data/reading.js?v=20261229t"></script>
-<script src="data/churches.js?v=20261229t"></script>
-<script src="data/scholars.js?v=20261229t"></script>
+<script src="data/topics.js?v=20261229u"></script>
+<script src="data/people.js?v=20261229u"></script>
+<script src="data/research.js?v=20261229u"></script>
+<script src="data/reading.js?v=20261229u"></script>
+<script src="data/churches.js?v=20261229u"></script>
+<script src="data/scholars.js?v=20261229u"></script>
+<script src="data/newpeople.js?v=20261229u"></script>
 <script>
 // Data (topics, people, research, reading list, churches) lives in data/*.js, loaded just above.
 if(typeof TOPICS==="undefined"||typeof PEOPLE==="undefined"||typeof BLANKS==="undefined"||typeof READ==="undefined"||typeof CHURCHES==="undefined"){document.body.insertAdjacentHTML("afterbegin",'<p style="padding:16px;font:16px system-ui">The Decision Wheel data files (data/*.js) did not load. Keep the data folder next to index.html, then reload.</p>');throw new Error("Decision Wheel: data files missing")}
@@ -541,6 +542,12 @@ const TEAL="#0E7C86",GREY="#9AA3AD",INK="#1F2933",MUTED="#52606D";
 const L=(a,b,t)=>a+(b-a)*t, f=n=>n.toFixed(1);
 const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
 function wrap(s,max){const w=s.split(" "),out=[];let l="";for(const x of w){if((l+" "+x).trim().length>max&&l){out.push(l);l=x}else l=(l+" "+x).trim()}if(l)out.push(l);return out}
+// people added with the form (newperson.html): data/newpeople.js is built by tools/check-people.mjs once their quotes are found
+(typeof NEWPEOPLE==="undefined"?[]:NEWPEOPLE).forEach(p=>{if(PEOPLE.some(q=>q.name===p.name))return;
+  PEOPLE.push({name:p.name,trad:p.trad,on:false,church:p.church,src:"",v:[],modern:p.eras.length===1&&p.eras[0]==="M"});
+  ERA_OF[p.name]=p.eras;BIO[p.name]={life:p.life,era:"",known:p.known,spec:"",contro:[]};LINKS[p.name]=p.wiki?[["Wikipedia: "+p.name,p.wiki]]:[];
+  if(p.old)OLD_NAMES.push(p.name);SOURCED[p.name]=p.views;BLANKS[p.name]=p.blanks;
+  const F=p.family&&CHURCHES.find(f=>f.id===p.family[0]);if(F)(F.people=F.people||[]).push([p.name,p.family[1],p.family[2]])});
 // Luke's starting answers come from the original wheel picks
 (function initPeople(){
   const luke=PEOPLE[0];
@@ -1296,7 +1303,7 @@ function menuHTML(){const nn=newNav(),me=PEOPLE.find(p=>p.mine),mode=document.do
   const lay=`<h3>Layout</h3><button type="button" class="msw" role="switch" aria-checked="${nn}" data-m="layout"><span>New layout<small>${nn?"Turn off to go back to the original layout on this device.":"Four sections, search and one menu. Remembered on this device."}</small></span><span class="sw"></span></button>`,
     look=`<h3>Colours</h3><div class="mthree">${["auto","light","dark"].map(mb).join("")}</div><details class="mmore" id="mmore"${moreModes||extra?" open":""}><summary>More styles <span class="bchev" aria-hidden="true">›</span>${extra?`<i>${esc(modeName(mode).replace(/^\S+ /,""))}</i>`:""}</summary>${["Book styles","Colour styles"].map(g=>`<h3>${g}</h3><div class="mgrid">${g==="Book styles"?mb("bookworm")+mb("lamplight"):""}${THEMES.filter(x=>x[3]===g).map(x=>`<button type="button" class="thm${x[0]===mode?" on":""}" data-mode-set="${x[0]}" aria-pressed="${x[0]===mode}"><span class="thsw" aria-hidden="true">${x[4].map(c=>`<i style="background-color:${c}"></i>`).join("")}</span>${x[1]}</button>`).join("")}</div>`).join("")}</details>`;
   if(!nn)h+=lay+look;else if(!isAdmin)h+=look+lay;
-  if(isAdmin)h+=`<h3>Admin</h3><p class="mnote">${ADMIN_CFG?"This device is signed in and stays signed in until you lock it.":"Setup mode: no passphrase is set in this copy."}</p><div class="mgrid"><button type="button" data-m="log">Changelog</button><button type="button" data-m="paste">Paste a response</button><button type="button" data-m="add">Add a person</button><button type="button" data-m="admin">All admin tools</button>${ADMIN_CFG?'<button type="button" data-m="lock">Lock this device</button>':""}</div>`;
+  if(isAdmin)h+=`<h3>Admin</h3><p class="mnote">${ADMIN_CFG?"This device is signed in and stays signed in until you lock it.":"Setup mode: no passphrase is set in this copy."}</p><div class="mgrid"><button type="button" data-m="log">Changelog</button><button type="button" data-m="paste">Paste a response</button><button type="button" data-m="add">Add a person</button><button type="button" data-m="evid">New person form</button><button type="button" data-m="admin">All admin tools</button>${ADMIN_CFG?'<button type="button" data-m="lock">Lock this device</button>':""}</div>`;
   else if(ADMIN_CFG)h+=`<h3>Admin</h3><button type="button" data-m="login" style="width:100%">Admin sign-in</button>`;
   if(nn&&isAdmin)h+=look+lay;
   return h+`</div>`}
@@ -1313,7 +1320,7 @@ document.addEventListener("click",e=>{if(e.target.closest("[data-menu]")){openMe
   menuEl.close();if(x.dataset.go){ctab=x.dataset.go;if(ctab==="churches")bioSet="people";pickOpen=false;setView("compare");window.scrollTo(0,0);return}
   const m=x.dataset.m;if(m==="survey"||m==="admin")openPanel(null);else if(m==="log"||m==="paste"||m==="login")openPanel(m);
   else if(m==="scholars"){ctab="bios";bioSet="sch";setView("compare");window.scrollTo(0,0)}
-  else if(m==="add")openAdd();else if(m==="lock")lockAdmin()});
+  else if(m==="add")openAdd();else if(m==="evid")location.href="newperson.html";else if(m==="lock")lockAdmin()});
 document.addEventListener("toggle",e=>{if(e.target.id==="npick")pickOpen=e.target.open;else if(e.target.id==="mmore")moreModes=e.target.open},true);
 // ---- search: people, scholars, topics, views, churches and pages (new layout) ----
 const findEl=document.getElementById("find");let FIDX=null;
@@ -1811,7 +1818,7 @@ function openAdd(prefill){if(!isAdmin)return;if(!addBox){addBox=document.createE
 function renderQueue(){const q=ADDED.filter(a=>!a.removed),el=document.getElementById("ap_queue");if(!el)return;
   el.innerHTML=q.length?q.map((a,i)=>`<div class="aq"><div><b>${esc(a.name)}</b> <span class="rtag ${a.confirmed?"dec":"con"}">${a.confirmed?"Confirmed":"Not checked"}</span>${PEOPLE.some(p=>p.name===a.name&&!p.added)?' <span class="rtag also">Researched</span>':""}
      <div class="tmut" style="font-size:12px">${esc([a.book,a.notes].filter(Boolean).join(" · "))}</div></div>
-     <div class="aqb">${a.confirmed?"":`<button class="mini" data-a="check" data-n="${esc(a.name)}">Check now</button>`}<button class="mini" data-a="rename" data-n="${esc(a.name)}">Rename</button><button class="mini" data-a="remove" data-n="${esc(a.name)}">Remove</button></div></div>`).join(""):'<span class="tmut">No one added yet.</span>'}
+     <div class="aqb">${a.confirmed?"":`<button class="mini" data-a="check" data-n="${esc(a.name)}">Check now</button>`}<button class="mini" data-a="views" data-n="${esc(a.name)}">Add views</button><button class="mini" data-a="rename" data-n="${esc(a.name)}">Rename</button><button class="mini" data-a="remove" data-n="${esc(a.name)}">Remove</button></div></div>`).join(""):'<span class="tmut">No one added yet.</span>'}
 let carryWorks=[]; // book pages found while looking up a title, kept as sources for its author
 async function findPerson(opt){opt=opt||{};const name=document.getElementById("ap_name").value.trim(),book=document.getElementById("ap_book").value.trim(),res=document.getElementById("ap_res");
   if(!name){toast("Type a name first");return}
@@ -1877,6 +1884,7 @@ function savePerson(a){a.saved=Date.now();
 function addClick(e){const b=e.target.closest("[data-a]");if(e.target===addBox){addBox.style.display="none";return}if(!b)return;const a=b.dataset.a;
   if(a==="close"){addBox.style.display="none";if(view==="compare")renderCompare()}
   if(a==="find")findPerson();
+  if(a==="views")location.href="newperson.html#"+encodeURIComponent(b.dataset.n);
   if(a==="author"){const n=(b.dataset.n||(document.getElementById("ap_auth")||{}).value||"").replace(/\s+/g," ").trim();if(!n){toast("Type the author's name");return}
     document.getElementById("ap_name").value=n;const bf=document.getElementById("ap_book");if(b.dataset.t)bf.value=b.dataset.t;findPerson({keepWorks:true})}
   if(a==="notbook")findPerson({notBook:true});
