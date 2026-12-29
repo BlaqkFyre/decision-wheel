@@ -114,9 +114,17 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `185ef60` | Eight more placements for historic people | Placed: Darby (Missions), Augustine and Origen (Women), Jerome (Gifts, Creation), Aquinas (Revelation, Israel), MacDonald (Supper). All but Darby's are inferred |
 | 2026-12-29 | `3d429a2` | Add a person from just a name | Type a name, pick the right person from the matches, and dates, church, schools and books are filled in, in both Add a person and the New person form |
 | 2026-12-29 | `26014f5` | Wikipedia is only a cross-check, and three sources strengthened | New people need a page of their own that the check opens, Wikipedia's facts are only suggestions, and Keathley, MacDonald and Chandler now rest on better sources |
-| 2026-12-29 | (next) | Mark L. Strauss added with the form | First person added through the New person form: Women in ministry and Atonement, both in his own words |
+| 2026-12-29 | `a0919a2` | Mark L. Strauss added with the form | First person added through the New person form: Women in ministry and Atonement, both in his own words |
+| 2026-12-29 | (next) | Mark L. Strauss researched, and ideas for the form | Mark L. Strauss: After death and New creation added, Final judgment and Election marked "no single view", Atonement better sourced |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Mark L. Strauss researched, and ideas for the form
+- **After death**: Conscious with Christ. **New creation**: Renewal. Both in his own words, from a 2023 podcast transcript and a video lesson script.
+- **Final judgment** and **Election**: no single view. Asked directly, he says each side has support in the Bible and leaves it as a mystery.
+- **Atonement**: still Penal substitution, now from a clearer quote where he says Christ "paid the penalty for our sins". He holds it with Christus Victor.
+- His role now says emeritus, as on Bethel's staff page.
+- 12 topics are still blank. TODO.md lists what would help the New person form find more from the start.
 
 ### 2026-12-29: Mark L. Strauss added with the form
 - Author of Four Portraits, One Jesus. **Women in ministry**: Soft complementarian. **Atonement**: Penal substitution (closest fit).

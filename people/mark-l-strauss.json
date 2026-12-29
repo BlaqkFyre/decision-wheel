@@ -5,7 +5,7 @@
   "M"
  ],
  "known": "New Testament scholar, author of Four Portraits, One Jesus and a member of the committee that translates the NIV.",
- "church": "Professor of New Testament, Bethel Seminary",
+ "church": "Professor of New Testament (emeritus), Bethel Seminary",
  "tradition": [
   "Evangelical"
  ],
@@ -28,6 +28,12 @@
    "sources": [
     {
      "kind": "web",
+     "quote": "It’s not an either/or; it’s a both/and when it comes to substitutionary atonement. Yes, Christ paid the penalty for our sins",
+     "title": "Kingdom and Covenant in the New Testament, Forum 2, question 8 (PDF)",
+     "url": "https://thirdmill.org/seminary/manuscripts/KingdomAndCovenantInTheNewTestament.Forum2.Manuscript.English_v1.0.pdf"
+    },
+    {
+     "kind": "web",
      "quote": "he came not for himself but for the good of others to offer himself as an atoning sacrifice for their sins",
      "title": "Mark, TGC Bible Commentary, on 10:45",
      "url": "https://www.thegospelcoalition.org/commentary/mark/"
@@ -35,7 +41,63 @@
    ],
    "pick": "Penal substitution",
    "basis": "own",
-   "note": "On Mark 10:45, where the Servant bears 'the sin of many'. He speaks of sacrifice and ransom payment, not 'penal', so this is the closest fit."
+   "note": "He holds this together with Christus Victor: 'It was victory over sin, over Satan, over death.'"
+  },
+  "After death": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "the Bible pretty clearly teaches that at the moment of death, your spirit immediately enters the presence of God and then your body awaits the resurrection",
+     "title": "The Afterlife, Today Counts Show ep. 68, 2023 (transcript)",
+     "url": "https://docs.google.com/document/d/1cbHhbGCHEZQDIdOBDs3MGH2vfh8xiO9IXPoCkNlaLPY/mobilebasic"
+    }
+   ],
+   "pick": "Conscious with Christ",
+   "basis": "own",
+   "note": "He calls soul sleep 'a possible interpretation' but argues against it."
+  },
+  "New creation": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "eternal life is the restoration of creation which is very physical",
+     "title": "The Afterlife, Today Counts Show ep. 68, 2023 (transcript)",
+     "url": "https://docs.google.com/document/d/1cbHhbGCHEZQDIdOBDs3MGH2vfh8xiO9IXPoCkNlaLPY/mobilebasic"
+    },
+    {
+     "kind": "web",
+     "quote": "the new heaven and the new earth is really a restoration of creation as God intended it to be",
+     "title": "The Book of Revelation, Forum 3, question 14 (PDF)",
+     "url": "https://thirdmill.org/seminary/manuscripts/TheBookOfRevelation.Forum3.Manuscript.English_v1.0.pdf"
+    }
+   ],
+   "pick": "Renewal: new heavens & earth",
+   "basis": "own",
+   "note": "Elsewhere he sees 'a measure of tension' in Scripture over whether creation is restored or 'wiped out and rebuilt', but is sure of the continuity."
+  },
+  "Final judgment": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "So all three of those views have support in the Bible, and they also have difficulties",
+     "title": "The Afterlife, Today Counts Show ep. 68, 2023 (transcript)",
+     "url": "https://docs.google.com/document/d/1cbHhbGCHEZQDIdOBDs3MGH2vfh8xiO9IXPoCkNlaLPY/mobilebasic"
+    }
+   ],
+   "blank": "held",
+   "note": "Asked where he stands on eternal torment, annihilation and universal reconciliation, he leaves it as a mystery until 'we enter into the presence of God'."
+  },
+  "Election": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "The Bible teaches that we make decisions and are responsible for those decisions and we have free will. Bible also teaches that God determines all things",
+     "title": "The Afterlife, Today Counts Show ep. 68, 2023 (transcript)",
+     "url": "https://docs.google.com/document/d/1cbHhbGCHEZQDIdOBDs3MGH2vfh8xiO9IXPoCkNlaLPY/mobilebasic"
+    }
+   ],
+   "blank": "held",
+   "note": "On Calvinism and Arminianism he says 'the Bible teaches both. It seems to me', and falls back on 'the idea of mystery'."
   }
  },
  "studied": "University of Aberdeen; Westmont College; Talbot School of Theology",
