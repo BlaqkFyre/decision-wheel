@@ -17,12 +17,13 @@ Old copies in Downloads (`decision_wheel.html`, `decision_wheel_TODO.md`) are no
 
 ## Adding new people without paid AI
 - [x] New person form (newperson.html) with an automatic quote check on GitHub
+- [x] Find someone from just a name, pick from matches, and fill in base facts (Wikipedia, Wikidata, Open Library)
 - [ ] Try it once for real on GitHub: save a person from the form, read the check's comment, merge
 
 ## Goal: live research from the site (free sources only, no paid AI)
 Use case: in a shop, scan or type a book or author, get a quick report, saved for Luke to verify. Stated views (an author's own words) still come from research sessions with Claude; the site does identity, books, papers and inferred views.
 - [ ] Look up by book barcode (ISBN) or title: phone camera scan (Android Chrome has a built-in barcode reader; iPhone needs a small library), then Open Library / Google Books to get the exact author
-- [ ] Identity and background from Wikidata: church, college or seminary, denomination, religion (flag anyone not known to be a Christian), plus the Wikipedia summary
+- [x] Identity and background from Wikidata: church, college or seminary, denomination, religion (flag anyone not known to be a Christian), plus the Wikipedia summary
 - [ ] Inferred views from the Churches data: person → church / school → that body's usual teaching → suggested view, shown in italics and marked "to verify"
 - [ ] Books (Open Library, Google Books) and academic papers (OpenAlex, Crossref, ORCID) listed on the person's entry, with links
 - [ ] Quick report: who, Christian?, tradition and church, books (marking ones already on the reading list), all 18 topics as stated / inferred / not found, related people already in the app

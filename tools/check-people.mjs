@@ -51,7 +51,7 @@ export function build(list,D){const out=list.map(p=>{const views={},blanks={};
     Object.entries(p.views||{}).forEach(([t,v])=>{const i=D.topics.findIndex(x=>x.name===t),S=v.sources||[],ref=x=>R.str(x.title)+(x.where?`, ${R.str(x.where)}`:""),s=S.filter(x=>R.str(x.url)).map(x=>[ref(x),R.str(x.url)]),
         books=S.filter(x=>!R.str(x.url)).map(ref),n=R.note(v)+(books.length?` (${books.join("; ")})`:""); // a printed book has no link, so it's named in the note
       if(v.blank)blanks[i]=[v.blank,n,s];else views[i]={c:D.topics[i].opts.findIndex(o=>o.n===v.pick),n,s,k:S.length}});
-    return {name:R.str(p.name),trad:p.tradition.map(R.str).filter(Boolean),church:R.str(p.church),life:R.str(p.life),known:R.str(p.known),eras:p.eras,...(p.beforeReformation?{old:true}:{}),...(p.wiki?{wiki:p.wiki}:{}),...(p.family?{family:[p.family.id,p.family.status,R.str(p.family.note)]}:{}),views,blanks}});
+    return {name:R.str(p.name),trad:p.tradition.map(R.str).filter(Boolean),church:R.str(p.church),life:R.str(p.life),known:R.str(p.known),eras:p.eras,...(p.beforeReformation?{old:true}:{}),...(p.wiki?{wiki:p.wiki}:{}),...(R.str(p.studied)?{studied:R.str(p.studied)}:{}),...(p.books&&p.books.length?{books:p.books.map(R.str).filter(Boolean)}:{}),...(p.family?{family:[p.family.id,p.family.status,R.str(p.family.note)]}:{}),views,blanks}});
   return HEAD+"const NEWPEOPLE=["+out.map(p=>"\n "+JSON.stringify(p).replace(/</g,"\\u003c").replace(/\u2028|\u2029/g," ")).join(",")+"\n];\n"}
 // text from a file goes into a GitHub comment, so switch off mentions, links and formatting
 const md=s=>String(s).replace(/[\r\n]+/g," ").replace(/@/g,"@\u200b").replace(/[\\`*_[\]<>|#]/g,c=>"\\"+c);

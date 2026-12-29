@@ -22,6 +22,7 @@ function check(p,ctx){const errors=[],warnings=[],E=(w,t)=>errors.push([w,t]),W=
   if(!str(p.known))E("who","Say who they are in a sentence.");long(p.known,500,"Who they are");long(p.church,160,"Church or role");long(p.life,80,"Dates");
   if(!Array.isArray(p.tradition)||!p.tradition.some(str))E("who","Add at least one tradition (e.g. Baptist).");
   else if(p.tradition.length>5||p.tradition.some(t=>typeof t!=="string"||t.length>40))E("who","Use up to five short traditions.");
+  long(p.studied,200,"Studied at");if(p.books!==undefined&&(!Array.isArray(p.books)||p.books.length>10||p.books.some(b=>typeof b!=="string"||b.length>140)))E("who","List up to ten books, one on each line.");
   if(p.wiki&&!(link(p.wiki)&&/^https:\/\/[a-z-]+\.wikipedia\.org\/wiki\//.test(p.wiki)))E("who","The Wikipedia link doesn't look right.");
   if(p.beforeReformation&&!eras.includes("A"))E("who","Someone from before the Reformation needs \"Before 1900\" ticked.");
   if(p.family){if(!(ctx.families||[]).some(f=>f.id===p.family.id))E("who","That church family isn't in the app.");if(!STATUS[p.family.status])E("who","Say how they relate to that church family.")}

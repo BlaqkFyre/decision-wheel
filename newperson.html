@@ -33,10 +33,11 @@ details.t>summary::-webkit-details-marker{display:none}details.t>div{padding:0 1
 .box button.link{display:inline;min-height:0;padding:0;text-align:left;text-decoration:underline;color:inherit}
 ol{padding-left:22px}ol li{margin:6px 0}[hidden]{display:none!important}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#1F2933;color:#fff;padding:10px 16px;border-radius:10px;max-width:90vw}
+.m{display:block;width:100%;text-align:left;margin-top:8px}.m small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
 </style></head><body><main>
 <a href="index.html">‹ Decision Wheel</a>
 <h1>New person</h1>
-<p class="mut">Add someone with proof. For each view, copy their exact words and link the page. Leave a topic closed if you found nothing. Your draft is kept on this device.</p>
+<p class="mut">Start with a name and pick the right person. Then, for each view, copy their exact words and link the page. Leave a topic closed if you found nothing. Your draft is kept on this device.</p>
 <div id="swap"></div>
 <section id="who"></section>
 <h2>Their views</h2><p class="mut" id="count"></p>
@@ -53,6 +54,7 @@ ol{padding-left:22px}ol li{margin:6px 0}[hidden]{display:none!important}
 <script src="data/people.js?v=20261229v"></script>
 <script src="data/churches.js?v=20261229v"></script>
 <script src="data/newpeople.js?v=20261229v"></script>
+<script src="data/lookup.js?v=20261229v"></script>
 <script src="people/rules.js?v=20261229v"></script>
 <script>
 const R=PersonRules,KEY="decisionwheel_newperson",REPO="https://github.com/BlaqkFyre/decision-wheel",$=id=>document.getElementById(id);
@@ -67,16 +69,31 @@ let tt;const toast=m=>{const t=$("toast");t.textContent=m;t.hidden=false;clearTi
 // every control carries data-p, the path of the value it sets (e.g. views|Millennium|sources|0|quote)
 const at=(p,v)=>{const k=p.split("|"),l=k.pop();let o=D;for(const x of k)o=o[x];if(v===undefined)return o[l];if(v==="")delete o[l];else o[l]=v};
 let id=0;
-const field=(p,l,hint,type)=>{const v=at(p),i="f"+(++id);return `<label for="${i}">${l}${hint?` <span class="mut">${hint}</span>`:""}</label>`+(type==="area"?`<textarea id="${i}" data-p="${esc(p)}">${esc(v)}</textarea>`:`<input id="${i}" type="${type||"text"}" data-p="${esc(p)}" value="${esc(p==="tradition"?v.join(", "):v)}" autocomplete="off">`)};
+const field=(p,l,hint,type)=>{const v=at(p),i="f"+(++id);return `<label for="${i}">${l}${hint?` <span class="mut">${hint}</span>`:""}</label>`+(type==="area"?`<textarea id="${i}" data-p="${esc(p)}">${esc(p==="books"?(v||[]).join("\n"):v)}</textarea>`:`<input id="${i}" type="${type||"text"}" data-p="${esc(p)}" value="${esc(p==="tradition"?v.join(", "):v)}" autocomplete="off">`)};
 const pick=(p,l,O,multi)=>`<div class="lab">${l}</div><div class="row" role="group" aria-label="${esc(l.replace(/<[^>]+>/g,""))}">${Object.entries(O).map(([k,n])=>{const on=multi?at(p).includes(k):at(p)===k;return `<button type="button" data-pick="${esc(p)}" data-v="${k}"${multi?" data-multi":""} aria-pressed="${on}" class="${on?"on":""}">${n}</button>`}).join("")}</div>`;
 const tick=(p,l)=>`<label class="tick"><input type="checkbox" data-p="${esc(p)}"${at(p)?" checked":""}><span>${l}</span></label>`;
-function drawWho(){const f=D.family||{};$("who").innerHTML=`<h2>Who they are</h2>`+field("name","Full name")+pick("eras",'When they lived or taught <span class="mut">(tick all that fit)</span>',R.ERAS,true)
+// ---- find the person from just a name (data/lookup.js) ----
+let M=null,run=0; // M: {msg} or {people}
+const matchHTML=()=>!M?"":M.msg?`<div class="box">${M.msg}</div>`:`<div class="lab">Which one is it?</div>${M.people.map((p,i)=>`<button type="button" class="m" data-m="${i}"><b>${esc(p.name)}</b> ${esc([p.life,p.desc].filter(Boolean).join(" · "))}${p.extract?`<small>${esc(p.extract.slice(0,150))}${p.extract.length>150?"…":""}</small>`:p.ol&&p.ol.top?`<small>Best known: ${esc(p.ol.top)}</small>`:""}</button>`).join("")}<p class="mut">None of these? Fill in the details yourself.</p>`;
+const showM=m=>{M=m;$("match").innerHTML=matchHTML()};
+const inApp=n=>ctx.names.find(x=>R.key(x)===R.key(n));
+async function findThem(){const n=R.str(D.name);if(!n){showM({msg:"Type a name first."});return}const r=++run;showM({msg:"Searching Wikipedia, Wikidata and Open Library…"});
+  const x=await PersonLookup.find(n);if(r!==run)return;showM(x.people.length?{people:x.people}:{msg:x.failed?"The lookup sites couldn't be reached. Try again in a minute, or fill in the details yourself.":"No one found. Check the spelling, or fill in the details yourself."})}
+// only empty boxes are filled, so nothing already typed is lost
+function fill(name,f,wiki,books){const put=(k,v)=>{const now=D[k];if(v&&v.length&&(!now||!now.length))D[k]=v};
+  if(R.str(D.name).split(" ").length<2&&R.key(name).includes(R.key(D.name)))D.name=name;
+  put("life",f.life);put("eras",f.eras);put("known",f.known);put("church",f.church);put("tradition",f.trad);put("studied",f.studied);put("wiki",wiki&&wiki.url);put("books",(books||[]).map(b=>String(b[0]).replace(/[<>]/g,"").slice(0,140)));
+  if(f.old)D.beforeReformation=true;if(f.family&&!D.family&&CHURCHES.some(c=>c.id===f.family))D.family={id:f.family};
+  M={msg:`<b>Filled in what was found for ${esc(name)}.</b> Check it, because it comes from Wikipedia, Wikidata and Open Library.${f.family?" Say how they relate to the church family.":""}`}}
+async function choose(p){const dup=inApp(p.name);if(dup){showM({msg:`<b>${esc(dup)}</b> is already in the app.`});return}
+  const r=++run;showM({msg:`Filling in ${esc(p.name)}…`});const f=await PersonLookup.facts(p);if(r!==run)return;fill(p.name,f,p.wiki,f.books);drawWho();change()}
+function drawWho(){const f=D.family||{};$("who").innerHTML=`<h2>Who they are</h2>`+field("name","Name")+`<div class="row" style="margin-top:8px"><button type="button" class="main" data-do="find">Find them</button></div><div id="match" aria-live="polite">${matchHTML()}</div>`+pick("eras",'When they lived or taught <span class="mut">(tick all that fit)</span>',R.ERAS,true)
   +(D.eras.includes("A")?tick("beforeReformation","They lived before the Reformation (before 1517)"):"")
   +field("life","Dates","e.g. 1697–1771, or b. 1950")+field("known","Who they are","one or two sentences","area")+field("church","Church or role","e.g. Pastor of Grace Church, London")
   +field("tradition","Tradition","separate with commas, e.g. Baptist, Reformed")
   +`<label for="fam">Church family <span class="mut">(optional)</span></label><select id="fam"><option value="">Not sure</option>${CHURCHES.map(c=>`<option value="${c.id}"${c.id===f.id?" selected":""}>${esc(c.n)}</option>`).join("")}</select>`
   +(D.family?pick("family|status","How they relate to it",R.STATUS):"")
-  +field("wiki","Wikipedia link","optional","url")+pick("christian","Do they say they're a Christian?",{yes:"Yes",no:"No",unsure:"Not clear"})+`<p class="err" data-err="who"></p>`}
+  +field("studied","Studied at","optional")+field("books","Their books","optional, one on each line","area")+field("wiki","Wikipedia link","optional","url")+pick("christian","Do they say they're a Christian?",{yes:"Yes",no:"No",unsure:"Not clear"})+`<p class="err" data-err="who"></p>`}
 function srcHTML(t,v,i){const p=`views|${t}|sources|${i}|`,s=v.sources[i];return `<div class="src">${pick(p+"kind",v.sources.length>1?`Source ${i+1}`:"Source",R.KINDS)}`
   +field(p+"quote","Their exact words","copy and paste, 5 to 70 words. Use ... where you skip some","area")
   +field(p+"title","Title",s.kind==="book"?"book and publisher":"page name and website")+field(p+"url","Link",s.kind==="book"?"optional":"the page where the words appear","url")
@@ -103,32 +120,38 @@ const change=()=>{keep();mark()};
 const text=()=>{const o=JSON.parse(JSON.stringify(D));if(!o.eras.includes("A"))delete o.beforeReformation;return JSON.stringify(o,null,1)+"\n"},fname=()=>R.key(D.name)+".json";
 async function copy(){try{await navigator.clipboard.writeText(text());return true}catch(e){const a=document.createElement("textarea");a.value=text();document.body.appendChild(a);a.select();const ok=document.execCommand("copy");a.remove();return ok}}
 $("steps").innerHTML=["Press <b>Save to GitHub</b>. It copies the file and opens GitHub with the name filled in. Paste if the page is empty.","Press <b>Commit changes</b>, choose <b>Create a new branch</b>, then <b>Create pull request</b>.","In a minute or two a comment lists every quote as found or not found. If all is well, press <b>Merge</b> and they appear in the app."].map(x=>`<li>${x}</li>`).join("");
-document.addEventListener("input",e=>{const p=e.target.dataset.p;if(!p)return;at(p,e.target.type==="checkbox"?e.target.checked||"":p==="tradition"?e.target.value.split(",").map(x=>x.trim()).filter(Boolean):e.target.value);change()});
+document.addEventListener("input",e=>{const p=e.target.dataset.p;if(!p)return;at(p,e.target.type==="checkbox"?e.target.checked||"":p==="tradition"||p==="books"?e.target.value.split(p==="books"?"\n":",").map(x=>x.trim()).filter(Boolean):e.target.value);change()});
 document.addEventListener("change",e=>{if(e.target.id==="fam"){if(e.target.value)D.family={status:"m",...D.family,id:e.target.value};else delete D.family;drawWho();$("fam").focus();change()}
   if(e.target.id==="file"&&e.target.files[0])e.target.files[0].text().then(x=>{let o;try{o=JSON.parse(x)}catch(_){}
     if(!o||typeof o.name!=="string"||!o.views||typeof o.views!=="object"||!Object.values(o.views).every(v=>v&&Array.isArray(v.sources))||!["eras","tradition"].every(k=>Array.isArray(o[k]))){toast("That isn't a person file.");return}
-    if(D.name&&!confirm(`Replace your draft for ${D.name}?`))return;D=Object.assign(blank(),o);tried=false;draw()}).finally(()=>e.target.value="")});
+    if(D.name&&!confirm(`Replace your draft for ${D.name}?`))return;D=Object.assign(blank(),o);M=null;run++;tried=false;draw()}).finally(()=>e.target.value="")});
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.dataset.p==="name")findThem()});
 document.addEventListener("toggle",e=>{if(e.target.matches("details.t"))openT[e.target.open?"add":"delete"](e.target.dataset.t)},true);
 document.addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset,T=TOPICS.find(x=>x.name===d.t),again=sel=>{const n=document.querySelector(sel);if(n)n.focus({preventScroll:true})};
   if(d.pick){const p=d.pick;if("multi"in d){const a=at(p);at(p,a.includes(d.v)?a.filter(x=>x!==d.v):[...a,d.v])}else at(p,d.v);
     if(p.startsWith("views|"))drawTopic(TOPICS.find(x=>x.name===p.split("|")[1]));else drawWho();change();again(`[data-pick="${CSS.escape(p)}"][data-v="${d.v}"]`);return}
   if(d.view){const v=D.views[d.t]||{sources:[]};delete v.pick;delete v.blank;v[d.view]=d.v;if(d.view==="pick"&&!v.sources.length)v.sources=[newSrc()];
     if(d.view==="blank"){delete v.basis;v.sources=v.sources.filter(s=>s.quote||s.url||s.title)}D.views[d.t]=v;drawTopic(T);change();again(`[data-t="${CSS.escape(d.t)}"][data-v="${CSS.escape(d.v)}"]`);return}
+  if(d.do==="find"){findThem();return}
+  if(d.m){choose(M.people[+d.m]);return}
   if(d.go){openT.add(d.go);const el=document.querySelector(`details[data-t="${CSS.escape(d.go)}"]`);el.open=true;el.scrollIntoView({block:"start"});el.firstElementChild.focus();return}
   if(d.do==="addsrc"){D.views[d.t].sources.push(newSrc());drawTopic(T);change()}
   if(d.do==="delsrc"){D.views[d.t].sources.splice(+d.i,1);drawTopic(T);change()}
   if(d.do==="drop"){delete D.views[d.t];drawTopic(T);change()}
   if(d.do==="open")$("file").click();
-  if(d.do==="clear"&&confirm("Clear the whole form? This can't be undone.")){D=blank();tried=false;openT.clear();draw();scrollTo(0,0)}
+  if(d.do==="clear"&&confirm("Clear the whole form? This can't be undone.")){D=blank();M=null;run++;tried=false;openT.clear();draw();scrollTo(0,0)}
   if(["github","copy","download"].includes(d.do)){tried=true;if(mark().errors.length){$("result").scrollIntoView({block:"center"});return}
     if(d.do==="download"){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text()],{type:"application/json"}));a.download=fname();a.click();toast(`Downloaded ${fname()}`);return}
     if(d.do==="copy"){toast(await copy()?"Copied":"Couldn't copy. Use Download instead.");return}
     const v=encodeURIComponent(text()),u=`${REPO}/new/main?filename=people/${encodeURIComponent(fname())}`,short=v.length<6000;copy();window.open(short?u+"&value="+v:u,"_blank","noopener");toast(short?"Opened GitHub":"Copied. Paste it into the page that opened.")}});
 function draw(){drawWho();drawViews();change()}
 draw();
-// opened from the research queue with a name
+// opened from the research queue with a name: use the facts already saved there
 let want="";try{want=decodeURIComponent(location.hash.slice(1)).slice(0,80)}catch(e){}
-if(want&&R.key(want)!==R.key(D.name)){if(!D.name&&!Object.keys(D.views).length){D.name=want;draw()}
+function begin(){D=blank();D.name=want;M=null;run++;openT.clear();tried=false;$("swap").innerHTML="";
+  let q=[];try{q=JSON.parse(localStorage.getItem("decisionwheel_added_v1"))||[]}catch(e){}
+  const a=Array.isArray(q)&&q.find(x=>x&&!x.removed&&x.facts&&R.key(x.name)===R.key(want));if(a)fill(a.name,a.facts,a.wiki,a.books);draw()}
+if(want&&R.key(want)!==R.key(D.name)){if(!D.name&&!Object.keys(D.views).length)begin();
   else{$("swap").innerHTML=`<div class="box">You have a draft for <b>${esc(D.name||"someone")}</b>.<div class="row" style="margin-top:8px"><button type="button" id="sw">Start ${esc(want)} instead</button><button type="button" id="sk">Keep this draft</button></div></div>`;
-    $("sk").onclick=()=>$("swap").innerHTML="";$("sw").onclick=()=>{D=blank();D.name=want;openT.clear();tried=false;$("swap").innerHTML="";draw()}}}
+    $("sk").onclick=()=>$("swap").innerHTML="";$("sw").onclick=begin}}
 </script></body></html>

@@ -111,9 +111,16 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `483ed9b` | Keller on Baptism and the Supper left blank | Both rested only on his church (PCA). Data version `20261229s`. |
 | 2026-12-29 | `5aa8238` | Topic verse lists checked against sources | 46 verse entries with no support for that view removed, 30 sourced ones added; topic intros checked, no change needed. Data version `20261229t`. |
 | 2026-12-29 | `7410f2e` | New person form with an automatic quote check | New page (newperson.html) for adding someone with exact quotes and links; a free GitHub check opens each link, confirms the words are there, and builds the app's data. The app also reads people added this way. No one added yet |
-| 2026-12-29 | (next) | Eight more placements for historic people | Placed: Darby (Missions), Augustine and Origen (Women), Jerome (Gifts, Creation), Aquinas (Revelation, Israel), MacDonald (Supper). All but Darby's are inferred |
+| 2026-12-29 | `185ef60` | Eight more placements for historic people | Placed: Darby (Missions), Augustine and Origen (Women), Jerome (Gifts, Creation), Aquinas (Revelation, Israel), MacDonald (Supper). All but Darby's are inferred |
+| 2026-12-29 | (next) | Add a person from just a name | Type a name, pick the right person from the matches, and dates, church, schools and books are filled in, in both Add a person and the New person form |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Add a person from just a name
+- **data/lookup.js** (new): searches Wikipedia, Wikidata and Open Library, lists up to six people, then gathers base facts for the one picked. Free, no AI, no account.
+- **Add a person**: one list of matches with dates and a description. Picking one saves a fuller profile to the research queue. Older entries get a "Fill in profile" button.
+- **New person form**: a Find them button does the same and fills only empty boxes. New optional boxes: Studied at, Their books. Someone picked in the queue arrives with their facts filled in.
+- Base facts only say who someone is. Views still need a quote and a link.
 
 ### 2026-12-29: Eight more placements for historic people
 - **Placed from their own words**: Darby, Missions: Exclusivism.
