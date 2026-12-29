@@ -705,5 +705,23 @@ Rule: tied by name to a teaching a church council condemned. Not used for views 
 - **McLaughlin removed (29 Dec 2026, Luke's choice)**: now Not found yet on this topic.
 - **Still open**: Athas and McLaughlin have no statement of their own on church office. Chandler's 2017 sermon PDF and McLaughlin's podcast episode on women preaching (she hosts two guests who differ) weren't opened.
 
+## Source links for Election (29 Dec 2026)
+14 placements given their own links; none moved.
+- **Arnold Fruchtenbaum**: The saved 'have been unconditionally elected to salvation in eternity past' and 'irresistibly called by the Holy Spirit'. https://ariel.org/about/doctrinal-statement/
+- **Chuck Smith**: (inferred) Closest fit only: 'We're neither Five Point Calvinists, nor are we Arminians.' He rejects the view 'that God has ordained some to be saved and some to be lost', and says God 'chose me because of his foreknowledge'. https://calvarychapelmagazine.org/articles/pastor-chuck-smith-rerelease https://www.sermonindex.net/speakers/chuck-smith/through-the-bible-romans-9-10/
+- **Chuck Swindoll**: (inferred) The summary of his Romans 9 sermon speaks of 'God's sovereign choice and irresistible grace'. The next one stresses 'our freedom to accept or reject God's offer'. No label of his own was found. https://insight.org/broadcasts/message/straight-talk-about-predestination https://insight.org/broadcasts/message/straight-talk-about-responsibility
+- **Clark Pinnock**: Moved away from Calvinism: he came to see election as 'conditional and based on the human response to faith' (Daniel Strange's summary). He edited The Grace of God, the Will of Man: A Case for Arminianism. https://gospelstudies.org.uk/biblicalstudies/pdf/eq/1999-4_311.pdf https://en.wikipedia.org/wiki/Clark_Pinnock
+- **Eitan Bar**: (inferred) 'Romans 9 does not teach Calvinistic predestination.' 'God chose to save, or bless, those who put their faith in Christ.' He doesn't call himself Arminian here. https://eitan.bar/articles/romans-9-unconditional-election-predestination/ https://eitan.bar/articles/acts-13-48-calvinism-predestination/
+- **John Calvin**: 'Some are preordained to eternal life, others to eternal damnation.' https://ccel.org/ccel/calvin/institutes/institutes.v.xxii.html
+- **John Gill**: On election, 'faith is not the cause, but the sure and certain fruit and effect of it'. It is 'of pure free grace, unmixed and unmerited'. https://ccel.org/ccel/gill/doctrinal/doctrinal.iii.ii.html
+- **Kevin DeYoung**: God 'determined who would be saved'. 'This choice was not based on foreseen faith' but 'on his own good will and purposes'. https://www.crossway.org/articles/podcast-calvinism-101-kevin-deyoung/
+- **Matt Chandler**: His church's statement of faith: 'Before the foundation of the world, God elected His people', and 'faith is a gift of grace'. Wikipedia calls his view of salvation Calvinistic. https://www.thevillagechurch.net/our-beliefs/statement-of-faith https://en.wikipedia.org/wiki/Matt_Chandler_(pastor)
+- **Origen**: (inferred) Defends free will: 'it is our own doing whether we live rightly or not'. He answers those who say 'that salvation is not in our own power'. He lived long before Arminius. https://www.newadvent.org/fathers/04123.htm
+- **Rick Warren**: Asked by John Piper if he embraces unconditional election: 'Yes, I do. Of course I do.' He also holds to human choice, and says trying to understand God is 'like an ant trying to understand the Internet'. https://www.christianpost.com/news/transcript-john-piper-rick-warren-on-doctrine-purpose-driven-life.html?page=3
+- **Sam Storms**: 'I am a Calvinist (all five points, by the way).' https://www.samstorms.org/all-articles/post/whats-your-theology
+- **Steve Gregg**: (inferred) 'I was never a Calvinist in my beliefs.' His lectures argue against unconditional election. He doesn't call himself Arminian here. https://www.thenarrowpath.com/biography.php https://opentheo.org/i/5467369947627944207/challenges-to-uncondtional-election-part-1
+- **Tim Keller**: 'Those who freely come to God are those whom God has freely chosen'. He says this is 'clearly taught in God's Word'. https://www.thegospelcoalition.org/article/3-objections-to-the-doctrine-of-election/
+- **Not used**: a 2009 Leadership interview where a search result quotes Chandler as "unapologetically Reformed" (page not reachable). Gregg's OpenTheo page only gave a machine-made summary of the talk.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.
