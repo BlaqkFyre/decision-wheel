@@ -49,7 +49,7 @@ const PEOPLE=[
  {name:"Tim Keller",modern:true,trad:["Presbyterian (PCA)"],on:false,church:"Redeemer Presbyterian, NYC (PCA)",src:"The Reason for God (2008); Wikipedia",v:V(
   [null,"Did not tie his teaching to a millennial system; stressed shared truths over timelines."],null,null,null,null,null,
   [0,"Hell is real and unending — 'one's freely chosen path going on forever' (The Reason for God)."],null,null,
-  [0,"Identified with Calvinist theology."],null,[1,"PCA minister; the PCA practises infant baptism (inferred from denomination)."])},
+  [0,"Identified with Calvinist theology."],null,null)},
  {name:"Sam Storms",modern:true,trad:["Reformed charismatic"],on:false,church:"Bridgeway Church, Oklahoma City",src:"Kingdom Come: The Amillennial Alternative (2013)",v:V(
   [1,"Amillennial: the millennium is the present church age (Kingdom Come)."],[2,"Abandoned his earlier pre-trib view; holds one return of Christ."],null,
   [2,"'Only one people of God, the Church, comprised of Jews and believing Gentiles.'"],null,null,null,null,null,
@@ -140,7 +140,7 @@ const VER={
  "Chuck Smith":{0:2,1:2,6:1,10:2,11:2},"John MacArthur":{8:1},"Darrell Bock":{0:1,1:1,2:1,3:1,5:1},"J.N. Darby":{9:1,11:1},
  "Wayne Grudem":{0:1,1:1,2:1,3:1},"John Piper":{0:2,1:2},"Jack Hayford":{1:1},"N.T. Wright":{6:1},"John Stott":{6:2},
  "R.C. Sproul":{0:1,2:1,4:1,5:1},
- "Tim Keller":{0:1,6:1,9:1,11:1},"Sam Storms":{0:2,1:1,3:2,9:2,10:1,11:1},"Matt Chandler":{9:2,10:2},
+ "Tim Keller":{0:1,6:1,9:1},"Sam Storms":{0:2,1:1,3:2,9:2,10:1,11:1},"Matt Chandler":{9:2,10:2},
  "David Jeremiah":{0:1,1:2,2:1,3:1},"Greg Laurie":{0:1,1:3,2:1,5:1},"Amir Tsarfati":{0:1,1:2,2:1,3:2,5:1}};
 const LINKS={
  "Tim Keller":[["Wikipedia","https://en.wikipedia.org/wiki/Tim_Keller_(pastor)"],["Perriman on Keller and hell","https://www.postost.net/2014/10/tim-keller-gets-lot-right-gets-hell-badly-wrong"]],
@@ -163,7 +163,7 @@ const NEWV={
  "John Stott":[[2,"'The most Christian stance is to remain agnostic' — optimistic agnosticism."],null,null,null,null],
  "N.T. Wright":[null,null,null,[2,"Supported women bishops; argues equality in role 'but not identity'."],null],
  "R.C. Sproul":[null,[1],[null,"Held to six days but said 'I don't know how old the earth is'."],[0],[1]],
- "Tim Keller":[null,null,[null,"Evolution 'neither ruled in nor ruled out' at Redeemer."],[0,"Complementarian (Wikipedia)."],[1]],
+ "Tim Keller":[null,null,[null,"Evolution 'neither ruled in nor ruled out' at Redeemer."],[0,"Complementarian (Wikipedia)."],null],
  "Sam Storms":[null,[1],null,[1,"'A complementarian case for women as pastors': elders male, women may serve as pastors."],null],
  "Matt Chandler":[null,[1],null,[0,"Taught 'the complementary roles of men and women'; Village Church elders are men."],null]
 };
