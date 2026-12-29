@@ -156,7 +156,7 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Source links beside the 16 Women in ministry placements (29 Dec 2026)
 - [x] McLaughlin on Women in ministry left blank: her article is only about marriage (29 Dec 2026)
 - [x] Source links beside the 14 Election placements (29 Dec 2026)
-- [ ] Chuck Smith on Election: keep Arminian (inferred) or show "No single view"? He says he is neither Calvinist nor Arminian
+- [x] Chuck Smith on Election: now "No single view", his own words (Luke, 29 Dec 2026)
 - [x] Source links beside the 14 Revelation placements (29 Dec 2026)
 - [x] Source links beside the 14 Final judgment placements (29 Dec 2026)
 - [x] Source links beside the 13 Israel placements (29 Dec 2026)
@@ -169,7 +169,8 @@ Use case: in a shop, scan or type a book or author, get a quick report, saved fo
 - [x] Source links beside the 6 New creation placements (29 Dec 2026)
 - [x] Source links beside the 6 Missions placements (29 Dec 2026)
 - [x] Source links beside the 3 Creation placements (29 Dec 2026)
-- [ ] Pinnock on Baptism: keep Believer's (inferred) or leave blank? Flame of Love weighs both sides
+- [x] Pinnock on Baptism: now "No single view" (Luke, 29 Dec 2026)
+- [x] Church-only guesses left blank: Adeyemo on Gifts; Athas, Skarsaune and Bruce on the Supper (Luke, 29 Dec 2026)
 - [ ] Keathley: check Security against his book (chapter 6) and look for his other topics
 - [x] Source links beside the 20 Atonement placements (28 Dec 2026)
 - [ ] George MacDonald on the Atonement: Victory & restoration (inferred) or Moral influence? He refused to offer a theory

@@ -880,5 +880,9 @@ Each quote was matched to a linked page, unless noted here.
 - **John MacArthur**: https://gracechurch.org/about/doctrinal-statement ; https://en.wikipedia.org/wiki/John_MacArthur_(American_pastor)
 - Quotes from Internet Archive books (Grudem, Pinnock, Lewis, Chuck Smith) were checked with its search-inside tool, as short passages.
 
+## Luke's choices (29 Dec 2026)
+- **No single view**: Chuck Smith on Election, Clark Pinnock on Baptism. Same quotes and links as before.
+- **Not found yet**: Tokunboh Adeyemo on Gifts; George Athas, Oskar Skarsaune and F.F. Bruce on the Lord's Supper. These rested on church background alone.
+
 ## Why topics are blank (stage 1, 27 Dec 2026)
 Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are listed there with a note; anything else blank is "Not found yet". Rapture timing is Not applicable for the pre-1830 figures who are blank on it. Gill keeps his inferred placement.

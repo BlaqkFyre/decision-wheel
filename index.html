@@ -523,12 +523,12 @@ html[data-nav=new] .pg .topt{border:1px solid var(--line)!important;border-radiu
 <div class="hint" id="hint">Hover or tap a topic for details · thicker teal spokes = stronger conviction.</div>
 <div id="s"></div>
 <div id="tip"></div>
-<script src="data/topics.js?v=20261229o"></script>
-<script src="data/people.js?v=20261229o"></script>
-<script src="data/research.js?v=20261229o"></script>
-<script src="data/reading.js?v=20261229o"></script>
-<script src="data/churches.js?v=20261229o"></script>
-<script src="data/scholars.js?v=20261229o"></script>
+<script src="data/topics.js?v=20261229p"></script>
+<script src="data/people.js?v=20261229p"></script>
+<script src="data/research.js?v=20261229p"></script>
+<script src="data/reading.js?v=20261229p"></script>
+<script src="data/churches.js?v=20261229p"></script>
+<script src="data/scholars.js?v=20261229p"></script>
 <script>
 // Data (topics, people, research, reading list, churches) lives in data/*.js, loaded just above.
 if(typeof TOPICS==="undefined"||typeof PEOPLE==="undefined"||typeof BLANKS==="undefined"||typeof READ==="undefined"||typeof CHURCHES==="undefined"){document.body.insertAdjacentHTML("afterbegin",'<p style="padding:16px;font:16px system-ui">The Decision Wheel data files (data/*.js) did not load. Keep the data folder next to index.html, then reload.</p>');throw new Error("Decision Wheel: data files missing")}
@@ -715,7 +715,7 @@ const inf=(P,i)=>!P.user&&!!P.v[i]&&P.v[i].c!=null&&/^\(inferred\)/i.test(P.v[i]
 const note=(P,i)=>P.user?"":((P.v[i]&&P.v[i].n)||"");
 // why a topic is blank (BLANKS in data/research.js); a blank not listed there is "Not found yet". Survey users' blanks are simply not answered
 const BLK={held:"No single view",na:"Not applicable",nf:"Not found yet",un:"Not answered"},BLK_SHORT={held:"No single view",na:"N/A",nf:"—",un:"—"};
-const blk=(P,i)=>{if(choice(P,i)!=null)return null;if(P.user||P.self)return {k:"un",n:""};const b=(BLANKS[P.name]||{})[i];return {k:b?b[0]:"nf",n:(b&&b[1])||note(P,i)}};
+const blk=(P,i)=>{if(choice(P,i)!=null)return null;if(P.user||P.self)return {k:"un",n:""};const b=(BLANKS[P.name]||{})[i];return {k:b?b[0]:"nf",n:(b&&b[1])||note(P,i),s:b&&b[2]||[]}};
 const alsoOf=(P,i)=>((P.also||{})[i]||[]).filter(k=>k!==choice(P,i));
 const convOf=(P,i)=>P.user?(P.conv||{})[i]:undefined;
 const ver=(P,i)=>P.user?null:((VER[P.name]||{})[i]||0);
@@ -1241,7 +1241,7 @@ function tabBios(vis){const nn=newNav(),vs=nn&&bioSet==="sch"?`<div class="nbar"
     const sub=`${esc(B.life||(P.user?"Survey user":""))} ${erasOf(P).map(x=>`<span class="etag e${x}">${ERA_SHORT[x]}</span>`).join("")} · ${esc(F.n)}${P.church?" · "+esc(P.church):""}${heresyTag(B)}`;
     const list=(arr)=>(Array.isArray(arr)?arr:[[String(arr),""]]).map(conLine).join("");
     const chs=churchesOf(P),bl=P.user||P.self?[]:TOPICS.map((T,i)=>({i,b:blk(P,i)})).filter(x=>x.b),noted=bl.filter(x=>x.b.n),plain=bl.filter(x=>!x.b.n);
-    const blanksHtml=bl.length?`<details class="ro blanks"><summary><b>Topics with no option (${bl.length})</b></summary>${noted.map(({i,b})=>`<div><b>${esc(TSHORT[i])}</b> · <i>${BLK[b.k]}</i>: ${esc(b.n)}</div>`).join("")}${["held","na","nf"].map(k=>{const l=plain.filter(x=>x.b.k===k);return l.length?`<div><i>${BLK[k]}</i>: ${l.map(x=>esc(TSHORT[x.i])).join(", ")}</div>`:""}).join("")}</details>`:"";
+    const blanksHtml=bl.length?`<details class="ro blanks"><summary><b>Topics with no option (${bl.length})</b></summary>${noted.map(({i,b})=>`<div><b>${esc(TSHORT[i])}</b> · <i>${BLK[b.k]}</i>: ${esc(b.n)}${(b.s||[]).map(([t,u])=>` <a href="${esc(u)}" target="_blank" rel="noopener" class="blink us" title="${esc(t)}">source</a>`).join("")}</div>`).join("")}${["held","na","nf"].map(k=>{const l=plain.filter(x=>x.b.k===k);return l.length?`<div><i>${BLK[k]}</i>: ${l.map(x=>esc(TSHORT[x.i])).join(", ")}</div>`:""}).join("")}</details>`:"";
     const body=`${B.known?`<div class="ro"><b>Known for</b><div>${esc(B.known)}</div></div>`:""}
       ${chs.length?`<div class="ro"><b>Churches &amp; groups</b><div>${chs.map(x=>`<button class="tag chlink" data-goto="church:${x.ci}" title="${esc(x.note||"")}">${esc(CHURCHES[x.ci].n)}${x.br?" › "+esc(x.br):""} <span class="rtag cs${x.s}">${CH_STATUS[x.s]}</span></button>`).join("")}</div></div>`:""}
       ${B.spec?`<div class="ro bspec"><b>Speciality</b><div>${esc(B.spec)}</div></div>`:""}
@@ -1493,7 +1493,7 @@ document.getElementById("selset").onchange=e=>{wset=e.target.value;draw()};
 document.getElementById("selowner").onchange=e=>{owner=PEOPLE[+e.target.value];draw()};
 // ---- the new layout's Compare: two people side by side, topic by topic ----
 let pairF="all";const pairOpen=new Set();
-function viewText(P,i){const k=choice(P,i),b=blk(P,i),O=optsFor(P,i),al=alsoOf(P,i),cv=convOf(P,i),nt=k==null?b.n:note(P,i),v=ver(P,i),src=k!=null&&((P.v[i]||{}).s||[]).filter(x=>x&&x[1])||[];
+function viewText(P,i){const k=choice(P,i),b=blk(P,i),O=optsFor(P,i),al=alsoOf(P,i),cv=convOf(P,i),nt=k==null?b.n:note(P,i),v=ver(P,i),src=((k!=null?(P.v[i]||{}).s:b.s)||[]).filter(x=>x&&x[1]);
   return `${k==null?`<p><b>${BLK[b.k]}</b></p>`:`<p><b>${esc(O[k].n)}</b>${inf(P,i)?" (worked out from their wider teaching or church)":""}</p><p>${esc(O[k].d)}</p>`}${nt?`<p class="q">${esc(nt.replace(/^\(inferred\)\s*/i,""))}</p>`:""}${al.length?`<p>Also partly holds: ${al.map(x=>esc(O[x].n)).join(", ")}</p>`:""}${cv&&k!=null?`<p class="q">${cv} out of 5 sure</p>`:""}${src.length?`<p class="vsrc">${src.length>1?"Sources":"Source"}: ${src.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("; ")}</p>`:k!=null&&!P.user?`<p class="q">${v>=2?"2 or more sources":v?"1 source":"Well known, but not yet source-checked"}</p>`:""}`}
 // ================= a page for each person and each topic (new layout). Every link to a bio or topic card lands here: see toPage =================
 let pgP=0,pgT=0,pgMove=false;

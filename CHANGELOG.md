@@ -104,9 +104,17 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `4ad70d3` | Source links for After death | Links and rechecked notes for 7 people; no placements changed. Data version `20261229l`. |
 | 2026-12-29 | `873314e` | Source links for New creation | Links and rechecked notes for 6 people; no placements changed. Data version `20261229m`. |
 | 2026-12-29 | `97ff134` | Source links for Missions | Links and rechecked notes for 6 people; no placements changed. Data version `20261229n`. |
-| 2026-12-29 | (next) | Source links for Creation | Links and rechecked notes for 3 people; no placements changed. Data version `20261229o`. |
+| 2026-12-29 | `60ade5e` | Source links for Creation | Links and rechecked notes for 3 people; no placements changed. Data version `20261229o`. |
+| 2026-12-29 | (next) | Two people to No single view, four left blank | Chuck Smith on Election and Pinnock on Baptism now show "No single view". Four church-only guesses removed. "No single view" entries can now show source links. Data version `20261229p`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-29: Two people to No single view, four left blank
+All chosen by Luke.
+- **Chuck Smith**: Election changed from Arminian (inferred) to No single view.
+- **Clark Pinnock**: Baptism changed from Believer's baptism (inferred) to No single view.
+- **Tokunboh Adeyemo**: Spiritual gifts changed from Continuationist (inferred) to Not found yet.
+- **George Athas, Oskar Skarsaune, F.F. Bruce**: Lord's Supper changed from an inferred view to Not found yet. Their placements rested on church background alone.
 
 ### 2026-12-29: Source links for Creation
 - Links and rechecked notes for C.S. Lewis, John Gill, John MacArthur.
