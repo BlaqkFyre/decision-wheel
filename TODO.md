@@ -38,6 +38,7 @@ Old copies in Downloads (`decision_wheel.html`, `decision_wheel_TODO.md`) are no
   - [ ] Tidy the matches: merge the same person listed twice, and hide people who only share a surname (Johnny Carson, Brad Bird)
   - [ ] Tidy the suggestions: list each school once, leave out foreign-language editions and other people's books ("Iskandar" was offered for Bird)
   - [ ] Use the first line of the Wikipedia article for role and church hints, still to be confirmed (it said Bird is an Anglican priest, but the form offered only "Theologian")
+  - [ ] When a site blocks GitHub's checker (Substack, Blogspot), say so in the form when the link is added, and ask for the "I saw these words" tick then
   - [ ] Extra reminders: check who wrote a post on a shared blog, use the newest statement if they changed their mind, and don't use subscriber-only posts you can't read in full
 - [ ] Try it once for real on GitHub: save a person from the form, read the check's comment, merge
 

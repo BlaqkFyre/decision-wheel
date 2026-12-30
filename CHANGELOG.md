@@ -118,9 +118,13 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `5d8315a` | Mark L. Strauss researched, and ideas for the form | Mark L. Strauss: After death and New creation added, Final judgment and Election marked "no single view", Atonement better sourced |
 | 2026-12-29 | `06b440c` | New person form: where to look, shared sources and adding more views | No people or views changed |
 | 2026-12-29 | `6b44537` | New person form: searched but not found, a second page and same-name warnings | Mark L. Strauss: notes on where the 12 blank topics were searched, and Bethel's staff page added |
-| 2026-12-30 | (next) | Five people added: Pawson, Carson, Bird, Keener and Beale | People added: David Pawson, D. A. Carson, Michael F. Bird, Craig S. Keener, G. K. Beale. TODO: ideas for the form from trying it on all five |
+| 2026-12-30 | `cd15c5a` | Five people added: Pawson, Carson, Bird, Keener and Beale | People added: David Pawson, D. A. Carson, Michael F. Bird, Craig S. Keener, G. K. Beale. TODO: ideas for the form from trying it on all five |
+| 2026-12-30 | (next) | Mark sources GitHub can't open as seen | Michael F. Bird, Craig S. Keener, G. K. Beale: 15 sources marked as seen. No views changed |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-30: Mark sources GitHub can't open as seen
+- Substack, Christian Post, Blogspot and Things Above block GitHub's checker, so its check of the five new people failed even though the words are there. Claude opened all 15 on 30 Dec and found the quotes, so they're now marked as seen. No views or quotes changed.
 
 ### 2026-12-30: Five people added: Pawson, Carson, Bird, Keener and Beale
 Each view has a quote and link, and the checker confirmed the words are on the page. Anything not found says where it was looked for.
