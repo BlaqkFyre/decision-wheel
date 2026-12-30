@@ -12,6 +12,8 @@ const key=n=>str(n).normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase
 const link=u=>{try{const x=new URL(u);return !/["\s]/.test(u)&&/^https?:$/.test(x.protocol)&&/\.[a-z][a-z0-9-]*$/i.test(x.hostname)&&!x.username&&!x.password?x:null}catch(e){return null}};
 const NOT_SOURCE=/(^|\.)(chatgpt\.com|openai\.com|claude\.ai|gemini\.google\.com|perplexity\.ai|copilot\.microsoft\.com|bing\.com|duckduckgo\.com)$/;
 const isSearch=x=>NOT_SOURCE.test(x.hostname)||/(^|\.)google\.[a-z.]+$/.test(x.hostname)&&x.pathname.startsWith("/search");
+// sites that turn GitHub's checker away, so someone has to look at the page and tick that they did
+const BLOCKED=/(^|\.)(substack\.com|blogspot\.com|christianpost\.com|thingsabove\.us)$/,blocked=u=>{const x=link(str(u));return !!x&&BLOCKED.test(x.hostname)};
 function check(p,ctx){const errors=[],warnings=[],E=(w,t)=>errors.push([w,t]),W=(w,t)=>warnings.push([w,t]);
   if(!p||typeof p!=="object"||Array.isArray(p)){E("who","This isn't a person file.");return {errors,warnings}}
   if(/[<>]/.test(JSON.stringify(p)))E("who","Remove any < or > signs from the text.");
@@ -30,6 +32,7 @@ function check(p,ctx){const errors=[],warnings=[],E=(w,t)=>errors.push([w,t]),W=
   const ab=str(p.about)?link(str(p.about)):null;if(!ab)E("who","Add a link to their own page (their website, church or school).");
   else if(/(^|\.)(wikipedia|wikidata|wikimedia)\.org$/.test(ab.hostname))E("who","Wikipedia is only a cross-check. Link their own page, or their church's or school's.");
   else if(isSearch(ab))E("who","That's a search or AI chat page. Link their own page.");
+  else if(blocked(p.about)&&p.aboutSeen!==true)E("who","GitHub can't open their page's site. Look at it yourself, then tick \"This page says who they are\".");
   if(str(p.about2)){const a2=link(str(p.about2));if(!a2)E("who","The second page's link doesn't look right. Start with https://");
     else if(/(^|\.)(wikipedia|wikidata|wikimedia)\.org$/.test(a2.hostname)||isSearch(a2))E("who","The second page can't be Wikipedia, a search or an AI chat.");
     else if(ab&&a2.href===ab.href)E("who","The second page is the same as the first.")}
@@ -52,7 +55,8 @@ function check(p,ctx){const errors=[],warnings=[],E=(w,t)=>errors.push([w,t]),W=
       if(s.kind!=="book"||str(s.url)){if(!u)E(t,n+"add the full link, starting with https://");else{
         if(isSearch(u))E(t,n+"that's a search or AI chat page. Link the page where the words appear.");
         else if(/(^|\.)wikipedia\.org$/.test(u.hostname))E(t,n+"Wikipedia can't be a source. Link the page it quotes.");
-        if(seen.has(u.href))E(t,n+"the same link is used twice.");seen.add(u.href)}}
+        if(seen.has(u.href))E(t,n+"the same link is used twice.");seen.add(u.href);
+        if(s.kind==="web"&&blocked(s.url)&&s.seen!==true)E(t,n+"GitHub can't open this site. Check the words are on the page, then tick \"I saw these words on the page\".")}}
       if(s.kind!=="web"){if(!str(s.where))E(t,n+(s.kind==="book"?"add the page number or chapter.":"add the time in the recording (e.g. 12:40)."));
         if(s.seen!==true)E(t,n+"tick that you checked the words yourself. This kind can't be checked automatically.")}})});
   if(!placed)E("who","Add at least one view with a source.");else if(placed<3)W("who",`Only ${placed} view${placed>1?"s":""}. People on the wheel usually need three or more.`);
@@ -61,5 +65,5 @@ function check(p,ctx){const errors=[],warnings=[],E=(w,t)=>errors.push([w,t]),W=
 function note(v){const q=str(((v.sources||[])[0]||{}).quote).replace(/^["'“‘]+|["'”’]+$/g,""),n=str(v.note);
   if(v.blank)return [n,q&&`'${q}'`].filter(Boolean).join(" ");
   return (v.basis==="signed"?"(inferred) From a statement of faith they wrote or signed: ":v.basis==="others"?"As others describe it: ":"")+`'${q}'`+(n?(/[.!?…]$/.test(q)?" ":". ")+n:"")}
-g.PersonRules={ERAS,BASIS,BLANK,KINDS,STATUS,str,words,key,link,check,note};
+g.PersonRules={blocked,ERAS,BASIS,BLANK,KINDS,STATUS,str,words,key,link,check,note};
 })(globalThis);

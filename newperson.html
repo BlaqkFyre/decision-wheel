@@ -45,12 +45,12 @@ ol{padding-left:22px}ol li{margin:6px 0}[hidden]{display:none!important}
 <div id="again"></div>
 <section id="who"></section>
 <h2>Where to look</h2>
-<p class="mut">Start with interviews: people often say where they stand when someone asks them. Check it's the right person, and their own view, not them explaining someone else's. Each button opens a Google search in a new tab.</p>
+<p class="mut">Start with a statement of faith or an interview: one good page can cover several topics. Check it's the right person, and their own view, not them explaining someone else's. Each button opens a Google search in a new tab.</p>
 <div class="links" id="look"></div>
 <h2>One source, several topics</h2>
 <p class="mut">Found a page that covers more than one topic? Add it once here.</p>
 <div id="shared"></div>
-<h2>Their views</h2><p class="mut" id="count"></p>
+<h2>Their views</h2><p class="mut" id="count"></p><p class="mut">If they've changed their mind, use the newest. On a blog with several writers, check who wrote the post. Don't use a post you can only read part of.</p>
 <section id="views"></section>
 <h2>Check and save</h2>
 <div id="result" aria-live="polite"></div>
@@ -60,12 +60,12 @@ ol{padding-left:22px}ol li{margin:6px 0}[hidden]{display:none!important}
 <div class="row"><button type="button" data-do="open">Open a saved file</button><button type="button" data-do="clear">Start again</button></div>
 <input type="file" id="file" accept=".json,application/json" hidden>
 </main><div id="toast" role="status" hidden></div>
-<script src="data/topics.js?v=20261230a"></script>
-<script src="data/people.js?v=20261230a"></script>
-<script src="data/churches.js?v=20261230a"></script>
-<script src="data/newpeople.js?v=20261230a"></script>
-<script src="data/lookup.js?v=20261230a"></script>
-<script src="people/rules.js?v=20261230a"></script>
+<script src="data/topics.js?v=20261230b"></script>
+<script src="data/people.js?v=20261230b"></script>
+<script src="data/churches.js?v=20261230b"></script>
+<script src="data/newpeople.js?v=20261230b"></script>
+<script src="data/lookup.js?v=20261230b"></script>
+<script src="people/rules.js?v=20261230b"></script>
 <script>
 const R=PersonRules,KEY="decisionwheel_newperson",REPO="https://github.com/BlaqkFyre/decision-wheel",$=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
@@ -87,36 +87,59 @@ const field=(p,l,hint,type)=>{const v=at(p),i="f"+(++id);return `<label for="${i
 const pick=(p,l,O,multi)=>`<div class="lab">${l}</div><div class="row" role="group" aria-label="${esc(l.replace(/<[^>]+>/g,""))}">${Object.entries(O).map(([k,n])=>{const on=multi?at(p).includes(k):at(p)===k;return `<button type="button" data-pick="${esc(p)}" data-v="${k}"${multi?" data-multi":""} aria-pressed="${on}" class="${on?"on":""}">${n}</button>`}).join("")}</div>`;
 const tick=(p,l)=>`<label class="tick"><input type="checkbox" data-p="${esc(p)}"${at(p)?" checked":""}><span>${l}</span></label>`;
 // ---- where to look: opens a web search in a new tab, sending only their name and the topic words ----
-const LOOK={Interviews:'(interview OR podcast) (transcript OR "where do you stand")',"Sermons, articles":"(article OR essay OR sermon) theology","CV or biography":'("curriculum vitae" OR CV OR biography) (pastor OR professor OR author)',"Video lessons":'(lecture OR lesson OR "Q&A") transcript',Commentaries:"commentary (Revelation OR Romans OR Genesis OR Daniel)","Faith statement":'(church OR seminary) ("statement of faith" OR "what we believe")'};
+const LOOK={"Faith statement":'(church OR seminary OR website) ("statement of faith" OR "what we believe")',Interviews:'(interview OR podcast) (transcript OR "where do you stand")',"Sermons, articles":"(article OR essay OR sermon) theology","CV or biography":'("curriculum vitae" OR CV OR biography) (pastor OR professor OR author)',"Video lessons":'(lecture OR lesson OR "Q&A") transcript',Commentaries:"commentary (Revelation OR Romans OR Genesis OR Daniel)","Sermon transcripts":"transcript (site:thegospelcoalition.org OR site:sermonindex.net OR site:desiringgod.org)","Their own blog":"(blog OR substack OR newsletter)"};
 const TERMS={"Millennium":"premillennial OR amillennial OR postmillennial OR millennium","Rapture timing":"rapture OR pretribulation OR posttribulation","Reading Revelation":'"book of Revelation" futurist OR preterist OR idealist',"Israel & the Church":"Israel church dispensationalism OR covenant","Daniel's 70th week":'"seventy weeks" OR "seventieth week" Daniel',"The Antichrist":'antichrist OR "man of lawlessness"',"Final judgment":"hell eternal OR annihilation OR universalism","After death":'"intermediate state" OR "soul sleep" OR "present with the Lord"',"New creation":'"new heavens" OR "new creation" renewed OR restored',"Election":"predestination OR Calvinist OR Arminian OR Molinism","Spiritual gifts":"tongues prophecy cessationist OR continuationist","Baptism":"infant baptism OR \"believer's baptism\"","Missions & the unreached":'"never heard" gospel OR unevangelized OR inclusivism',"Eternal security":'"lose salvation" OR perseverance OR "eternal security"',"Creation":'Genesis "days of creation" OR "age of the earth" OR evolution',"Women in ministry":"complementarian OR egalitarian OR \"women elders\"","Lord's Supper":"\"Lord's Supper\" OR communion memorial OR presence","Atonement":'"penal substitution" OR "Christus Victor" OR atonement'};
 function seek(words,own){const n=R.str(D.name).replace(/"/g,"");if(!n){toast("Add their name first.");return}let q=`"${n}" ${words}`;
   if(own){const u=R.link(D.about||"");if(!u){toast("Add their own page first.");return}q=`site:${u.hostname.replace(/^www\./,"")} ${words}`}
   window.open("https://www.google.com/search?q="+encodeURIComponent(q),"_blank","noopener,noreferrer")}
+// ---- search their own site: sites made with WordPress answer directly, so matching pages are listed in the topic. Others open in a new tab ----
+const ON_SITE={"Millennium":["millennium","premillennial"],"Rapture timing":["rapture","tribulation"],"Reading Revelation":["book of Revelation","apocalyptic"],"Israel & the Church":["replacement theology","Israel church"],"Daniel's 70th week":["seventy weeks","seventieth week"],"The Antichrist":["antichrist","man of lawlessness"],"Final judgment":["hell","annihilation"],"After death":["intermediate state","after death"],"New creation":["new creation","new earth"],"Election":["predestination","Calvinist"],"Spiritual gifts":["cessationism","tongues"],"Baptism":["infant baptism","baptism"],"Missions & the unreached":["never heard","unreached"],"Eternal security":["once saved","apostasy"],"Creation":["age of the earth","Genesis 1"],"Women in ministry":["women in ministry","egalitarian"],"Lord's Supper":["Lord's Supper","communion"],"Atonement":["penal substitution","atonement"]};
+let SITE={origin:"",wp:false},FOUND={}; // FOUND: topic -> {msg} or {list}
+const siteGet=async q=>{const r=await fetch(SITE.origin+"/wp-json/wp/v2/posts?_fields=date,link,title&"+q,{signal:AbortSignal.timeout(9000),credentials:"omit",referrerPolicy:"no-referrer"});if(!r.ok)throw 0;const j=await r.json();if(!Array.isArray(j))throw 0;return j};
+async function checkSite(){const u=R.link(D.about||""),o=u&&u.protocol==="https:"?u.origin:"";if(SITE.origin===o)return;SITE={origin:o,wp:false};FOUND={};if(!o||/\.substack\.com$/.test(u.hostname))return;const S=SITE;try{await siteGet("per_page=1");S.wp=true}catch(e){}}
+async function searchSite(t){const S=SITE,show=x=>{FOUND[t]=x;const el=document.querySelector(`[data-found="${CSS.escape(t)}"]`);if(el)el.innerHTML=foundHTML(t)};show({msg:"Searching their site…"});
+  const A=await Promise.all((ON_SITE[t]||[t]).map(q=>siteGet("per_page=6&orderby=relevance&search="+encodeURIComponent(q)).catch(()=>null)));if(S!==SITE)return;
+  const seen=new Set(),host=new URL(S.origin).hostname.replace(/^www\./,""),list=[];for(let i=0;i<6;i++)A.forEach(a=>{const x=a&&a[i],u=x&&R.link(String(x.link));if(!u||seen.has(u.href)||u.hostname.replace(/^www\./,"")!==host)return;seen.add(u.href);
+    list.push({url:u.href,title:R.str(new DOMParser().parseFromString(String((x.title||{}).rendered||""),"text/html").body.textContent).replace(/[<>]/g,"")||u.pathname,year:String(x.date||"").slice(0,4)})});
+  show(A.every(a=>!a)?{msg:"Their site didn't answer."}:list.length?{list:list.slice(0,8)}:{msg:"Nothing found on their site for this topic."})}
+const foundHTML=t=>{const f=FOUND[t],u=R.link(D.about||"");if(!f||!u||u.origin!==SITE.origin)return "";return `<div class="reuse"><div class="lab">On their site</div>${f.msg?`<p class="mut" style="margin:0">${f.msg}</p>`:f.list.map((x,i)=>`<div class="hint"><span><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a> <span class="mut">${esc(x.year)}</span></span><button type="button" data-take="${i}" data-t="${esc(t)}">Use</button></div>`).join("")}<button type="button" class="link" data-seek="${esc(t)}" data-own data-web>Search with Google instead</button></div>`};
+function take(t,i){const x=FOUND[t].list[i],v=D.views[t]=D.views[t]||{sources:[]},s={kind:"web",quote:"",title:(x.title.slice(0,100)+", "+new URL(x.url).hostname.replace(/^www\./,"")).slice(0,140),url:x.url};
+  let k=v.sources.findIndex(y=>y.url===x.url);if(k<0){k=v.sources.findIndex(y=>!y.quote&&!y.url&&!y.title);if(k<0){if(v.sources.length>3){toast("This topic already has four sources.");return}k=v.sources.push(s)-1}else v.sources[k]=s}
+  drawTopic(TOPICS.find(T=>T.name===t));change();const n=document.querySelector(`[data-p="${CSS.escape(`views|${t}|sources|${k}|quote`)}"]`);n.scrollIntoView({block:"center"});n.focus({preventScroll:true})}
 $("look").innerHTML=Object.keys(LOOK).map(k=>`<button type="button" data-look="${k}">${k}</button>`).join("");
 // ---- find the person from just a name (data/lookup.js) ----
 let M=null,run=0; // M: {msg}, {people} or {hint}
-const matchHTML=()=>!M?"":M.hint?hintHTML():M.msg?`<div class="box">${M.msg}</div>`:`<div class="lab">Which one is it?</div>${M.partial?`<div class="box">Wikipedia couldn't be reached to help tell these apart. Pick from the library list, or press Find them again in a minute.</div>`:""}${M.people.map((p,i)=>`<button type="button" class="m" data-m="${i}"><b>${esc(p.name)}</b> ${esc([p.life,p.desc].filter(Boolean).join(" · "))}${p.extract?`<small>${esc(p.extract.slice(0,150))}${p.extract.length>150?"…":""}</small>`:p.ol&&p.ol.top?`<small>Best known: ${esc(p.ol.top)}</small>`:""}</button>`).join("")}<p class="mut">None of these? Fill in the details yourself.</p>`;
+const matchHTML=()=>!M?"":M.hint?hintHTML():M.msg?`<div class="box">${M.msg}</div>`:`<div class="lab">Which one is it?</div>${M.more?`<p class="mut" style="margin:0">Still checking the library for more…</p>`:""}${M.partial?`<div class="box">Wikipedia couldn't be reached to help tell these apart. Pick from the library list, or press Find them again in a minute.</div>`:""}${M.people.map((p,i)=>`<button type="button" class="m" data-m="${i}"><b>${esc(p.name)}</b> ${esc([p.life,p.desc].filter(Boolean).join(" · "))}${p.extract?`<small>${esc(p.extract.slice(0,150))}${p.extract.length>150?"…":""}</small>`:p.ol&&p.ol.top?`<small>Best known: ${esc(p.ol.top)}</small>`:""}</button>`).join("")}<p class="mut">None of these? Fill in the details yourself.</p>`;
 const showM=m=>{M=m;$("match").innerHTML=matchHTML()};
 const inApp=n=>ctx.names.find(x=>R.key(x)===R.key(n));
 const dupHTML=n=>`<b>${esc(n)}</b> is already in the app.`+(NEWPEOPLE.some(p=>p.name===n)?`<button type="button" class="wide" data-edit="${esc(n)}">Open them to add more views</button>`:"");
 async function findThem(){const n=R.str(D.name);if(!n){showM({msg:"Type a name first."});return}if(inApp(n)){showM({msg:dupHTML(inApp(n))});return}const r=++run;showM({msg:"Searching Wikipedia, Wikidata and Open Library…"});
-  const x=await PersonLookup.find(n);if(r!==run)return;showM(x.people.length?{people:x.people,partial:x.partial}:{msg:x.failed||x.partial?"The lookup sites couldn't be reached. Try again in a minute, or fill in the details yourself.":"No one found. Check the spelling, or fill in the details yourself."})}
+  let first=[];
+  // matches are shown as soon as they arrive. Later ones go underneath, so nothing moves while someone is choosing
+  const x=await PersonLookup.find(n,"",y=>{if(r===run){first=y.people;showM({people:first,partial:y.partial,more:true})}});if(r!==run)return;
+  const all=first.map(p=>x.people.find(q=>q.id===p.id)||p).concat(x.people.filter(p=>!p.id||!first.some(q=>q.id===p.id))),on=document.activeElement&&document.activeElement.dataset.m;
+  showM(all.length?{people:all.slice(0,6),partial:x.partial}:{msg:x.failed||x.partial?"The lookup sites couldn't be reached. Try again in a minute, or fill in the details yourself.":"No one found. Check the spelling, or fill in the details yourself."});if(on){const b=document.querySelector(`[data-m="${on}"]`);if(b)b.focus({preventScroll:true})}}
 // only empty boxes are filled, so nothing already typed is lost
+const cleanBooks=B=>(B||[]).map(b=>String(b[0]).replace(/[<>]/g,"").slice(0,140));
 function fill(name,f,wiki,books){const put=(k,v)=>{const now=D[k];if(v&&v.length&&(!now||!now.length))D[k]=v};
   if(R.str(D.name).split(" ").length<2&&R.key(name).includes(R.key(D.name)))D.name=name;
-  put("books",(books||[]).map(b=>String(b[0]).replace(/[<>]/g,"").slice(0,140)));
-  const hint=[["life","Dates",f.life],["church","Church or role",f.church],["tradition","Tradition",(f.trad||[]).join(", ")],["studied","Studied at",f.studied]].filter(x=>x[2]).map(x=>[x[0],x[1],String(x[2]).replace(/[<>]/g,"")]);
-  M={hint,name,f,books:!!(D.books||[]).length}}
+  put("books",cleanBooks(books));
+  const site=R.link(String(f.site||"").replace(/^http:/,"https:"));
+  const hint=[["about","Their own page",site&&site.href],["life","Dates",f.life],["church","Church or role",f.role||f.church],["tradition","Tradition",(f.tradHint||f.trad||[]).join(", ")],["studied","Studied at",f.studied]].filter(x=>x[2]).map(x=>[x[0],x[1],String(x[2]).replace(/[<>]/g,"")]);
+  M={hint,name,f,lib:!wiki&&!f.wd,books:!!(D.books||[]).length}}
 // Wikipedia and Wikidata are only a cross-check: their facts are offered here one by one, never filled in
-const hintHTML=()=>(M.others&&M.others.length?`<div class="box bad"><b>Others share this name</b><ul>${M.others.map(([n,d])=>`<li>${esc(n)}${d?`: ${esc(d)}`:""}</li>`).join("")}</ul><p style="margin:8px 0 0">Make sure each source is about the right one.</p></div>`:"")+`<div class="box"><b>${esc(M.name)}</b>${M.books?". Their books came from the Open Library catalogue.":""}${M.hint.length?`<p style="margin:8px 0 0">Wikipedia says the following. Use a line only if their own page says the same.</p>${M.hint.map(([k,l,v])=>`<div class="hint"><span><b>${l}:</b> ${esc(v)}</span><button type="button" data-hint="${k}"${sameAs(k,v)?" disabled":""}>${sameAs(k,v)?"Used":"Use"}</button></div>`).join("")}`:`<p style="margin:8px 0 0">Fill in the rest from their own page.</p>`}</div>`;
+const hintHTML=()=>(M.others&&M.others.length?`<div class="box bad"><b>Others share this name</b><ul>${M.others.map(([n,d])=>`<li>${esc(n)}${d?`: ${esc(d)}`:""}</li>`).join("")}</ul><p style="margin:8px 0 0">Make sure each source is about the right one.</p></div>`:"")+`<div class="box"><b>${esc(M.name)}</b>${M.books?". Their books came from the Open Library catalogue, so take out any that aren't theirs.":""}${M.hint.length?`<p style="margin:8px 0 0">${M.lib?"The library catalogue":"Wikipedia"} says the following. Use a line only if their own page says the same.</p>${M.hint.map(([k,l,v])=>`<div class="hint"><span><b>${l}:</b> ${k==="about"?`<a href="${esc(v)}" target="_blank" rel="noopener noreferrer">${esc(v.replace(/^https:\/\/|\/$/g,""))}</a>`:esc(v)}</span><button type="button" data-hint="${k}"${sameAs(k,v)?" disabled":""}>${sameAs(k,v)?"Used":"Use"}</button></div>`).join("")}`:`<p style="margin:8px 0 0">Fill in the rest from their own page.</p>`}</div>`;
 const sameAs=(k,v)=>(k==="tradition"?D.tradition.join(", "):D[k]||"")===v;
-function useHint(k){const v=M.hint.find(x=>x[0]===k)[2],f=M.f;D[k]=k==="tradition"?f.trad:v;
+function useHint(k){const v=M.hint.find(x=>x[0]===k)[2],f=M.f;D[k]=k==="tradition"?v.split(", "):v;if(k==="about")checkSite();
   if(k==="life"&&!D.eras.length){D.eras=f.eras||[];if(f.old)D.beforeReformation=true}
   if(k==="tradition"&&f.family&&!D.family&&CHURCHES.some(c=>c.id===f.family))D.family={id:f.family};
   drawWho();change();const n=document.querySelector(`[data-p="${k}"]`);if(n)n.focus({preventScroll:true})}
 async function choose(p){const dup=inApp(p.name);if(dup){showM({msg:dupHTML(dup)});return}
   const ends=n=>{const w=R.key(n).split("-");return w[0]+" "+w[w.length-1]},others=(M&&M.people||[]).filter(x=>x!==p&&x.id&&ends(x.name)===ends(p.name)).map(x=>[x.name,[x.life,x.desc].filter(Boolean).join(" · ")]);
-  const r=++run;showM({msg:`Looking up ${esc(p.name)}…`});const f=await PersonLookup.facts(p);if(r!==run)return;fill(p.name,f,p.wiki,f.books);M.others=others;drawWho();change()}
+  const r=++run;showM({msg:`Looking up ${esc(p.name)}…`});let shown=false;
+  const show=f=>{fill(p.name,f,p.wiki,f.books);M.others=others;drawWho();change()},f=await PersonLookup.facts(p,x=>{if(r===run){shown=true;show(x)}});if(r!==run)return;if(!shown){show(f);return}
+  // the books arrived later: add them without redrawing, in case someone is typing
+  if(!(D.books||[]).length&&f.books.length){D.books=cleanBooks(f.books);const el=document.querySelector('[data-p="books"]');if(el)el.value=D.books.join("\n");if(M&&M.hint){M.books=true;showM(M)}change()}}
 function drawWho(){const f=D.family||{};$("who").innerHTML=`<h2>Who they are</h2>`+(EDIT?`<div class="lab">Name</div><p>${esc(EDIT)}</p>`:field("name","Name")+`<div class="row" style="margin-top:8px"><button type="button" class="main" data-do="find">Find them</button></div>`)+`<div id="match" aria-live="polite">${matchHTML()}</div>`+pick("eras",'When they lived or taught <span class="mut">(tick all that fit)</span>',R.ERAS,true)
   +(D.eras.includes("A")?tick("beforeReformation","They lived before the Reformation (before 1517)"):"")
   +field("life","Dates","e.g. 1697–1771, or b. 1950")+field("about","Their own page","their website, church or school. Not Wikipedia","url")+tick("aboutSeen",'This page says who they are <span class="mut">(only needed if the checker can\'t open it)</span>')+field("about2","A second page","optional: their school, church or CV, if it confirms more","url")+field("known","Who they are","one or two sentences in your own words","area")+field("church","Church or role","e.g. Pastor of Grace Church, London")
@@ -129,7 +152,7 @@ function srcHTML(t,v,i){const p=`views|${t}|sources|${i}|`,s=v.sources[i];return
   +field(p+"quote","Their exact words","copy and paste, 5 to 70 words. Use ... where you skip some","area")
   +field(p+"title","Title",s.kind==="book"?"book and publisher":"page name and website")+field(p+"url","Link",s.kind==="book"?"optional":"the page where the words appear","url")
   +(s.kind==="web"?"":field(p+"where",s.kind==="book"?"Page or chapter":"Time in the recording",s.kind==="book"?"":"e.g. 12:40"))
-  +tick(p+"seen",s.kind==="web"?"I saw these words on the page <span class=\"mut\">(only needed if the checker can't open it)</span>":"I checked these words myself")
+  +tick(p+"seen",s.kind==="web"?"I saw these words on the page <span class=\"mut\">(only needed if the checker can't open it)</span>":"I checked these words myself")+(s.kind==="web"?`<p class="mut" data-blk="${esc(p)}url" hidden>GitHub can't open this site, so check the words are on the page and tick this box.</p>`:"")
   +(v.sources.length>1||v.blank?`<button type="button" class="link" data-do="delsrc" data-t="${esc(t)}" data-i="${i}">Remove this source</button>`:"")+`</div>`}
 // sources already used, so a link is only typed once
 const used=()=>{const S=new Map();Object.values(D.views).forEach(v=>v.sources.forEach(s=>{const k=s.url||s.title;if(k&&s.title&&!S.has(k))S.set(k,s)}));return [...S.values()]};
@@ -148,7 +171,7 @@ function share(){const say=m=>{$("sh_m").textContent=m},n=SH.t.size;if(!R.str(SH
   drawShared((done.length?`Added to ${done.map(esc).join(", ")}. Now choose their view and paste their words in each.`:"")+(full.length?` ${full.map(esc).join(", ")} already ${full.length>1?"have":"has"} four sources.`:""));
   if(done.length){const el=document.querySelector(`details[data-t="${CSS.escape(done[0])}"]`);el.scrollIntoView({block:"start"});el.firstElementChild.focus({preventScroll:true})}}
 function bodyHTML(T){const t=T.name,v=D.views[t]||{},O=T.opts.map(o=>["pick",o.n,o.n,o.d]).concat([["blank","held","No single view","They see merit in several, or decline to choose."],["blank","na","Doesn't apply","The question doesn't fit them or their time."],["blank","nf","Searched, not found","You looked and found nothing clear. This saves repeating the search."]]);
-  return `<p class="mut">${esc(T.q)}</p><div class="row"><button type="button" data-seek="${esc(t)}">Search the web</button><button type="button" data-seek="${esc(t)}" data-own>Search their site</button></div><div class="lab">Their view</div><div class="opts" role="group" aria-label="Their view">${O.map(([k,val,n,d])=>`<button type="button" data-view="${k}" data-t="${esc(t)}" data-v="${esc(val)}" aria-pressed="${v[k]===val}" class="${v[k]===val?"on":""}">${esc(n)}<small>${esc(d)}</small></button>`).join("")}</div>`
+  return `<p class="mut">${esc(T.q)}</p><div class="row"><button type="button" data-seek="${esc(t)}">Search the web</button><button type="button" data-seek="${esc(t)}" data-own>Search their site</button></div><div data-found="${esc(t)}" aria-live="polite">${foundHTML(t)}</div><div class="lab">Their view</div><div class="opts" role="group" aria-label="Their view">${O.map(([k,val,n,d])=>`<button type="button" data-view="${k}" data-t="${esc(t)}" data-v="${esc(val)}" aria-pressed="${v[k]===val}" class="${v[k]===val?"on":""}">${esc(n)}<small>${esc(d)}</small></button>`).join("")}</div>`
   +(v.sources?(v.pick?pick(`views|${t}|basis`,"Whose words are these?",R.BASIS):"")+v.sources.map((_,i)=>srcHTML(t,v,i)).join("")
     +(v.sources.length<4?`<button type="button" class="link" data-do="addsrc" data-t="${esc(t)}">＋ Add ${v.sources.length?"another":"a"} source</button>`:"")
     +field(`views|${t}|note`,"Note",v.blank==="nf"?"where you looked, e.g. their website and two interviews":v.blank?"why there's no view to pick":"optional, one short sentence")+`<p class="err" data-err="${esc(t)}"></p><button type="button" class="link" data-do="drop" data-t="${esc(t)}">Clear this topic</button>`:"")}
@@ -158,6 +181,7 @@ function mark(){const c=R.check(D,ctx),by={};c.errors.forEach(([w,t])=>(by[w]=by
   document.querySelectorAll("details.t[data-t]").forEach(el=>{const v=D.views[el.dataset.t],s=el.querySelector(".st"),n=(by[el.dataset.t]||[]).length;s.className="st"+(!v?"":n?" bad":" ok");
     s.textContent=!v?"":(v.pick||(R.BLANK[v.blank]||"Choose a view"))+(n?` · ${n} to fix`:" ✓")});
   document.querySelectorAll("[data-err]").forEach(el=>el.textContent=tried?(by[el.dataset.err]||[]).join(" "):"");
+  document.querySelectorAll("[data-blk]").forEach(el=>el.hidden=!R.blocked(at(el.dataset.blk)));
   const n=Object.values(D.views).filter(v=>v.pick).length;$("count").textContent=n?`${n} view${n>1?"s":""} added.`:"Open a topic to add a view. Aim for three or more.";
   const li=([w,t])=>`<li>${w==="who"?"":`<button type="button" class="link" data-go="${esc(w)}">${esc(w)}</button>: `}${esc(t)}</li>`;
   $("result").innerHTML=(c.errors.length?(tried?`<div class="box bad"><b>Fix these first</b><ul>${c.errors.map(li).join("")}</ul></div>`:`<div class="box">${c.errors.length} thing${c.errors.length>1?"s":""} left to fill in.</div>`):`<div class="box"><b>Ready to save.</b> GitHub will then open each link and look for the words.</div>`)
@@ -174,12 +198,12 @@ async function reopen(n){const same=EDIT===n;if((D.name||Object.keys(D.views).le
   let o;try{const r=await fetch(`people/${R.key(n)}.json`,{cache:"no-store"});if(r.ok)o=await r.json()}catch(e){}
   if(isFile(o)&&o.name===n)load(o);else toast("Couldn't open their file. Use Open a saved file instead.")}
 document.addEventListener("input",e=>{if(e.target.id==="sh_t"||e.target.id==="sh_u"){SH[e.target.id==="sh_t"?"title":"url"]=e.target.value.trim();return}const p=e.target.dataset.p;if(!p)return;at(p,e.target.type==="checkbox"?e.target.checked||"":p==="tradition"||p==="books"?e.target.value.split(p==="books"?"\n":",").map(x=>x.trim()).filter(Boolean):e.target.value);change()});
-document.addEventListener("change",e=>{if(e.target.id==="fam"){if(e.target.value)D.family={status:"m",...D.family,id:e.target.value};else delete D.family;drawWho();$("fam").focus();change()}
+document.addEventListener("change",e=>{if(e.target.dataset.p==="about")checkSite();if(e.target.id==="fam"){if(e.target.value)D.family={status:"m",...D.family,id:e.target.value};else delete D.family;drawWho();$("fam").focus();change()}
   if(e.target.id==="file"&&e.target.files[0])e.target.files[0].text().then(x=>{let o;try{o=JSON.parse(x)}catch(_){}
     if(!isFile(o)){toast("That isn't a person file.");return}
     if(D.name&&!confirm(`Replace your draft for ${D.name}?`))return;load(o)}).finally(()=>e.target.value="")});
 document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.dataset.p==="name")findThem()});
-document.addEventListener("toggle",e=>{if(e.target.matches("details.t[data-t]"))openT[e.target.open?"add":"delete"](e.target.dataset.t)},true);
+document.addEventListener("toggle",e=>{if(e.target.matches("details.t[data-t]")){openT[e.target.open?"add":"delete"](e.target.dataset.t);if(e.target.open)checkSite()}},true);
 document.addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset,T=TOPICS.find(x=>x.name===d.t),again=sel=>{const n=document.querySelector(sel);if(n)n.focus({preventScroll:true})};
   if(d.pick){const p=d.pick;if("multi"in d){const a=at(p);at(p,a.includes(d.v)?a.filter(x=>x!==d.v):[...a,d.v])}else at(p,d.v);
     if(p.startsWith("views|"))drawTopic(TOPICS.find(x=>x.name===p.split("|")[1]));else drawWho();change();again(`[data-pick="${CSS.escape(p)}"][data-v="${d.v}"]`);return}
@@ -187,6 +211,9 @@ document.addEventListener("click",async e=>{const b=e.target.closest("button");i
     if(d.view==="blank"){delete v.basis;v.sources=v.sources.filter(s=>s.quote||s.url||s.title)}D.views[d.t]=v;drawTopic(T);change();again(`[data-t="${CSS.escape(d.t)}"][data-v="${CSS.escape(d.v)}"]`);return}
   if(d.do==="find"){findThem();return}
   if(d.look){seek(LOOK[d.look]);return}
+  if(d.take){take(d.t,+d.take);return}
+  if("own"in d&&!("web"in d)){const u=R.link(D.about||"");if(u&&SITE.origin===u.origin&&SITE.wp){searchSite(d.seek);return}
+    if(u&&/\.substack\.com$/.test(u.hostname)){window.open(u.origin+"/archive?sort=new&search="+encodeURIComponent(ON_SITE[d.seek][0]),"_blank","noopener,noreferrer");return}}
   if(d.seek){seek(`(${TERMS[d.seek]||d.seek})`,"own"in d);return}
   if(d.edit){reopen(d.edit);return}
   if(d.do==="fresh"){if(confirm(`Stop editing ${EDIT}? Changes you haven't saved are lost.`))reset();return}

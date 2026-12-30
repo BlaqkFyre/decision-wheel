@@ -119,9 +119,19 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `06b440c` | New person form: where to look, shared sources and adding more views | No people or views changed |
 | 2026-12-29 | `6b44537` | New person form: searched but not found, a second page and same-name warnings | Mark L. Strauss: notes on where the 12 blank topics were searched, and Bethel's staff page added |
 | 2026-12-30 | `cd15c5a` | Five people added: Pawson, Carson, Bird, Keener and Beale | People added: David Pawson, D. A. Carson, Michael F. Bird, Craig S. Keener, G. K. Beale. TODO: ideas for the form from trying it on all five |
-| 2026-12-30 | (next) | Mark sources GitHub can't open as seen | Michael F. Bird, Craig S. Keener, G. K. Beale: 15 sources marked as seen. No views changed |
+| 2026-12-30 | `01526ee` | Mark sources GitHub can't open as seen | Michael F. Bird, Craig S. Keener, G. K. Beale: 15 sources marked as seen. No views changed |
+| 2026-12-30 | (next) | New person form: a better first look-up | The ten ideas from trying the form on five people. No views changed |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-30: New person form: a better first look-up
+- **Faster:** matches show as soon as Wikipedia and Wikidata answer. The library gets a few seconds, then the form carries on without it. Books arriving late don't disturb what you're typing.
+- **Fewer wrong matches:** the same author listed twice is joined up, and people who only share a surname are left out.
+- **Better suggestions:** their own website, their role and tradition from the first line of the Wikipedia article, each school once, and English books that are mainly theirs. All still need confirming from their own page.
+- **Search their site:** on WordPress sites, matching pages are listed inside each topic, with a button to use one as a source. Substack opens its own search. Other sites use Google as before.
+- **Where to look:** added sermon transcripts and their own blog, plus reminders about newest views, shared blogs and part-hidden posts.
+- **Sites that block GitHub** (Substack, Blogspot, Christian Post, Things Above): the form says so and asks for the "I saw these words" tick before you save.
+- **Fixed:** "Author of <book>" was offered as someone's church or role, and labelled as Wikipedia's.
 
 ### 2026-12-30: Mark sources GitHub can't open as seen
 - Substack, Christian Post, Blogspot and Things Above block GitHub's checker, so its check of the five new people failed even though the words are there. Claude opened all 15 on 30 Dec and found the quotes, so they're now marked as seen. No views or quotes changed.
