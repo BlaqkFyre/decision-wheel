@@ -1122,3 +1122,10 @@ Before: 376 blanks among 58 researched people (318 not found, 52 No single view,
 - **Wrong person**: a Goodreads post on Romans 1 came up in a search for Matt Chandler, but it is by Matthew C. Mitchell. Gerald Bray came up in a search for Phil Bray. Neither was used.
 - **Refused automated visits**: michaelfbird.substack.com (Bird on Revelation and the antichrist). To read by hand.
 - **Looked, nothing clear**: Laurie (women), Grudem (Daniel 9), Carson and Stott (after death), Stanley and Hayford (creation), Missler (Supper), Begg (rapture), Lennox, Ortlund, Pawson, Tsarfati, Strauss, Athas, Adeyemo, Skarsaune, Warren.
+
+## Fill gaps, batch 8 (30 Dec 2026)
+- **Bar**: his own articles on eitan.bar. He criticises both Calvinism and Arminianism on security, then says salvation is secure whatever the believer does.
+- **Keller**: a quote from On Death (page 80), listed by The Gospel Coalition.
+- **Lead**: a church's 2019 sermon slides (gracepolaris.org) quote Keller on Romans 11: "There is no talk of 'losing salvation' here, only of the revelation of counterfeits." It seems to come from Romans 8-16 For You. Check it in the book before using it for Security. The same book should give his view of Israel.
+- **Refused automated visits**: blogs.bible.org (Bock on inclusivism, 2011). To read by hand.
+- **Looked, nothing clear**: Bock (women, creation, baptism, those who never heard), Warren (end times, gifts), F.F. Bruce (Revelation, antichrist, Daniel 9), Cahn, Beale, Pawson, Pinnock, Keathley, McLaughlin, Ortlund, Tripp, Lennox.

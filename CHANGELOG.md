@@ -129,9 +129,16 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-30 | b5a746c | Fill gaps: Gregg, Hayford, Walvoord, Stanley and Carson | Ten new views from the people's own words. Steve Gregg: missions. Jack Hayford: rapture, Israel, Daniel's 70th week, the Antichrist and new creation. John Walvoord: missions and women. Charles Stanley: gifts. D.A. Carson: baptism. No single view: Gregg (atonement), Hayford (Revelation), Carson (Lord's Supper). Clearer premillennial description. Data files now use `?v=20261230g`. |
 | 2026-12-30 | 1ca25da | Check every older quote and add missing links | No placements changed. 43 notes on topics with no option now link to their source, across 21 people. George Athas (creation) corrected: he recommends one book, not two. Data files now use `?v=20261230h`. |
 | 2026-12-30 | b84b485 | Fill gaps: Keller, Wright, Keener, Packer and others | Seven new views. Missions: Tim Keller and Craig Keener. Spiritual gifts: N.T. Wright. Inferred: J.I. Packer and Kenneth Gentry (Lord's Supper), Chuck Missler (new creation), David Jeremiah (creation). No single view: Keller (gifts). F.F. Bruce's note on hell now has its source. Data files now use `?v=20261230i`. |
-| 2026-12-30 | (next) | Fill gaps: Tripp, Comer, Craig and Swindoll | Four new views: Paul Tripp (women in ministry), John Mark Comer (hell, as described by an interviewer) and, inferred, William Lane Craig (new creation) and Chuck Swindoll (creation). Data files now use `?v=20261230j`. |
+| 2026-12-30 | 9649316 | Fill gaps: Tripp, Comer, Craig and Swindoll | Four new views: Paul Tripp (women in ministry), John Mark Comer (hell, as described by an interviewer) and, inferred, William Lane Craig (new creation) and Chuck Swindoll (creation). Data files now use `?v=20261230j`. |
+| 2026-12-30 | (next) | Fill gaps: Eitan Bar and Keller | Eitan Bar on eternal security (Once saved, always saved) and baptism (No single view). Tim Keller on after death (inferred). Data files now use `?v=20261230k`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-30: Fill gaps: Eitan Bar and Keller
+Two new views and one more marked No single view. Each quote was checked against its linked page.
+- **Eitan Bar**: Eternal security: Once saved, always saved, in his own words. Baptism: No single view.
+- **Tim Keller**: After death: Conscious with Christ *(inferred)*, from his book On Death.
+- Views still to find among the 58 researched people: 275, down from 278.
 
 ### 2026-12-30: Fill gaps: Tripp, Comer, Craig and Swindoll
 Four new views. Each quote was checked against its linked page.
