@@ -20,7 +20,7 @@ Rules: 2 sources per claim where possible, the person's own latest words first, 
 - [ ] Batch 2 leads: Bruce's commentaries on Revelation, Thessalonians and Romans (the Internet Archive now blocks our searches inside them, so a paper copy or a library loan is needed); Adeyemo's 1994 article on the church in Africa; Skarsaune's *Etterlyst: Bergprekenens Jesus*
 - [ ] Batch 3 leads: Strauss's 36 talks on Revelation and Keener's talks on election, atonement and Israel (audio or video only); Keener and Brown's *Not Afraid of the Antichrist* (Antichrist, Daniel 9); Keathley's chapter in *A Theology for the Church*; Bray's book *Leviticus is Fun*
 - [ ] Batch 4 leads: Bird's *Evangelical Theology* (final judgment, creation) and his subscriber-only posts; Tsarfati's *Discovering Daniel* and *Has the Tribulation Begun?*; Pinnock's chapter in *Women, Authority and the Bible*; Redeemer's paper on infant baptism (Keller); Beale's *New Testament Biblical Theology*
-- [ ] Better sources, in their own words: Keller (Security), Chandler (Security), Wright (Millennium, Daniel 9), Sproul (Gifts), Piper (Revelation)
+- [ ] Better sources, in their own words: Keller (Security), Chandler (Security), Wright (Millennium, Daniel 9), Piper (Revelation)
 - [ ] Atonement still blank: Tsarfati, Lennox, Cahn, Bruce, Jerome, Pawson, Beale. Lewis stays unplaced on purpose
 - [ ] Audio-only leads: DeYoung on Daniel 9 (1 Dec 2019), Comer on the rapture (2014), Pawson on science and Genesis, Hayford on Genesis 1-2 (1976)
 - [ ] More voices from before 1900: Luther, Wesley, Spurgeon, Anselm
@@ -53,6 +53,7 @@ Free sources only, no paid AI. The site finds who someone is, their books, paper
 - [x] Batch 3: Keathley, Strauss, Keener, Lewis, Bray (30 Dec 2026): 9 views added, 5 more marked No single view
 - [x] Batch 4: Keller, MacDonald, Warren, Pinnock, Tsarfati, Tripp, Beale, Bird, Ortlund (30 Dec 2026): 13 views added, 3 more marked No single view
 - [x] Batch 5: Hayford (5), Walvoord (2), Gregg, Stanley, Carson (30 Dec 2026): 10 views added, 3 more marked No single view. Clearer premillennial wording. MacDonald on the Atonement, Origen on the millennium and Gregg on Israel settled
+- [x] Batch 9: better source for Sproul (gifts); Wright on the unreached (30 Dec 2026)
 - [x] Batch 8: Eitan Bar, Keller (30 Dec 2026): 2 views added, 1 more marked No single view
 - [x] Batch 7: Tripp, Comer, Craig, Swindoll (30 Dec 2026): 4 views added
 - [x] Batch 6: Keller, Wright, Keener, Packer, Gentry, Missler, Jeremiah (30 Dec 2026): 7 views added, 1 more marked No single view

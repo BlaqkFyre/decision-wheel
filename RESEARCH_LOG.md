@@ -1129,3 +1129,10 @@ Before: 376 blanks among 58 researched people (318 not found, 52 No single view,
 - **Lead**: a church's 2019 sermon slides (gracepolaris.org) quote Keller on Romans 11: "There is no talk of 'losing salvation' here, only of the revelation of counterfeits." It seems to come from Romans 8-16 For You. Check it in the book before using it for Security. The same book should give his view of Israel.
 - **Refused automated visits**: blogs.bible.org (Bock on inclusivism, 2011). To read by hand.
 - **Looked, nothing clear**: Bock (women, creation, baptism, those who never heard), Warren (end times, gifts), F.F. Bruce (Revelation, antichrist, Daniel 9), Cahn, Beale, Pawson, Pinnock, Keathley, McLaughlin, Ortlund, Tripp, Lennox.
+
+## Better sources, batch 9 (30 Dec 2026)
+- **Sproul**: his Ligonier article on miracles; the same answer is in his sermon on Luke 4 (learn.ligonier.org/sermons/healing-preaching). He doesn't name tongues there, so the older article stays as the second source.
+- **Wright, those who never heard**: The Christian Post's report of an Ask N.T. Wright Anything episode (6 April 2026).
+- **Lead for Wright, Daniel 9**: his conversation with James Dunn (ntwrightpage.com, Dunn_Wright_Conversation.pdf) discusses Daniel 9 and the long exile. The site blocks automated visits, so read it by hand.
+- **Piper, Revelation**: in "Did Christ Already Return?" he explains partial preterism and calls it orthodox, but doesn't say it is his view. No change.
+- **Looked, nothing better**: Chandler (security), Wright (millennium).

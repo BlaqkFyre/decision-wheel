@@ -130,9 +130,16 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-30 | 1ca25da | Check every older quote and add missing links | No placements changed. 43 notes on topics with no option now link to their source, across 21 people. George Athas (creation) corrected: he recommends one book, not two. Data files now use `?v=20261230h`. |
 | 2026-12-30 | b84b485 | Fill gaps: Keller, Wright, Keener, Packer and others | Seven new views. Missions: Tim Keller and Craig Keener. Spiritual gifts: N.T. Wright. Inferred: J.I. Packer and Kenneth Gentry (Lord's Supper), Chuck Missler (new creation), David Jeremiah (creation). No single view: Keller (gifts). F.F. Bruce's note on hell now has its source. Data files now use `?v=20261230i`. |
 | 2026-12-30 | 9649316 | Fill gaps: Tripp, Comer, Craig and Swindoll | Four new views: Paul Tripp (women in ministry), John Mark Comer (hell, as described by an interviewer) and, inferred, William Lane Craig (new creation) and Chuck Swindoll (creation). Data files now use `?v=20261230j`. |
-| 2026-12-30 | (next) | Fill gaps: Eitan Bar and Keller | Eitan Bar on eternal security (Once saved, always saved) and baptism (No single view). Tim Keller on after death (inferred). Data files now use `?v=20261230k`. |
+| 2026-12-30 | 45c6119 | Fill gaps: Eitan Bar and Keller | Eitan Bar on eternal security (Once saved, always saved) and baptism (No single view). Tim Keller on after death (inferred). Data files now use `?v=20261230k`. |
+| 2026-12-30 | (next) | Better sources: Sproul on gifts, Wright on the unreached | R.C. Sproul's view on spiritual gifts now rests on his own answer, so it is no longer inferred. New view: N.T. Wright on those who never hear the gospel (Hopeful agnosticism). Data files now use `?v=20261230l`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-30: Better sources: Sproul on gifts, Wright on the unreached
+One stronger source and one new view. Each quote was checked against its linked page.
+- **R.C. Sproul**: Spiritual gifts stays Cessationist but is no longer marked inferred. He says miracles in the narrow sense "stopped at the end of the Apostolic age".
+- **N.T. Wright**: Missions: Hopeful agnosticism, from his podcast answer reported in April 2026.
+- Views still to find among the 58 researched people: 274, down from 275.
 
 ### 2026-12-30: Fill gaps: Eitan Bar and Keller
 Two new views and one more marked No single view. Each quote was checked against its linked page.
