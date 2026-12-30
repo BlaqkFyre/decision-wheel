@@ -1094,3 +1094,11 @@ Before: 376 blanks among 58 researched people (318 not found, 52 No single view,
 - **Premillennial wording**: https://thirdmill.org/seminary/lesson.asp/vid/233. Douglas Moo: "the thousand years could be a symbolic number". David Chapman: "not necessarily exact to the day, it may be more of a metaphor for an extended period of time".
 - **Looked, nothing clear**: Lennox, Cahn, Bruce, Jerome, Pawson and Tsarfati on the atonement; Wright on Daniel 9 and the millennium; Sproul on gifts; Piper on Revelation and Daniel 9; Keller and Chandler on security; Begg on creation and the rapture; Jeremiah and Swindoll on creation and missions; Laurie on women; Bock on the Lord's Supper, creation and women (as host he mostly asks the questions).
 - **Sites not used**: podscripts.co asks AI tools not to read it (its robots file), so it won't be used again; older links to it stay for people to follow. ntwrightpage.com now shows a browser check. theos.org didn't open.
+
+## Quote check (30 Dec 2026)
+- 860 quoted phrases and 479 links in data/research.js were read. Phrases under three words were skipped.
+- **Matched on the linked page**: about 650. Another 16 of Gregg's match the transcript PDFs that his OpenTheo pages offer, not the page itself. One of his (Eternal security) wasn't rechecked, because its transcript didn't download.
+- **Books** (Internet Archive, Faded Page): the link opens the book's own page, so the script can't see the words. They were confirmed in the book text when they were added.
+- **Read by eye**: Chandler on women (two columns split the line) is right. Bruce's Harvester scans from 1987 are garbled, but the readable parts agree.
+- **Not rechecked**: Missler's notes (scanned slides), Athas's journal article and Fruchtenbaum's *Footsteps* line (the link is a different study, and his note says so); pages at podscripts.co, ntwrightpage.com, etsjets.org and henrycenter.org, which refuse automated visits.
+- **Fixed**: George Athas on creation.
