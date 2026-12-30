@@ -131,9 +131,21 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-30 | b84b485 | Fill gaps: Keller, Wright, Keener, Packer and others | Seven new views. Missions: Tim Keller and Craig Keener. Spiritual gifts: N.T. Wright. Inferred: J.I. Packer and Kenneth Gentry (Lord's Supper), Chuck Missler (new creation), David Jeremiah (creation). No single view: Keller (gifts). F.F. Bruce's note on hell now has its source. Data files now use `?v=20261230i`. |
 | 2026-12-30 | 9649316 | Fill gaps: Tripp, Comer, Craig and Swindoll | Four new views: Paul Tripp (women in ministry), John Mark Comer (hell, as described by an interviewer) and, inferred, William Lane Craig (new creation) and Chuck Swindoll (creation). Data files now use `?v=20261230j`. |
 | 2026-12-30 | 45c6119 | Fill gaps: Eitan Bar and Keller | Eitan Bar on eternal security (Once saved, always saved) and baptism (No single view). Tim Keller on after death (inferred). Data files now use `?v=20261230k`. |
-| 2026-12-30 | (next) | Better sources: Sproul on gifts, Wright on the unreached | R.C. Sproul's view on spiritual gifts now rests on his own answer, so it is no longer inferred. New view: N.T. Wright on those who never hear the gospel (Hopeful agnosticism). Data files now use `?v=20261230l`. |
+| 2026-12-30 | `7eb19db` | Better sources: Sproul on gifts, Wright on the unreached | R.C. Sproul's view on spiritual gifts now rests on his own answer, so it is no longer inferred. New view: N.T. Wright on those who never hear the gospel (Hopeful agnosticism). Data files now use `?v=20261230l`. |
+| 2026-12-30 | (next) | Accuracy pass on the 47 views without a quote | All 47 checked: 41 now rest on a quote with a link, and 6 are left blank. Four extra church-only views also got better sources. Data version `20261230m`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-30: Accuracy pass on the 47 views without a quote
+Every placed view now has a quote and a link, and every new quote was checked against its page.
+- **Left blank (6)**: these rested only on a church or college, and nothing in the person's own words was found. Lewis and Tripp on Baptism, Dane Ortlund on Women in ministry, and Skarsaune on the Millennium, Eternal security and Atonement.
+- **Own words found (6 of the 12)**: DeYoung on After death and the Supper, Packer on Baptism, Tripp on Election, and Dane Ortlund on Election and Baptism. Tripp's and Ortlund's are still marked inferred.
+- **Quotes added (the other 35)**: Darby (6), Grudem (4), Gentry (4), Laurie (4), Piper (2), Wright (2), Sproul (2), Jeremiah (2), Jerome (2), and Bock, Hayford, Stott, Chandler, Comer, Phil Bray and Aquinas (1 each). No placement changed.
+- **Corrected**: Darby on the Antichrist. He doubted that the Antichrist would be head of a revived Roman empire, and suspected a religious power in Palestine.
+- **Now marked inferred**: Hayford on the Millennium and Wright on Revelation. No plain label of their own was found.
+- **No longer marked inferred**: Jeremiah and Laurie on Daniel's 70th week. Both teach it directly.
+- **Also improved (4)**: Jeremiah on Final judgment and Eternal security, DeYoung on Atonement, and Laurie on Election now use their own teaching or ministry pages instead of a church statement or Wikipedia.
+- Views still to find among the 58 researched people: 280, up from 274, because of the six left blank.
 
 ### 2026-12-30: Better sources: Sproul on gifts, Wright on the unreached
 One stronger source and one new view. Each quote was checked against its linked page.

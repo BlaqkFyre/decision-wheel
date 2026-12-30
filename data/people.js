@@ -72,7 +72,7 @@ const PEOPLE=[
   null,null,null,null,null,null,
   [0,"Hell is real but chosen — The Great Divorce pictures its residents refusing heaven."],
   [0,"Held to conscious life after death with purgatory-like purification (The Great Divorce; Letters to Malcolm)."],null,null,null,
-  [1,"Anglican (Church of England) — infant baptism, by denomination."],
+  null,
   [1,"'We do not know that only those who know Him can be saved by Him' (Mere Christianity)."],null,
   [2,"No objection to humans being 'physically descended from animals'; rejected 'Evolutionism' as a worldview."],
   [0,"'Priestesses in the Church?' (1948) opposed ordaining women as priests."],null)},
