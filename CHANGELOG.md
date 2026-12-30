@@ -124,9 +124,20 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-30 | `17b754c` | Tidy the to-do list | TODO.md only: open items at the top, repeats joined, finished items under Done |
 | 2026-12-30 | `a505376` | Fill gaps: Cahn, Lennox and Comer | Cahn: Final judgment, Election, Baptism, Missions. Lennox: Millennium, Reading Revelation, After death. Comer: Election. Better sources for four views |
 | 2026-12-30 | `3d3787c` | Fill gaps: Bruce, Athas and Adeyemo | Seven views added from the people's own words or trusted sources. F.F. Bruce: Eternal security, Spiritual gifts, Baptism, Lord's Supper. George Athas: Lord's Supper, New creation. Tokunboh Adeyemo: Spiritual gifts. Nothing new could be placed for Oskar Skarsaune, but two of his views got a newer source. |
-| 2026-12-30 | (next) | Fill gaps: Keener, Lewis and Keathley | Nine views added from the people's own words. Craig Keener: Creation, New creation, Atonement. C.S. Lewis: Eternal security, New creation, Spiritual gifts, Israel & the Church. Ken Keathley: After death, Atonement. Five more topics are now marked No single view, because the person says so. |
+| 2026-12-30 | `40e43fc` | Fill gaps: Keener, Lewis and Keathley | Nine views added from the people's own words. Craig Keener: Creation, New creation, Atonement. C.S. Lewis: Eternal security, New creation, Spiritual gifts, Israel & the Church. Ken Keathley: After death, Atonement. Five more topics are now marked No single view, because the person says so. |
+| 2026-12-30 | (next) | Fill gaps: Bird, Ortlund, Tsarfati, Warren and Keller | Thirteen views added from the people's own words. Michael Bird: gifts, security, missions and after death. Dane Ortlund: millennium (inferred), gifts and Israel (inferred). Amir Tsarfati: Daniel's 70th week, after death and new creation. Rick Warren: security and the Lord's Supper (inferred). Tim Keller: the Lord's Supper. Data `?v=20261230f`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-30: Fill gaps: Bird, Ortlund, Tsarfati, Warren and Keller
+Thirteen new views. Each quote was checked against its linked page.
+- **Michael F. Bird**, from his old blog: Spiritual gifts: Open but cautious; Eternal security: Perseverance; Missions: Exclusivism; After death: Conscious with Christ. Final judgment and Creation are now No single view.
+- **Dane Ortlund**, from his old blog: Spiritual gifts: Continuationist; Millennium: Amillennial *(inferred)*; Israel & the Church: One people *(inferred)*. These are from 2007 to 2012, and nothing newer was found.
+- **Amir Tsarfati**, from his ministry's transcripts: Daniel's 70th week: Still future; After death: Conscious with Christ; New creation: Annihilation & re-creation. Election is now No single view.
+- **Rick Warren**: Eternal security: Once saved, always saved; Lord's Supper: Memorial *(inferred)*.
+- **Tim Keller**: Lord's Supper: Spiritual presence, from his own paper.
+- **George MacDonald**, **Clark Pinnock**, **Paul Tripp** and **G. K. Beale**: no new views.
+- Views still to find among the 58 researched people: 302, down from 318.
 
 ### 2026-12-30: Fill gaps: Keener, Lewis and Keathley
 Nine new views. Each quote was checked against its linked page or book.

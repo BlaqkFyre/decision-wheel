@@ -1071,3 +1071,15 @@ Before: 385 blanks among 58 researched people (331 not found, 48 No single view,
 - **Strauss**: 308 Thirdmill pages were searched. He lists views of Genesis 1 without choosing.
 - **Bray**: his interviews at Her Theology (two), The Biblical Mind and Genesis Marks the Spot are all about sacrifice and holiness. He calls his tradition Sydney Anglican, but that alone isn't a view.
 - **Thirdmill** (https://thirdmill.org) has questions answered by named teachers. Bird, Bock and Grudem are there too, for later batches.
+
+## Filling gaps, batch 4: Keller, MacDonald, Warren, Pinnock, Tsarfati, Tripp, Beale, Bird, Ortlund (30 Dec 2026)
+Before: 376 blanks among 58 researched people (318 not found, 52 No single view, 6 Not applicable). After: 363 (302 not found, 55 No single view, 6 Not applicable).
+- **Bird**: all 2,365 posts on his old blog, https://euangelizomai.blogspot.com, were searched. It had a co-author, Joel Willitts, whose posts on hell weren't used; check "Posted by" each time. Bird calls the thief on the cross's paradise "the intermediate state".
+- **Ortlund**: all 2,381 posts on his old blog, https://dogmadoxa.blogspot.com (2006 to 2020), were searched. The millennium view comes from a question he asked "hypothetically" as a student, so it's inferred. Most posts there quote other writers, so those weren't used. Nothing on the Rapture, Antichrist, Revelation, Daniel 9 or the age of the earth.
+- **Tsarfati**: 18 transcripts of his Q&As and talks (PDFs, each naming its YouTube video). Co-hosts Barry Stagner and Mike Golay answer many questions, so only words marked AMIR were used. On baptism and the Lord's Supper only Stagner spoke.
+- **Warren**: two devotionals, a 2025 Christian Post report and his 2007 Newsweek debate. He rejects evolution but gives no age for the earth.
+- **Keller**: his paper on the Lord's Supper opened. Nothing of his own on eternal security. His baptism stays blank.
+- **Tripp**: 2,217 pages of https://www.paultripp.com were searched. Nothing on the seven topics still open that names a view.
+- **MacDonald**: 73 books on Project Gutenberg were searched. Nothing clear enough on missions.
+- **Pinnock**: only secondhand mentions on women. Baptist News and the JETS article (Saucy, 1994) refuse visits.
+- **Beale**: interviews at Credo add nothing. Books At a Glance and Eschatology Matters didn't open.
