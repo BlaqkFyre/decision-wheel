@@ -123,9 +123,18 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-30 | `3391ff7` | New person form: a better first look-up | The ten ideas from trying the form on five people. No views changed |
 | 2026-12-30 | `17b754c` | Tidy the to-do list | TODO.md only: open items at the top, repeats joined, finished items under Done |
 | 2026-12-30 | `a505376` | Fill gaps: Cahn, Lennox and Comer | Cahn: Final judgment, Election, Baptism, Missions. Lennox: Millennium, Reading Revelation, After death. Comer: Election. Better sources for four views |
-| 2026-12-30 | (next) | Fill gaps: Bruce, Athas and Adeyemo | Seven views added from the people's own words or trusted sources. F.F. Bruce: Eternal security, Spiritual gifts, Baptism, Lord's Supper. George Athas: Lord's Supper, New creation. Tokunboh Adeyemo: Spiritual gifts. Nothing new could be placed for Oskar Skarsaune, but two of his views got a newer source. |
+| 2026-12-30 | `3d3787c` | Fill gaps: Bruce, Athas and Adeyemo | Seven views added from the people's own words or trusted sources. F.F. Bruce: Eternal security, Spiritual gifts, Baptism, Lord's Supper. George Athas: Lord's Supper, New creation. Tokunboh Adeyemo: Spiritual gifts. Nothing new could be placed for Oskar Skarsaune, but two of his views got a newer source. |
+| 2026-12-30 | (next) | Fill gaps: Keener, Lewis and Keathley | Nine views added from the people's own words. Craig Keener: Creation, New creation, Atonement. C.S. Lewis: Eternal security, New creation, Spiritual gifts, Israel & the Church. Ken Keathley: After death, Atonement. Five more topics are now marked No single view, because the person says so. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-30: Fill gaps: Keener, Lewis and Keathley
+Nine new views. Each quote was checked against its linked page or book.
+- **Craig S. Keener**, from transcripts of his Acts and Romans lectures: Creation: Old-earth creation (it was No single view); New creation: Renewal; Atonement: Penal substitution. Israel & the Church, Election and Final judgment are now No single view. Spiritual gifts has a second source.
+- **C.S. Lewis**, from his books: Eternal security: Conditional; New creation: Renewal; Spiritual gifts: Open but cautious *(inferred)*; Israel & the Church: One people *(inferred)*. The Lord's Supper is No single view.
+- **Ken Keathley**: After death: Conscious with Christ; Atonement: Penal substitution *(inferred)*. Millennium is No single view: he weighs all three and picks none.
+- **Mark L. Strauss** and **Phil Bray**: no new views. Three of Strauss's blanks now say what he does say.
+- Views still to find among the 58 researched people: 318, down from 331.
 
 ### 2026-12-30: Fill gaps: Bruce, Athas and Adeyemo
 - **F.F. Bruce**: Perseverance of the saints (1987). Open but cautious on spiritual gifts, believer's baptism and spiritual presence in the Supper are inferred from his own words. Women in ministry has a second source.
