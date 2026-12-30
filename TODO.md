@@ -21,11 +21,9 @@ Rules: 2 sources per claim where possible, the person's own latest words first, 
 - [ ] Batch 3 leads: Strauss's 36 talks on Revelation and Keener's talks on election, atonement and Israel (audio or video only); Keener and Brown's *Not Afraid of the Antichrist* (Antichrist, Daniel 9); Keathley's chapter in *A Theology for the Church*; Bray's book *Leviticus is Fun*
 - [ ] Batch 4 leads: Bird's *Evangelical Theology* (final judgment, creation) and his subscriber-only posts; Tsarfati's *Discovering Daniel* and *Has the Tribulation Begun?*; Pinnock's chapter in *Women, Authority and the Bible*; Redeemer's paper on infant baptism (Keller); Beale's *New Testament Biblical Theology*
 - [ ] Better sources, in their own words: Keller (Security), Chandler (Security), Wright (Millennium, Daniel 9), Sproul (Gifts), Piper (Revelation)
-- [ ] Atonement still blank: Tsarfati, Lennox, Cahn, Gregg, Bruce, Jerome, Pawson, Beale. Lewis stays unplaced on purpose
-- [ ] George MacDonald on the Atonement: Victory & restoration (inferred) or Moral influence? He refused to offer a theory
-- [ ] Origen on the millennium (De Principiis 2.11); Gregg on Israel & the Church
-- [ ] Audio-only leads: DeYoung on Daniel 9 (1 Dec 2019), Comer on the rapture (2014), Pawson on science and Genesis
-- [ ] A source on premillennialists who don't take the 1,000 years literally, then reword that topic
+- [ ] Atonement still blank: Tsarfati, Lennox, Cahn, Bruce, Jerome, Pawson, Beale. Lewis stays unplaced on purpose
+- [ ] Audio-only leads: DeYoung on Daniel 9 (1 Dec 2019), Comer on the rapture (2014), Pawson on science and Genesis, Hayford on Genesis 1-2 (1976)
+- [ ] Check every older quote in the app against its linked page by script (one of Gregg's turned out to be a paraphrase)
 - [ ] More voices from before 1900: Luther, Wesley, Spurgeon, Anselm
 - [ ] Academic sources, next pair: Walvoord and Gentry, then Storms and Ortlund, then Adeyemo. Ask Luke first
 - [ ] Each session: check the research queue (`added` in index.html). Empty on 30 Dec 2026
@@ -55,6 +53,7 @@ Free sources only, no paid AI. The site finds who someone is, their books, paper
 - [x] Batch 2: Bruce, Adeyemo, Athas, Skarsaune (30 Dec 2026): 7 views added
 - [x] Batch 3: Keathley, Strauss, Keener, Lewis, Bray (30 Dec 2026): 9 views added, 5 more marked No single view
 - [x] Batch 4: Keller, MacDonald, Warren, Pinnock, Tsarfati, Tripp, Beale, Bird, Ortlund (30 Dec 2026): 13 views added, 3 more marked No single view
+- [x] Batch 5: Hayford (5), Walvoord (2), Gregg, Stanley, Carson (30 Dec 2026): 10 views added, 3 more marked No single view. Clearer premillennial wording. MacDonald on the Atonement, Origen on the millennium and Gregg on Israel settled
 
 ### Next up — offline on PC and mobile (git repo)
 - [x] Repo cloned with GitHub Desktop to `Documents\GitHub\decision-wheel`; Claude writes files there, Luke commits & pushes

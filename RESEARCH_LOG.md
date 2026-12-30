@@ -1083,3 +1083,14 @@ Before: 376 blanks among 58 researched people (318 not found, 52 No single view,
 - **MacDonald**: 73 books on Project Gutenberg were searched. Nothing clear enough on missions.
 - **Pinnock**: only secondhand mentions on women. Baptist News and the JETS article (Saucy, 1994) refuse visits.
 - **Beale**: interviews at Credo add nothing. Books At a Glance and Eschatology Matters didn't open.
+
+## Fill gaps, batch 5 (30 Dec 2026)
+- **What worked**: searching one trusted site at a time. OnePlace has full transcripts of many broadcasts (The Narrow Path, In Touch), and Jack Hayford's site has his study guides as PDFs.
+- **Hayford**: "Studies in the Book of Revelation" (1991), "Unlocking the End-Book" (1998), "Keys to Revelation" (2010) and "Why Stand With Israel Today?" (2002, 2010). The Daniel 9 message (1982) is audio; the view rests on his ministry's written summary. Genesis 1-2 (1976) is audio only and not heard.
+- **Gregg**: Narrow Path transcripts of 29 Dec 2025, 9 Mar, 12 Mar and 16 Sep 2026. A 2024 forum post at https://forums.sermonindex.net/d/66490 copies a longer answer of his on the atonement ("I still believe in Penal Substitution"), which agrees. The older note "moved away from the traditional view" was not his wording, so it was replaced.
+- **Walvoord**: The Person of the Holy Spirit, and his article on Philippians 4. He doesn't discuss women as pastors by name, so that one is inferred.
+- **Stanley**: rebroadcasts of older sermons (he died in 2023). On people who never heard, he says God judges by the light they had, but not whether they can be saved.
+- **Carson**: Q&A in South Africa with Mark Dever; Thirdmill's forum answers (lesson 233).
+- **Premillennial wording**: https://thirdmill.org/seminary/lesson.asp/vid/233. Douglas Moo: "the thousand years could be a symbolic number". David Chapman: "not necessarily exact to the day, it may be more of a metaphor for an extended period of time".
+- **Looked, nothing clear**: Lennox, Cahn, Bruce, Jerome, Pawson and Tsarfati on the atonement; Wright on Daniel 9 and the millennium; Sproul on gifts; Piper on Revelation and Daniel 9; Keller and Chandler on security; Begg on creation and the rapture; Jeremiah and Swindoll on creation and missions; Laurie on women; Bock on the Lord's Supper, creation and women (as host he mostly asks the questions).
+- **Sites not used**: podscripts.co asks AI tools not to read it (its robots file), so it won't be used again; older links to it stay for people to follow. ntwrightpage.com now shows a browser check. theos.org didn't open.

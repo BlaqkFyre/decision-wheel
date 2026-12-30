@@ -125,9 +125,21 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-30 | `a505376` | Fill gaps: Cahn, Lennox and Comer | Cahn: Final judgment, Election, Baptism, Missions. Lennox: Millennium, Reading Revelation, After death. Comer: Election. Better sources for four views |
 | 2026-12-30 | `3d3787c` | Fill gaps: Bruce, Athas and Adeyemo | Seven views added from the people's own words or trusted sources. F.F. Bruce: Eternal security, Spiritual gifts, Baptism, Lord's Supper. George Athas: Lord's Supper, New creation. Tokunboh Adeyemo: Spiritual gifts. Nothing new could be placed for Oskar Skarsaune, but two of his views got a newer source. |
 | 2026-12-30 | `40e43fc` | Fill gaps: Keener, Lewis and Keathley | Nine views added from the people's own words. Craig Keener: Creation, New creation, Atonement. C.S. Lewis: Eternal security, New creation, Spiritual gifts, Israel & the Church. Ken Keathley: After death, Atonement. Five more topics are now marked No single view, because the person says so. |
-| 2026-12-30 | (next) | Fill gaps: Bird, Ortlund, Tsarfati, Warren and Keller | Thirteen views added from the people's own words. Michael Bird: gifts, security, missions and after death. Dane Ortlund: millennium (inferred), gifts and Israel (inferred). Amir Tsarfati: Daniel's 70th week, after death and new creation. Rick Warren: security and the Lord's Supper (inferred). Tim Keller: the Lord's Supper. Data `?v=20261230f`. |
+| 2026-12-30 | 52baf64 | Fill gaps: Bird, Ortlund, Tsarfati, Warren and Keller | Thirteen views added from the people's own words. Michael Bird: gifts, security, missions and after death. Dane Ortlund: millennium (inferred), gifts and Israel (inferred). Amir Tsarfati: Daniel's 70th week, after death and new creation. Rick Warren: security and the Lord's Supper (inferred). Tim Keller: the Lord's Supper. Data `?v=20261230f`. |
+| 2026-12-30 | (next) | Fill gaps: Gregg, Hayford, Walvoord, Stanley and Carson | Ten new views from the people's own words. Steve Gregg: missions. Jack Hayford: rapture, Israel, Daniel's 70th week, the Antichrist and new creation. John Walvoord: missions and women. Charles Stanley: gifts. D.A. Carson: baptism. No single view: Gregg (atonement), Hayford (Revelation), Carson (Lord's Supper). Clearer premillennial description. Data files now use `?v=20261230g`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-30: Fill gaps: Gregg, Hayford, Walvoord, Stanley and Carson
+Ten new views. Each quote was checked against its linked page.
+- **Jack Hayford**, from his own study guides (1991 to 2010): Rapture: Mid-trib / Pre-wrath (it was No single view); New creation: Annihilation & re-creation; The Antichrist: Future individual *(inferred)*; Israel & the Church: Distinct *(inferred)*. Daniel's 70th week: Fulfilled in Christ, from his ministry's summary of a 1982 message. Reading Revelation is now No single view.
+- **John Walvoord**: Missions: Exclusivism; Women in ministry: Complementarian *(inferred)*.
+- **Steve Gregg**, from his 2026 radio programmes: Missions: Inclusivism. Atonement is now No single view: he accepts penal substitution but won't choose one view. His note on hell now uses his exact words, with links.
+- **Charles Stanley**: Spiritual gifts: Open but cautious *(inferred)*.
+- **D.A. Carson**: Baptism: Believer's. The Lord's Supper is No single view. Millennium has a second kind of source: his own answer on why he is premillennial.
+- **George MacDonald**: Atonement stays at Victory & restoration *(inferred)*, with a second quote.
+- **Millennium topic**: the premillennial description no longer says the 1,000 years must be literal. Douglas Moo and David Chapman, both premillennial, say the number may be symbolic. The survey has the same wording.
+- Views still to find among the 58 researched people: 290, down from 302.
 
 ### 2026-12-30: Fill gaps: Bird, Ortlund, Tsarfati, Warren and Keller
 Thirteen new views. Each quote was checked against its linked page.

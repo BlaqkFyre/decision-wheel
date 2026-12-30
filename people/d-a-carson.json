@@ -29,6 +29,12 @@
    "sources": [
     {
      "kind": "web",
+     "quote": "The most compelling reason to affirm historic premillennialism is a number of Scriptures that do not easily fit into any other pattern",
+     "title": "Thirdmill: The Coming of the King, forum answers",
+     "url": "https://thirdmill.org/seminary/lesson.asp/vid/233"
+    },
+    {
+     "kind": "web",
      "quote": "Historic premillennialism, in my view, handles many, many, many texts well",
      "title": "Revelation (Part 24), transcript",
      "url": "https://www.thegospelcoalition.org/sermon/revelation-part-24/"
@@ -162,9 +168,17 @@
    "note": "He says only apostleship 'in the tightly defined sense' has ended, but rejects tongues as proof of a second blessing."
   },
   "Baptism": {
-   "blank": "nf",
-   "note": "Looked in his talks, Q&As and articles on The Gospel Coalition site.",
-   "sources": []
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "I’m speaking now as a Reformed Baptist",
+     "title": "Q&A 2 (D. A. Carson and Mark Dever in South Africa), transcript",
+     "url": "https://www.thegospelcoalition.org/sermon/q-a-2-d-a-carson-and-mark-dever-in-south-africa/"
+    }
+   ],
+   "pick": "Believer's baptism",
+   "basis": "own",
+   "note": "He was asked at what age people should be baptised. As a pastor he baptised children only once the elders were satisfied of their faith."
   },
   "Missions & the unreached": {
    "sources": [
@@ -223,9 +237,16 @@
    "note": "He ties the limit to the church's recognised teaching authority."
   },
   "Lord's Supper": {
-   "blank": "nf",
-   "note": "Looked in his talks, Q&As and articles on The Gospel Coalition site.",
-   "sources": []
+   "blank": "held",
+   "note": "On the term 'real presence' he says it depends on what is meant, and he avoids naming a view.",
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "There are contexts in which I could affirm the real presence at the Lord’s Table and contexts in which I would deny it",
+     "title": "The Spirituality of the Gospel of John (Part 5), transcript",
+     "url": "https://www.thegospelcoalition.org/sermon/the-spirituality-of-the-gospel-of-john-part-5/"
+    }
+   ]
   },
   "Atonement": {
    "sources": [
