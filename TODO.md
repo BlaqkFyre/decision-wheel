@@ -17,7 +17,7 @@ Tidied 30 Dec 2026: open items are at the top, once each. Finished ones are unde
 ## Research: fill the gaps
 Rules: 2 sources per claim where possible, the person's own latest words first, a quote and link for every view, and "Not found yet" rather than a guess.
 - [ ] Batch 1 leads: Lennox's book *God, AI and the End of History* (Israel, the rapture, the millennium); McLaughlin's *Confronting Christianity* (Genesis) and her podcast episode on women preaching; Comer's two talks on the Lord's Supper (audio)
-- [ ] Batch 2: Bruce, Adeyemo, Athas, Skarsaune
+- [ ] Batch 2 leads: Bruce's commentaries on Revelation, Thessalonians and Romans (the Internet Archive now blocks our searches inside them, so a paper copy or a library loan is needed); Adeyemo's 1994 article on the church in Africa; Skarsaune's *Etterlyst: Bergprekenens Jesus*
 - [ ] Batch 3: Keathley (his other topics), Strauss, Keener, Lewis, Bray (and better sources for Bray's inferred views)
 - [ ] Then: Keller, MacDonald, Warren, Pinnock (women in ministry), Tsarfati, Tripp, Beale, Bird, Ortlund
 - [ ] Better sources, in their own words: Keller (Security, and his Lord's Supper article if it opens), Chandler (Security), Wright (Millennium, Daniel 9), Sproul (Gifts), Piper (Revelation)
@@ -52,6 +52,7 @@ Free sources only, no paid AI. The site finds who someone is, their books, paper
 
 ### Research: fill the gaps
 - [x] Batch 1: Comer, Lennox, McLaughlin, Cahn (30 Dec 2026): 8 views added
+- [x] Batch 2: Bruce, Adeyemo, Athas, Skarsaune (30 Dec 2026): 7 views added
 
 ### Next up — offline on PC and mobile (git repo)
 - [x] Repo cloned with GitHub Desktop to `Documents\GitHub\decision-wheel`; Claude writes files there, Luke commits & pushes

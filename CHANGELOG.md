@@ -122,9 +122,18 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-30 | `01526ee` | Mark sources GitHub can't open as seen | Michael F. Bird, Craig S. Keener, G. K. Beale: 15 sources marked as seen. No views changed |
 | 2026-12-30 | `3391ff7` | New person form: a better first look-up | The ten ideas from trying the form on five people. No views changed |
 | 2026-12-30 | `17b754c` | Tidy the to-do list | TODO.md only: open items at the top, repeats joined, finished items under Done |
-| 2026-12-30 | (next) | Fill gaps: Cahn, Lennox and Comer | Cahn: Final judgment, Election, Baptism, Missions. Lennox: Millennium, Reading Revelation, After death. Comer: Election. Better sources for four views |
+| 2026-12-30 | `a505376` | Fill gaps: Cahn, Lennox and Comer | Cahn: Final judgment, Election, Baptism, Missions. Lennox: Millennium, Reading Revelation, After death. Comer: Election. Better sources for four views |
+| 2026-12-30 | (next) | Fill gaps: Bruce, Athas and Adeyemo | Seven views added from the people's own words or trusted sources. F.F. Bruce: Eternal security, Spiritual gifts, Baptism, Lord's Supper. George Athas: Lord's Supper, New creation. Tokunboh Adeyemo: Spiritual gifts. Nothing new could be placed for Oskar Skarsaune, but two of his views got a newer source. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-30: Fill gaps: Bruce, Athas and Adeyemo
+- **F.F. Bruce**: Perseverance of the saints (1987). Open but cautious on spiritual gifts, believer's baptism and spiritual presence in the Supper are inferred from his own words. Women in ministry has a second source.
+- **George Athas**: spiritual presence in the Supper (2019), and renewal of creation (inferred).
+- **Tokunboh Adeyemo**: gifts continue (inferred).
+- **Oskar Skarsaune**: no new views. Rapture and Israel & the Church now also link to his 2023 article.
+- Eight blanks now say what was found and why it isn't enough.
+- Views still to find among the 58 researched people: 331, down from 338.
 
 ### 2026-12-30: Fill gaps: Cahn, Lennox and Comer
 Eight new views. Each quote was checked against its linked page.
