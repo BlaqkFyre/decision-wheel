@@ -120,7 +120,8 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-29 | `6b44537` | New person form: searched but not found, a second page and same-name warnings | Mark L. Strauss: notes on where the 12 blank topics were searched, and Bethel's staff page added |
 | 2026-12-30 | `cd15c5a` | Five people added: Pawson, Carson, Bird, Keener and Beale | People added: David Pawson, D. A. Carson, Michael F. Bird, Craig S. Keener, G. K. Beale. TODO: ideas for the form from trying it on all five |
 | 2026-12-30 | `01526ee` | Mark sources GitHub can't open as seen | Michael F. Bird, Craig S. Keener, G. K. Beale: 15 sources marked as seen. No views changed |
-| 2026-12-30 | (next) | New person form: a better first look-up | The ten ideas from trying the form on five people. No views changed |
+| 2026-12-30 | `3391ff7` | New person form: a better first look-up | The ten ideas from trying the form on five people. No views changed |
+| 2026-12-30 | (next) | Tidy the to-do list | TODO.md only: open items at the top, repeats joined, finished items under Done |
 
 ## People and topic changes in detail (from 8 Oct 2026)
 
