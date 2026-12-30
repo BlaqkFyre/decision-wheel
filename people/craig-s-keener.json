@@ -1,0 +1,203 @@
+{
+ "name": "Craig S. Keener",
+ "family": {
+  "id": "baptist",
+  "status": "m"
+ },
+ "life": "b. 1960",
+ "eras": [
+  "H",
+  "M"
+ ],
+ "known": "New Testament scholar known for the IVP Bible Background Commentary and for large works on Acts and miracles. A former atheist.",
+ "church": "Professor of New Testament (Grimm Chair), Asbury Theological Seminary",
+ "tradition": [
+  "Baptist",
+  "Charismatic",
+  "Evangelical"
+ ],
+ "christian": "yes",
+ "studied": "Central Bible College; Assemblies of God Theological Seminary; Duke University (PhD)",
+ "about": "https://craigkeener.com/about/",
+ "about2": "https://asburyseminary.edu/faculty/craig-keener/",
+ "books": [
+  "The IVP Bible Background Commentary: New Testament",
+  "Miracles",
+  "Acts: An Exegetical Commentary",
+  "Spirit Hermeneutics",
+  "Paul, Women & Wives",
+  "Revelation (NIV Application Commentary)",
+  "Not Afraid of the Antichrist (with Michael L. Brown)",
+  "Impossible Love (with Médine Moussounga Keener)"
+ ],
+ "views": {
+  "Millennium": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "Historical premillennialists (e.g. G.E. Ladd, C. Keener, B. Witherington)",
+     "title": "Michael F. Bird, New Creation Millennialism (2026)",
+     "url": "https://michaelfbird.substack.com/p/new-creation-millennialism"
+    },
+    {
+     "kind": "web",
+     "quote": "premillennialists have an easier time explaining Revelation 20 itself, but amillennialists other end-time passages",
+     "title": "Context of Genre: Revelation, by Keener, Pneuma Review",
+     "url": "https://pneumareview.com/rightly-understanding-gods-word-context-of-genre-revelation-by-craig-s-keener/3/"
+    }
+   ],
+   "pick": "Premillennial",
+   "basis": "others",
+   "note": "The second source is his own, and more cautious."
+  },
+  "Rapture timing": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "Christians will be raptured before suffering great tribulation (contrast 2 Thess 1:5—2:4; 2 Pet 3:9-13",
+     "title": "Believe Whatever You Want—But What If It’s Wrong? (his site)",
+     "url": "https://craigkeener.com/believe-whatever-you-want-but-what-if-its-wrong/"
+    },
+    {
+     "kind": "web",
+     "quote": "could not find any evidence of that particular end times belief",
+     "title": "End times authors reject pre-tribulation rapture, Christian Post",
+     "url": "https://christianpost.com/podcast/end-times-authors-reject-pre-tribulation-rapture.html"
+    }
+   ],
+   "pick": "Post-tribulation",
+   "basis": "own",
+   "note": "From his list of beliefs people like but should test against the Bible. He co-wrote Not Afraid of the Antichrist against a pre-tribulation rapture."
+  },
+  "Reading Revelation": {
+   "blank": "held",
+   "note": "He reads it as speaking to its first readers, to the church in every age, and about the future.",
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "It also speaks about the future, in addition to the present and the past",
+     "title": "Context of Genre: Revelation, Pneuma Review",
+     "url": "https://pneumareview.com/rightly-understanding-gods-word-context-of-genre-revelation-by-craig-s-keener/3/"
+    }
+   ]
+  },
+  "Israel & the Church": {
+   "blank": "nf",
+   "note": "Looked on his site. He rejects seeing the church 'as a replacement for Israel', but the posts found don't say more; his talk on it is video only.",
+   "sources": []
+  },
+  "Daniel's 70th week": {
+   "blank": "nf",
+   "note": "Looked on his site, craigkeener.com, and in the interviews found.",
+   "sources": []
+  },
+  "The Antichrist": {
+   "blank": "nf",
+   "note": "Looked on his site, craigkeener.com, and in the interviews found.",
+   "sources": []
+  },
+  "Final judgment": {
+   "blank": "nf",
+   "note": "Looked on his site. He rejects the idea that everyone will be saved, but doesn't say there whether punishment lasts for ever.",
+   "sources": []
+  },
+  "After death": {
+   "blank": "nf",
+   "note": "Looked on his site, craigkeener.com, and in the interviews found.",
+   "sources": []
+  },
+  "New creation": {
+   "blank": "nf",
+   "note": "Looked on his site, craigkeener.com, and in the interviews found.",
+   "sources": []
+  },
+  "Election": {
+   "blank": "nf",
+   "note": "Looked on his site, craigkeener.com, and in the interviews found.",
+   "sources": []
+  },
+  "Spiritual gifts": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "The Bible nowhere teaches that spiritual gifts will cease",
+     "title": "Listening for God’s Voice and Heart in Scripture, Pneuma Review interview",
+     "url": "https://pneumareview.com/listening-for-gods-voice-and-heart-in-scripture-a-conversation-with-craig-s-keener/2/"
+    }
+   ],
+   "pick": "Continuationist",
+   "basis": "own"
+  },
+  "Baptism": {
+   "blank": "nf",
+   "note": "Looked on his site. He is an ordained Baptist minister, but no statement of his own on infant baptism was found.",
+   "sources": []
+  },
+  "Missions & the unreached": {
+   "blank": "nf",
+   "note": "Looked on his site, craigkeener.com, and in the interviews found.",
+   "sources": []
+  },
+  "Eternal security": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "A wide array of texts warn that a person will be lost if they do not persevere",
+     "title": "Once Saved, Always Saved? Maybe Not (his site)",
+     "url": "https://craigkeener.com/once-saved-always-saved-maybe-not/"
+    },
+    {
+     "kind": "web",
+     "quote": "A person who has professed Christ can never turn away from the faith and be lost (contrast Gal 5:4; Heb 6:4-8",
+     "title": "Believe Whatever You Want—But What If It’s Wrong? (his site)",
+     "url": "https://craigkeener.com/believe-whatever-you-want-but-what-if-its-wrong/"
+    }
+   ],
+   "pick": "Conditional security",
+   "basis": "own",
+   "note": "The second is from his list of beliefs people like but should test against the Bible."
+  },
+  "Creation": {
+   "blank": "held",
+   "note": "He says Genesis 1 isn't meant to tell us how old the earth is, and that young-earth creationism may obscure its message. He doesn't choose another view.",
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "Genesis is not interested in our curiosity about the age of the earth",
+     "title": "Creation as God’s Lavish Love (his site)",
+     "url": "https://craigkeener.com/creation-as-gods-lavish-love-genesis-1/"
+    }
+   ]
+  },
+  "Women in ministry": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "gender should be irrelevant as a consideration for ministry",
+     "title": "Women in Ministry (his site)",
+     "url": "https://craigkeener.com/women-in-ministry/"
+    }
+   ],
+   "pick": "Egalitarian",
+   "basis": "own",
+   "note": "He ends: 'Today we should affirm those whom God calls, whether male or female'."
+  },
+  "Lord's Supper": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "I believe that by the Spirit we share in a genuine spiritual experience. I don’t see it as Christ’s physical presence in the same way as the incarnation",
+     "title": "Is It Literally His Body and Blood? (his site)",
+     "url": "https://craigkeener.com/is-it-literally-his-body-and-blood-mark-1422-24/"
+    }
+   ],
+   "pick": "Spiritual presence",
+   "basis": "own"
+  },
+  "Atonement": {
+   "blank": "nf",
+   "note": "Looked on his site, craigkeener.com, and in the interviews found.",
+   "sources": []
+  }
+ }
+}

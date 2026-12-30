@@ -29,6 +29,16 @@ Old copies in Downloads (`decision_wheel.html`, `decision_wheel_TODO.md`) are no
   - [x] Allow a second page about them (school or CV), so roles and dates can be confirmed
   - [x] Warn about other people with the same name
   - [x] Remind: is this their own view, or are they explaining someone else's?
+- New person form, ideas from trying it on five people, 30 Dec 2026 (best first):
+  - [ ] Fix: "Author of <book>" from Open Library is offered as their church or role, and labelled "Wikipedia says" (seen with Craig Keener)
+  - [ ] Show matches as soon as they arrive, and give up on books after a few seconds. Open Library was slow or down, and D. A. Carson got nothing filled in
+  - [ ] Suggest their own website from Wikidata as "Their own page" (davidpawson.org, craigkeener.com and gkbeale.com were the best sources)
+  - [ ] "Search their own site" links for each topic. WordPress and Substack sites can be searched this way, and it found most of Bird's and Keener's views
+  - [ ] Add to "Where to look": statement of faith, sermon transcripts (The Gospel Coalition, SermonIndex) and podcast transcripts
+  - [ ] Tidy the matches: merge the same person listed twice, and hide people who only share a surname (Johnny Carson, Brad Bird)
+  - [ ] Tidy the suggestions: list each school once, leave out foreign-language editions and other people's books ("Iskandar" was offered for Bird)
+  - [ ] Use the first line of the Wikipedia article for role and church hints, still to be confirmed (it said Bird is an Anglican priest, but the form offered only "Theologian")
+  - [ ] Extra reminders: check who wrote a post on a shared blog, use the newest statement if they changed their mind, and don't use subscriber-only posts you can't read in full
 - [ ] Try it once for real on GitHub: save a person from the form, read the check's comment, merge
 
 ## Goal: live research from the site (free sources only, no paid AI)

@@ -1,0 +1,202 @@
+{
+ "name": "G. K. Beale",
+ "family": {
+  "id": "reformed",
+  "status": "m"
+ },
+ "life": "b. 1949",
+ "eras": [
+  "H",
+  "M"
+ ],
+ "known": "New Testament scholar known for his commentary on Revelation and for his work on how the New Testament uses the Old.",
+ "church": "Professor of New Testament, Reformed Theological Seminary, Dallas; Orthodox Presbyterian minister",
+ "tradition": [
+  "Reformed",
+  "Presbyterian"
+ ],
+ "christian": "yes",
+ "studied": "Southern Methodist University; Dallas Theological Seminary (ThM); University of Cambridge (PhD)",
+ "about": "https://www.gkbeale.com/about",
+ "about2": "https://rts.edu/people/dr-gregory-k-beale/",
+ "books": [
+  "The Book of Revelation (NIGTC)",
+  "A New Testament Biblical Theology",
+  "The Temple and the Church's Mission",
+  "We Become What We Worship",
+  "Commentary on the New Testament Use of the Old Testament (with D. A. Carson)",
+  "Handbook on the New Testament Use of the Old Testament",
+  "Union with the Resurrected Christ"
+ ],
+ "views": {
+  "Millennium": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "I believe there’s a millennium, I just believe it’s spiritual and beginning now",
+     "title": "Interview with Nancy Guthrie, Blessed podcast, episode 10 (transcript)",
+     "url": "https://www.crossway.org/articles/blessed-time-symbolism-and-imagery-in-revelation-with-greg-beale-episode-10/"
+    }
+   ],
+   "pick": "Amillennial",
+   "basis": "own",
+   "note": "He says he dislikes the word amillennial, because it sounds like 'no millennium'."
+  },
+  "Rapture timing": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "There will be an escalation of the present tribulation when the incarnate Antichrist appears at the end of history",
+     "title": "Sizemore Lectures, Midwestern Journal of Theology 10.1 (2011, PDF)",
+     "url": "https://gospelstudies.org.uk/biblicalstudies/pdf/midwestern-journal-theology/vols/10-1.pdf"
+    },
+    {
+     "kind": "web",
+     "quote": "The final tribulation isn’t universal yet but it has begun",
+     "title": "Interview, part 2 (2009)",
+     "url": "https://subversive1.blogspot.com/2009/06/interview-dr-gk-beale-part-2.html"
+    }
+   ],
+   "pick": "Post-tribulation",
+   "basis": "own",
+   "note": "He teaches that the tribulation began with the first Christians, and that the church goes through it."
+  },
+  "Reading Revelation": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "I like to call the book of Revelation not just a futurology, but it’s a redemptive, historical, psychology",
+     "title": "Interview with Nancy Guthrie, Blessed podcast, episode 10 (transcript)",
+     "url": "https://www.crossway.org/articles/blessed-time-symbolism-and-imagery-in-revelation-with-greg-beale-episode-10/"
+    },
+    {
+     "kind": "web",
+     "quote": "a Redemptive-Historical Form of Modified Idealism",
+     "title": "Review quoting his commentary, pages 44–48, Things Above",
+     "url": "https://thingsabove.us/book-review-the-book-of-revelation-beale/"
+    }
+   ],
+   "pick": "Idealist",
+   "basis": "own",
+   "note": "He calls his view eclectic, and still expects Christ's return and a final fulfilment."
+  },
+  "Israel & the Church": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "what was prophesied about Israel is fulfilled in the church",
+     "title": "Interview with Nancy Guthrie, Blessed podcast, episode 10 (transcript)",
+     "url": "https://www.crossway.org/articles/blessed-time-symbolism-and-imagery-in-revelation-with-greg-beale-episode-10/"
+    },
+    {
+     "kind": "web",
+     "quote": "Christ and the church are seen by the New Testament as the true Israel",
+     "title": "Sizemore Lectures, Midwestern Journal of Theology 10.1 (2011, PDF)",
+     "url": "https://gospelstudies.org.uk/biblicalstudies/pdf/midwestern-journal-theology/vols/10-1.pdf"
+    }
+   ],
+   "pick": "One people (Covenant)",
+   "basis": "own"
+  },
+  "Daniel's 70th week": {
+   "blank": "nf",
+   "note": "Looked in his interviews and lectures online and on gkbeale.com. Not guessed from his church's confession.",
+   "sources": []
+  },
+  "The Antichrist": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "There will be an escalation of the present tribulation when the incarnate Antichrist appears at the end of history",
+     "title": "Sizemore Lectures, Midwestern Journal of Theology 10.1 (2011, PDF)",
+     "url": "https://gospelstudies.org.uk/biblicalstudies/pdf/midwestern-journal-theology/vols/10-1.pdf"
+    }
+   ],
+   "pick": "Future individual",
+   "basis": "own",
+   "note": "He adds that the Antichrist is already at work through false teachers."
+  },
+  "Final judgment": {
+   "blank": "nf",
+   "note": "Looked in his interviews and lectures online and on gkbeale.com. Not guessed from his church's confession.",
+   "sources": []
+  },
+  "After death": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "when they die they go into a further escalation of resurrection life",
+     "title": "Interview with Nancy Guthrie, Blessed podcast, episode 10 (transcript)",
+     "url": "https://www.crossway.org/articles/blessed-time-symbolism-and-imagery-in-revelation-with-greg-beale-episode-10/"
+    }
+   ],
+   "pick": "Conscious with Christ",
+   "basis": "own"
+  },
+  "New creation": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "the destruction of the present cosmos, the creation of a completely new heavens and earth",
+     "title": "Sizemore Lectures, Midwestern Journal of Theology 10.1 (2011, PDF)",
+     "url": "https://gospelstudies.org.uk/biblicalstudies/pdf/midwestern-journal-theology/vols/10-1.pdf"
+    }
+   ],
+   "pick": "Annihilation & re-creation",
+   "basis": "own",
+   "note": "From his list of prophecies still to be fulfilled when Christ returns."
+  },
+  "Election": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "I became what I would call Reformed soteriologically, which meant that I believe that it’s only by the grace of God that you’re saved and that one is elected",
+     "title": "Interview with Nancy Guthrie, Blessed podcast, episode 10 (transcript)",
+     "url": "https://www.crossway.org/articles/blessed-time-symbolism-and-imagery-in-revelation-with-greg-beale-episode-10/"
+    }
+   ],
+   "pick": "Calvinist",
+   "basis": "own"
+  },
+  "Spiritual gifts": {
+   "blank": "nf",
+   "note": "Looked in his interviews and lectures online and on gkbeale.com. Not guessed from his church's confession.",
+   "sources": []
+  },
+  "Baptism": {
+   "blank": "nf",
+   "note": "Looked in his interviews and lectures online and on gkbeale.com. Not guessed from his church's confession.",
+   "sources": []
+  },
+  "Missions & the unreached": {
+   "blank": "nf",
+   "note": "Looked in his interviews and lectures online and on gkbeale.com. Not guessed from his church's confession.",
+   "sources": []
+  },
+  "Eternal security": {
+   "blank": "nf",
+   "note": "Looked in his interviews and lectures online and on gkbeale.com. Not guessed from his church's confession.",
+   "sources": []
+  },
+  "Creation": {
+   "blank": "nf",
+   "note": "Looked in his interviews and lectures online and on gkbeale.com. Not guessed from his church's confession.",
+   "sources": []
+  },
+  "Women in ministry": {
+   "blank": "nf",
+   "note": "Looked in his interviews and lectures online and on gkbeale.com. Not guessed from his church's confession.",
+   "sources": []
+  },
+  "Lord's Supper": {
+   "blank": "nf",
+   "note": "Looked in his interviews and lectures online and on gkbeale.com. Not guessed from his church's confession.",
+   "sources": []
+  },
+  "Atonement": {
+   "blank": "nf",
+   "note": "Looked in his interviews and lectures online and on gkbeale.com. Not guessed from his church's confession.",
+   "sources": []
+  }
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "name": "David Pawson",
+ "family": {
+  "id": "baptist",
+  "status": "m"
+ },
+ "life": "1930–2020",
+ "eras": [
+  "H",
+  "M"
+ ],
+ "known": "British Bible teacher known for Unlocking the Bible, his overview of every book of the Bible, and for his talks on the end times and Israel.",
+ "church": "Minister, Millmead Centre, Guildford",
+ "tradition": [
+  "Baptist",
+  "Evangelical",
+  "Charismatic"
+ ],
+ "christian": "yes",
+ "studied": "Durham University (agriculture); Cambridge University (MA, theology)",
+ "about": "https://davidpawson.org/about",
+ "about2": "https://www.premierchristianity.com/Blog/David-Pawson-1930-2020-One-of-the-greatest-Bible-teachers-of-his-generation",
+ "books": [
+  "Unlocking the Bible",
+  "When Jesus Returns",
+  "The Normal Christian Birth",
+  "Once Saved, Always Saved?",
+  "Leadership is Male",
+  "The Road to Hell",
+  "Defending Christian Zionism",
+  "Come With Me Through Revelation"
+ ],
+ "views": {
+  "Millennium": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "I am what's called a classical premillennialist and that means simply that I believe that the early church was right",
+     "title": "Revelation 20, the Millennium (talk, transcript)",
+     "url": "https://sermonindex.net/pdf-text/pdf/d/david-pawson--revelation-09-revelation-20-the-millennium.pdf"
+    },
+    {
+     "kind": "web",
+     "quote": "bodily return of Jesus to rule on earth",
+     "title": "His statement of faith (PDF, linked from his official site)",
+     "url": "https://www.davidpawson.co.uk/wp-content/uploads/2022/11/Statement_of_Faith_DPTT.pdf"
+    }
+   ],
+   "pick": "Premillennial",
+   "basis": "own"
+  },
+  "Rapture timing": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "I believe Christians will go through the Big Trouble or the Great Tribulation",
+     "title": "The Rapture (talk, transcript)",
+     "url": "https://sermonindex.net/pdf-text/pdf/d/david-pawson--revelation-08-the-rapture.pdf"
+    }
+   ],
+   "pick": "Post-tribulation",
+   "basis": "own"
+  },
+  "Reading Revelation": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "The Futurist approach I have great sympathy with and indeed I will largely take that position as regards the middle section",
+     "title": "Different approaches to interpretation (talk, transcript)",
+     "url": "https://sermonindex.net/pdf-text/pdf/d/david-pawson--revelation-04-different-approaches-to-interpretation.pdf"
+    }
+   ],
+   "pick": "Futurist",
+   "basis": "own",
+   "note": "He draws on other approaches for the rest of the book."
+  },
+  "Israel & the Church": {
+   "blank": "held",
+   "note": "He rejects both replacement theology and the dispensational separation of the two: Jews and Gentiles share one Jewish olive tree, and Israel keeps its place.",
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "Replacement theology, which began in Rome, is not the truth",
+     "title": "The Church and Israel (talk, transcript)",
+     "url": "https://sermonindex.net/pdf-text/pdf/d/david-pawson--the-church-and-israel.pdf"
+    }
+   ]
+  },
+  "Daniel's 70th week": {
+   "blank": "nf",
+   "note": "Looked in his end-times and Revelation talks. He expects a final three and a half years of trouble, but the pages found don't explain the 70 weeks.",
+   "sources": []
+  },
+  "The Antichrist": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "there are many Antichrists but they're all foreshadowing the big one and he's not here yet",
+     "title": "Different approaches to interpretation (talk, transcript)",
+     "url": "https://sermonindex.net/pdf-text/pdf/d/david-pawson--revelation-04-different-approaches-to-interpretation.pdf"
+    }
+   ],
+   "pick": "Future individual",
+   "basis": "own"
+  },
+  "Final judgment": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "guilty are consigned to everlasting torment in hell",
+     "title": "His statement of faith (PDF, linked from his official site)",
+     "url": "https://www.davidpawson.co.uk/wp-content/uploads/2022/11/Statement_of_Faith_DPTT.pdf"
+    }
+   ],
+   "pick": "Eternal conscious punishment",
+   "basis": "own"
+  },
+  "After death": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "we look forward to consciousness only with Christ, with all Christ's people",
+     "title": "Between death and resurrection, part 2 (talk, transcript)",
+     "url": "https://sermonindex.net/pdf-text/pdf/d/david-pawson--between-death-and-resurrection-part-2.pdf"
+    }
+   ],
+   "pick": "Conscious with Christ",
+   "basis": "own",
+   "note": "He argues that only bodies sleep, not spirits."
+  },
+  "New creation": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "that seems to be how he will bring the old heaven and earth to nothing",
+     "title": "Revelation 21 and 22 (talk, transcript)",
+     "url": "https://sermonindex.net/pdf-text/pdf/d/david-pawson--revelation-10-revelation-21-22.pdf"
+    },
+    {
+     "kind": "web",
+     "quote": "dissolution of the present universe",
+     "title": "His statement of faith (PDF, linked from his official site)",
+     "url": "https://www.davidpawson.co.uk/wp-content/uploads/2022/11/Statement_of_Faith_DPTT.pdf"
+    }
+   ],
+   "pick": "Annihilation & re-creation",
+   "basis": "own",
+   "note": "He adds that God may build the new one from the energy of the old, so he also calls it 'recycled'."
+  },
+  "Election": {
+   "blank": "nf",
+   "note": "Looked in his statement of faith, his site and the talk transcripts found. Most of his teaching is audio and hasn't been heard.",
+   "sources": []
+  },
+  "Spiritual gifts": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "power, enabling use of supernatural ‘gifts’",
+     "title": "His statement of faith (PDF, linked from his official site)",
+     "url": "https://www.davidpawson.co.uk/wp-content/uploads/2022/11/Statement_of_Faith_DPTT.pdf"
+    }
+   ],
+   "pick": "Continuationist",
+   "basis": "own"
+  },
+  "Baptism": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "baptism by immersion in water",
+     "title": "His statement of faith (PDF, linked from his official site)",
+     "url": "https://www.davidpawson.co.uk/wp-content/uploads/2022/11/Statement_of_Faith_DPTT.pdf"
+    },
+    {
+     "kind": "web",
+     "quote": "Over time, he became uncomfortable with the denomination’s belief in infant baptism, and left, finding a new home at Gold Hill Baptist Church",
+     "title": "David Pawson 1930–2020, Premier Christianity",
+     "url": "https://www.premierchristianity.com/Blog/David-Pawson-1930-2020-One-of-the-greatest-Bible-teachers-of-his-generation"
+    }
+   ],
+   "pick": "Believer's baptism",
+   "basis": "own",
+   "note": "He left the Methodist ministry over infant baptism."
+  },
+  "Missions & the unreached": {
+   "blank": "nf",
+   "note": "Looked in his statement of faith, his site and the talk transcripts found. Most of his teaching is audio and hasn't been heard.",
+   "sources": []
+  },
+  "Eternal security": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "believers who under pressure have denied Jesus will not be part of this",
+     "title": "Revelation 20, the Millennium (talk, transcript)",
+     "url": "https://sermonindex.net/pdf-text/pdf/d/david-pawson--revelation-09-revelation-20-the-millennium.pdf"
+    },
+    {
+     "kind": "web",
+     "quote": "requiring persevering trust and obedience",
+     "title": "His statement of faith (PDF, linked from his official site)",
+     "url": "https://www.davidpawson.co.uk/wp-content/uploads/2022/11/Statement_of_Faith_DPTT.pdf"
+    }
+   ],
+   "pick": "Conditional security",
+   "basis": "own",
+   "note": "He wrote a book on it, Once Saved, Always Saved?"
+  },
+  "Creation": {
+   "blank": "nf",
+   "note": "Looked on his site and in talk transcripts. His talks on science and Genesis are audio only and haven't been heard.",
+   "sources": []
+  },
+  "Women in ministry": {
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "it is addressed solely to the question of leadership in the redeemed people of God, which I am thus far convinced must be male",
+     "title": "Leadership is Male (his site)",
+     "url": "https://www.davidpawson.org/resources/series/leadership-is-male"
+    }
+   ],
+   "pick": "Complementarian",
+   "basis": "own"
+  },
+  "Lord's Supper": {
+   "blank": "nf",
+   "note": "Looked in his statement of faith, his site and the talk transcripts found. Most of his teaching is audio and hasn't been heard.",
+   "sources": []
+  },
+  "Atonement": {
+   "blank": "nf",
+   "note": "Looked in his statement of faith and talks. The statement says 'atoning sacrifice' without saying how it works.",
+   "sources": []
+  }
+ }
+}

@@ -1023,3 +1023,26 @@ Kept in BLANKS in data/research.js. "No single view" and "Not applicable" are li
 - **Baptism, Lord's Supper, Final judgment from his employer**: Bethel's Affirmation of Faith (https://www.bethel.edu/about/faith/affirmation) teaches believer's baptism by immersion, the Supper "for commemoration of His death" and "the endless suffering of the wicked". Staff "uphold" it, but the seminary also allows "broad tolerance for divergent views" (https://www.bethel.edu/seminary/about/doctrinal-position). Not used: it isn't his own statement, and on judgment it differs from what he says himself.
 - **Leads followed up**: "What Baptists Believe about the Holy Spirit" (Converge Point, March 2009) and "Why Teach Revelation?" (BSF, 2024) aren't online as far as two searches showed. His audio page, https://marklstrauss.com/audio-messages-podcasts , links Dropbox folders: Luke 82 talks, Acts 43, Romans 33, John 41, Mark 13 and 52, Hebrews 24 or 25, 1 Corinthians 29, Revelation 36, Genesis 43, Christian Theology 9 and more. Several have other speakers too, so check who is talking. None has been heard. His CV: https://biblicaltraining.s3.amazonaws.com/StraussVita+24.pdf
 - **Not found**: the other 12 topics.
+
+## Five people from the bookshop list (30 Dec 2026)
+Views are placed only on the person's own words, apart from Keener's Millennium (Michael Bird describes him). Birth years for Carson, Bird, Keener and Beale come from reference pages, not their own pages. Links for each view are in people/*.json.
+
+### What the form got first
+- **Pawson**: right person, dates, tradition and schools, but no books, and only "British minister" as his role.
+- **Carson**: right person first in the list, but nothing filled in, because Open Library was too slow.
+- **Bird**: right person, with a same-name warning for a footballer. Role only "Theologian", no church, and one wrong book ("Iskandar").
+- **Keener**: only an Open Library entry (Wikipedia couldn't be reached). It offered "Author of Baptized in the Spirit" as his church or role, labelled as from Wikipedia. His main works were missing.
+- **Beale**: right person, dates, tradition, schools (one listed twice) and books. Role only "American scholar".
+- None of the five got a view or a page of their own from the form. That took the research below.
+
+### What the research added
+- **Where the views came from**: Pawson, his statement of faith and talk transcripts on SermonIndex. Carson, sermon transcripts and PDFs on The Gospel Coalition. Bird, his Substack and Euangelion blogs. Keener, craigkeener.com and Pneuma Review. Beale, a Crossway podcast transcript and his 2010 Sizemore Lectures.
+- **Pawson**: SermonIndex transcripts look automatic, so small wording slips are possible. The free PDFs on davidpawson.com are dead links. He left the Methodist ministry over infant baptism (Premier Christianity).
+- **Carson**: he often sets out other people's views, so only lines where he places himself were used. He moved from amillennial to historic premillennial.
+- **Bird**: his newest post (2026) is more tentative on the Millennium than the 2024 one. Guest posts on Euangelion about women, hell and the new earth were not used. He says he changed his mind on women in ministry; an older book of his argues the other way.
+- **Keener**: his chair is now the Grimm Chair; many pages still give the older Thompson title. On the Millennium his own article is balanced, so the placement rests on Bird.
+- **Beale**: his own site says he is an Orthodox Presbyterian minister. His church's confession was not used to guess views.
+- **Leads not followed**: Pawson's audio on science and Genesis; Bird's paid posts on creation and Daniel 9; Keener's videos on Israel and the rapture; Beale's course and sermon series linked from gkbeale.com.
+
+### Lessons for the first look-up
+The nine ideas are in TODO.md. The main one: their own site or a transcript library gave nearly everything, and one good statement of faith or interview covered several topics at once.
