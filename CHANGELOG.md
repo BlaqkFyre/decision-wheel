@@ -127,9 +127,21 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-30 | `40e43fc` | Fill gaps: Keener, Lewis and Keathley | Nine views added from the people's own words. Craig Keener: Creation, New creation, Atonement. C.S. Lewis: Eternal security, New creation, Spiritual gifts, Israel & the Church. Ken Keathley: After death, Atonement. Five more topics are now marked No single view, because the person says so. |
 | 2026-12-30 | 52baf64 | Fill gaps: Bird, Ortlund, Tsarfati, Warren and Keller | Thirteen views added from the people's own words. Michael Bird: gifts, security, missions and after death. Dane Ortlund: millennium (inferred), gifts and Israel (inferred). Amir Tsarfati: Daniel's 70th week, after death and new creation. Rick Warren: security and the Lord's Supper (inferred). Tim Keller: the Lord's Supper. Data `?v=20261230f`. |
 | 2026-12-30 | b5a746c | Fill gaps: Gregg, Hayford, Walvoord, Stanley and Carson | Ten new views from the people's own words. Steve Gregg: missions. Jack Hayford: rapture, Israel, Daniel's 70th week, the Antichrist and new creation. John Walvoord: missions and women. Charles Stanley: gifts. D.A. Carson: baptism. No single view: Gregg (atonement), Hayford (Revelation), Carson (Lord's Supper). Clearer premillennial description. Data files now use `?v=20261230g`. |
-| 2026-12-30 | (next) | Check every older quote and add missing links | No placements changed. 43 notes on topics with no option now link to their source, across 21 people. George Athas (creation) corrected: he recommends one book, not two. Data files now use `?v=20261230h`. |
+| 2026-12-30 | 1ca25da | Check every older quote and add missing links | No placements changed. 43 notes on topics with no option now link to their source, across 21 people. George Athas (creation) corrected: he recommends one book, not two. Data files now use `?v=20261230h`. |
+| 2026-12-30 | (next) | Fill gaps: Keller, Wright, Keener, Packer and others | Seven new views. Missions: Tim Keller and Craig Keener. Spiritual gifts: N.T. Wright. Inferred: J.I. Packer and Kenneth Gentry (Lord's Supper), Chuck Missler (new creation), David Jeremiah (creation). No single view: Keller (gifts). F.F. Bruce's note on hell now has its source. Data files now use `?v=20261230i`. |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-30: Fill gaps: Keller, Wright, Keener, Packer and others
+Seven new views. Each quote was checked against its linked page.
+- **Tim Keller**: Missions: Exclusivism, from his own 2011 correction of an earlier interview. Spiritual gifts is now No single view.
+- **Craig S. Keener**: Missions: Exclusivism, from his article on Revelation 2.
+- **N.T. Wright**: Spiritual gifts: Continuationist. He writes that he prays in tongues in private.
+- **J.I. Packer** and **Kenneth Gentry**: Lord's Supper: Spiritual presence *(inferred)*.
+- **Chuck Missler**: New creation: Annihilation & re-creation *(inferred)*.
+- **David Jeremiah**: Creation: Young-earth *(inferred)*, from "in the space of six days". He gives no age there.
+- **F.F. Bruce** (hell) and **Alistair Begg** (creation): clearer notes with links, no option chosen.
+- Views still to find among the 58 researched people: 282, down from 290.
 
 ### 2026-12-30: Check every older quote and add missing links
 A script compared every quoted phrase in the research notes with its linked page. No placement changed.

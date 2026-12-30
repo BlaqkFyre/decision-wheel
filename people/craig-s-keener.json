@@ -186,9 +186,18 @@
    "sources": []
   },
   "Missions & the unreached": {
-   "blank": "nf",
-   "note": "In his Romans lectures he says no religion saves, 'Only Jesus Christ can save us', but not what happens to people who never hear.",
-   "sources": []
+   "sources": [
+    {
+     "kind": "web",
+     "quote": "To suggest that God has other means of salvation in addition to faith in the message about Christ, then, runs counter to the center of the Christian faith",
+     "title": "The Gospel and modern pluralism: Revelation 2:18-19",
+     "url": "https://craigkeener.com/the-gospel-and-modern-pluralism-revelation-218-19/",
+     "seen": true
+    }
+   ],
+   "pick": "Exclusivism",
+   "basis": "own",
+   "note": "He is answering the idea that God may have a special plan for those who have never heard the gospel."
   },
   "Eternal security": {
    "sources": [

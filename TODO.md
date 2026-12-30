@@ -53,6 +53,7 @@ Free sources only, no paid AI. The site finds who someone is, their books, paper
 - [x] Batch 3: Keathley, Strauss, Keener, Lewis, Bray (30 Dec 2026): 9 views added, 5 more marked No single view
 - [x] Batch 4: Keller, MacDonald, Warren, Pinnock, Tsarfati, Tripp, Beale, Bird, Ortlund (30 Dec 2026): 13 views added, 3 more marked No single view
 - [x] Batch 5: Hayford (5), Walvoord (2), Gregg, Stanley, Carson (30 Dec 2026): 10 views added, 3 more marked No single view. Clearer premillennial wording. MacDonald on the Atonement, Origen on the millennium and Gregg on Israel settled
+- [x] Batch 6: Keller, Wright, Keener, Packer, Gentry, Missler, Jeremiah (30 Dec 2026): 7 views added, 1 more marked No single view
 - [x] Every older quote checked against its linked page by script; 43 missing links added (30 Dec 2026)
 
 ### Next up — offline on PC and mobile (git repo)

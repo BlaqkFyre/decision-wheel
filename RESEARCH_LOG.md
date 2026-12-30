@@ -1102,3 +1102,13 @@ Before: 376 blanks among 58 researched people (318 not found, 52 No single view,
 - **Read by eye**: Chandler on women (two columns split the line) is right. Bruce's Harvester scans from 1987 are garbled, but the readable parts agree.
 - **Not rechecked**: Missler's notes (scanned slides), Athas's journal article and Fruchtenbaum's *Footsteps* line (the link is a different study, and his note says so); pages at podscripts.co, ntwrightpage.com, etsjets.org and henrycenter.org, which refuse automated visits.
 - **Fixed**: George Athas on creation.
+
+## Fill gaps, batch 6 (30 Dec 2026)
+- **Keller**: in a 2008 interview he said of people who die without Christ "I don't know". In 2011 he called that answer a mistake and wrote the line now used. His paper on gifts is hosted by another church but carries his Redeemer City to City footer.
+- **Wright**: his own column in Premier Christianity (29 March 2021).
+- **Keener**: the checker can't open his site, so the quote was read on the page and marked as seen.
+- **Packer**: the chapter lists the Catholic, Lutheran, Zwinglian and Calvinist views without naming his own, so it is inferred.
+- **Gentry**: five posts called "Proper Communion" (2024). The post on infant baptism is by Purely Presbyterian; only Gentry's note at the top is his.
+- **Missler**: 2001 article. **Jeremiah**: a Q&A on his blog; the six days are mentioned in passing.
+- **Looked, nothing clear**: Lennox (a 2026 interview on hell: "you can't answer that"), McLaughlin, Beale, Bock, Comer, Cahn, Chandler (Revelation sermons are audio and video only), Pinnock, Strauss, Athas, Bray, Swindoll, Bar, Keathley, DeYoung on gifts.
+- **Watch out**: search summaries mixed up Pinnock with Ray Anderson and Stephen Clark in the 1980s TSF Bulletin, and Rebecca McLaughlin with Mark Dever on a 9Marks page. None of those were used.
