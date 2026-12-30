@@ -16,7 +16,7 @@ Tidied 30 Dec 2026: open items are at the top, once each. Finished ones are unde
 
 ## Research: fill the gaps
 Rules: 2 sources per claim where possible, the person's own latest words first, a quote and link for every view, and "Not found yet" rather than a guess.
-- [ ] Batch 1: Comer, Lennox, McLaughlin, Cahn
+- [ ] Batch 1 leads: Lennox's book *God, AI and the End of History* (Israel, the rapture, the millennium); McLaughlin's *Confronting Christianity* (Genesis) and her podcast episode on women preaching; Comer's two talks on the Lord's Supper (audio)
 - [ ] Batch 2: Bruce, Adeyemo, Athas, Skarsaune
 - [ ] Batch 3: Keathley (his other topics), Strauss, Keener, Lewis, Bray (and better sources for Bray's inferred views)
 - [ ] Then: Keller, MacDonald, Warren, Pinnock (women in ministry), Tsarfati, Tripp, Beale, Bird, Ortlund
@@ -49,6 +49,9 @@ Free sources only, no paid AI. The site finds who someone is, their books, paper
 - Until then: Export on the phone and Import on the PC. The lock is only on the app's screens. The real protection is that only Luke's PC and GitHub login can change the master file
 
 ## Done
+
+### Research: fill the gaps
+- [x] Batch 1: Comer, Lennox, McLaughlin, Cahn (30 Dec 2026): 8 views added
 
 ### Next up — offline on PC and mobile (git repo)
 - [x] Repo cloned with GitHub Desktop to `Documents\GitHub\decision-wheel`; Claude writes files there, Luke commits & pushes

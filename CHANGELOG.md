@@ -121,9 +121,18 @@ Every commit gets a row here, with the people, topics and data it changed. Claud
 | 2026-12-30 | `cd15c5a` | Five people added: Pawson, Carson, Bird, Keener and Beale | People added: David Pawson, D. A. Carson, Michael F. Bird, Craig S. Keener, G. K. Beale. TODO: ideas for the form from trying it on all five |
 | 2026-12-30 | `01526ee` | Mark sources GitHub can't open as seen | Michael F. Bird, Craig S. Keener, G. K. Beale: 15 sources marked as seen. No views changed |
 | 2026-12-30 | `3391ff7` | New person form: a better first look-up | The ten ideas from trying the form on five people. No views changed |
-| 2026-12-30 | (next) | Tidy the to-do list | TODO.md only: open items at the top, repeats joined, finished items under Done |
+| 2026-12-30 | `17b754c` | Tidy the to-do list | TODO.md only: open items at the top, repeats joined, finished items under Done |
+| 2026-12-30 | (next) | Fill gaps: Cahn, Lennox and Comer | Cahn: Final judgment, Election, Baptism, Missions. Lennox: Millennium, Reading Revelation, After death. Comer: Election. Better sources for four views |
 
 ## People and topic changes in detail (from 8 Oct 2026)
+
+### 2026-12-30: Fill gaps: Cahn, Lennox and Comer
+Eight new views. Each quote was checked against its linked page.
+- **Jonathan Cahn**, from the published beliefs of Beth Israel, the congregation he leads: Final judgment: Eternal conscious punishment; Baptism: Believer's baptism; Election: Arminian *(inferred)*; Missions & the unreached: Exclusivism *(inferred)*. Israel & the Church keeps its view, with a stronger source.
+- **John Lennox**, from a December 2025 interview: Millennium: Premillennial; Reading Revelation: Futurist; After death: Conscious with Christ. The Antichrist now quotes him directly.
+- **John Mark Comer**: Election: Arminian *(inferred)*, from reports of a sermon. Spiritual gifts now uses his own words, and Atonement has a clearer source, so it's no longer marked inferred.
+- **Rebecca McLaughlin**: nothing new found that states her own view.
+- Clearer notes on why other topics are still blank.
 
 ### 2026-12-30: New person form: a better first look-up
 - **Faster:** matches show as soon as Wikipedia and Wikidata answer. The library gets a few seconds, then the form carries on without it. Books arriving late don't disturb what you're typing.

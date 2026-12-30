@@ -1046,3 +1046,10 @@ Views are placed only on the person's own words, apart from Keener's Millennium 
 
 ### Lessons for the first look-up
 The nine ideas are in TODO.md. The main one: their own site or a transcript library gave nearly everything, and one good statement of faith or interview covered several topics at once.
+
+## Filling gaps, batch 1: Comer, Lennox, McLaughlin, Cahn (30 Dec 2026)
+Before: 400 blanks among 58 researched people (48 No single view, 6 Not applicable, 346 not found). After: 392 (338 not found).
+- **Cahn**: Beth Israel's What we believe, Salvation and New and welcome pages (https://www.bethisraelworshipcenter.org/Whatwebelieve.php). He leads the congregation, so its statement is used for him, as with MacArthur. Election and Missions are inferred: the pages don't mention predestination or people who never hear. No views found on gifts, creation, women as pastors, the Lord's Supper, eternal security or after death. About 300 Charisma articles on him were searched.
+- **Lennox**: The Sean McDowell Show, December 2025 (https://podscripts.co/podcasts/the-sean-mcdowell-show/is-jesus-coming-soon-john-lennox-on-revelation-and-the-end-of-history). An automatic transcript, so odd words are the transcript's. Bill Muehlenberg's review also calls his reading futurist. He declined to go into Israel's role, so that stays blank. Six talks on singjupost.com were searched.
+- **Comer**: the sermon "Why?" on God's sovereignty, reported by Wyatt Graham, who disagrees with him. TGC Canada's review is by the same writer, so the two count as one source. Bridgetown's paper on women elders (August 2023) came after he left, so it isn't used for him. A blog calls him an annihilationist without a source: not used.
+- **McLaughlin**: interviews at TGC, Crossway and the C.S. Lewis Institute gave no new views. Creation Ministries International's review says she accepts evolution, but it is a critic's reading, and her own words are 'make your mind up for yourself'. So Creation stays No single view.
