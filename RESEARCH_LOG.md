@@ -1112,3 +1112,13 @@ Before: 376 blanks among 58 researched people (318 not found, 52 No single view,
 - **Missler**: 2001 article. **Jeremiah**: a Q&A on his blog; the six days are mentioned in passing.
 - **Looked, nothing clear**: Lennox (a 2026 interview on hell: "you can't answer that"), McLaughlin, Beale, Bock, Comer, Cahn, Chandler (Revelation sermons are audio and video only), Pinnock, Strauss, Athas, Bray, Swindoll, Bar, Keathley, DeYoung on gifts.
 - **Watch out**: search summaries mixed up Pinnock with Ray Anderson and Stephen Clark in the 1980s TSF Bulletin, and Rebecca McLaughlin with Mark Dever on a 9Marks page. None of those were used.
+
+## Fill gaps, batch 7 (30 Dec 2026)
+- **Tripp**: his own Crossway article (June 2023).
+- **Comer**: Premier Christianity interview; the word "annihilationist" is the interviewer's. Replace it if his own words turn up.
+- **Craig**: Defenders series 1 (part 6) and series 3 (part 13). He says "a renovated universe" and also "destruction of the universe", so it is inferred.
+- **Swindoll**: Insight for Living's summary of the sermon, not a transcript.
+- **Not used**: Keener on Daniel 9 (says Christ came after the seventy sevens began to run, which fits both options). DeYoung on gifts (describes the Westminster Confession, not himself).
+- **Wrong person**: a Goodreads post on Romans 1 came up in a search for Matt Chandler, but it is by Matthew C. Mitchell. Gerald Bray came up in a search for Phil Bray. Neither was used.
+- **Refused automated visits**: michaelfbird.substack.com (Bird on Revelation and the antichrist). To read by hand.
+- **Looked, nothing clear**: Laurie (women), Grudem (Daniel 9), Carson and Stott (after death), Stanley and Hayford (creation), Missler (Supper), Begg (rapture), Lennox, Ortlund, Pawson, Tsarfati, Strauss, Athas, Adeyemo, Skarsaune, Warren.
